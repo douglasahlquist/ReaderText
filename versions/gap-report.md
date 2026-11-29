@@ -1,6 +1,6 @@
 # Gap report
 
-Generated 2026-11-22. References: KJV 31102 verses; Masoretic 23213 (1961 KJV verses renumbered); Qur'an Kufan 6236.
+Generated 2026-11-28. References: KJV 31102 verses; Masoretic 23213 (1961 KJV verses renumbered); Qur'an Kufan 6236.
 
 ## bible · de-luther1912 — Luther (1912)
 - verses 31102 · numbering kjv · books 66
