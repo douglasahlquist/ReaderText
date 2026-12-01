@@ -1,0 +1,322 @@
+{
+  "_about": "Written by ReaderStudies/scripts/build_studies.py. documents: the Study Notes, in order, with each language's file (paths from the library's root). books: the document and anchor that give each book's overview. A reader app shows its own language's file, else the defaultLanguage one.",
+  "built": "2026-12-01",
+  "defaultLanguage": "en",
+  "languages": {
+    "en": "English",
+    "zh": "中文 Chinese",
+    "ko": "한국어 Korean",
+    "es": "Español Spanish",
+    "nsk": "Naskapi",
+    "th": "ภาษาไทย Thai"
+  },
+  "linkLabel": {
+    "en": "Study notes"
+  },
+  "documents": [
+    {
+      "id": "pentateuch",
+      "title": "Pentateuch (The Law)",
+      "files": {
+        "en": "bible/studies/en/pentateuch.md"
+      },
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU"
+      ]
+    },
+    {
+      "id": "historical-books",
+      "title": "Historical Books",
+      "files": {
+        "en": "bible/studies/en/historical-books.md"
+      },
+      "books": [
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST"
+      ]
+    },
+    {
+      "id": "poetry-wisdom",
+      "title": "Poetry & Wisdom",
+      "files": {
+        "en": "bible/studies/en/poetry-wisdom.md"
+      },
+      "books": [
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG"
+      ]
+    },
+    {
+      "id": "minor-prophets",
+      "title": "Minor Prophets",
+      "files": {
+        "en": "bible/studies/en/minor-prophets.md"
+      },
+      "books": [
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "NAM",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL"
+      ]
+    },
+    {
+      "id": "major-prophets",
+      "title": "Major Prophets",
+      "files": {
+        "en": "bible/studies/en/major-prophets.md"
+      },
+      "books": [
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN"
+      ]
+    },
+    {
+      "id": "messianic-prophecies",
+      "title": "Messianic Prophecies",
+      "files": {
+        "en": "bible/studies/en/messianic-prophecies.md"
+      },
+      "books": []
+    },
+    {
+      "id": "gospels-acts",
+      "title": "Gospels & Acts",
+      "files": {},
+      "books": [
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT"
+      ],
+      "planned": true
+    },
+    {
+      "id": "epistles",
+      "title": "Epistles",
+      "files": {},
+      "books": [
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "EPH",
+        "PHP",
+        "COL",
+        "1TH",
+        "2TH",
+        "1TI",
+        "2TI",
+        "TIT",
+        "PHM",
+        "HEB",
+        "JAS",
+        "1PE",
+        "2PE",
+        "1JN",
+        "2JN",
+        "3JN",
+        "JUD"
+      ],
+      "planned": true
+    },
+    {
+      "id": "revelation",
+      "title": "Revelation",
+      "files": {},
+      "books": [
+        "REV"
+      ],
+      "planned": true
+    }
+  ],
+  "books": {
+    "GEN": {
+      "document": "pentateuch",
+      "anchor": "genesis"
+    },
+    "EXO": {
+      "document": "pentateuch",
+      "anchor": "exodus"
+    },
+    "LEV": {
+      "document": "pentateuch",
+      "anchor": "leviticus"
+    },
+    "NUM": {
+      "document": "pentateuch",
+      "anchor": "numbers"
+    },
+    "DEU": {
+      "document": "pentateuch",
+      "anchor": "deuteronomy"
+    },
+    "JOS": {
+      "document": "historical-books",
+      "anchor": "joshua"
+    },
+    "JDG": {
+      "document": "historical-books",
+      "anchor": "judges"
+    },
+    "RUT": {
+      "document": "historical-books",
+      "anchor": "ruth"
+    },
+    "1SA": {
+      "document": "historical-books",
+      "anchor": "1-samuel"
+    },
+    "2SA": {
+      "document": "historical-books",
+      "anchor": "2-samuel"
+    },
+    "1KI": {
+      "document": "historical-books",
+      "anchor": "1-kings"
+    },
+    "2KI": {
+      "document": "historical-books",
+      "anchor": "2-kings"
+    },
+    "1CH": {
+      "document": "historical-books",
+      "anchor": "1-chronicles"
+    },
+    "2CH": {
+      "document": "historical-books",
+      "anchor": "2-chronicles"
+    },
+    "EZR": {
+      "document": "historical-books",
+      "anchor": "ezra"
+    },
+    "NEH": {
+      "document": "historical-books",
+      "anchor": "nehemiah"
+    },
+    "EST": {
+      "document": "historical-books",
+      "anchor": "esther"
+    },
+    "JOB": {
+      "document": "poetry-wisdom",
+      "anchor": "job"
+    },
+    "PSA": {
+      "document": "poetry-wisdom",
+      "anchor": "psalms"
+    },
+    "PRO": {
+      "document": "poetry-wisdom",
+      "anchor": "proverbs"
+    },
+    "ECC": {
+      "document": "poetry-wisdom",
+      "anchor": "ecclesiastes"
+    },
+    "SNG": {
+      "document": "poetry-wisdom",
+      "anchor": "song-of-songs"
+    },
+    "HOS": {
+      "document": "minor-prophets",
+      "anchor": "hosea"
+    },
+    "JOL": {
+      "document": "minor-prophets",
+      "anchor": "joel"
+    },
+    "AMO": {
+      "document": "minor-prophets",
+      "anchor": "amos"
+    },
+    "OBA": {
+      "document": "minor-prophets",
+      "anchor": "obadiah"
+    },
+    "JON": {
+      "document": "minor-prophets",
+      "anchor": "jonah"
+    },
+    "MIC": {
+      "document": "minor-prophets",
+      "anchor": "micah"
+    },
+    "NAM": {
+      "document": "minor-prophets",
+      "anchor": "nahum"
+    },
+    "HAB": {
+      "document": "minor-prophets",
+      "anchor": "habakkuk"
+    },
+    "ZEP": {
+      "document": "minor-prophets",
+      "anchor": "zephaniah"
+    },
+    "HAG": {
+      "document": "minor-prophets",
+      "anchor": "haggai"
+    },
+    "ZEC": {
+      "document": "minor-prophets",
+      "anchor": "zechariah"
+    },
+    "MAL": {
+      "document": "minor-prophets",
+      "anchor": "malachi"
+    },
+    "ISA": {
+      "document": "major-prophets",
+      "anchor": "isaiah"
+    },
+    "JER": {
+      "document": "major-prophets",
+      "anchor": "jeremiah"
+    },
+    "LAM": {
+      "document": "major-prophets",
+      "anchor": "lamentations"
+    },
+    "EZK": {
+      "document": "major-prophets",
+      "anchor": "ezekiel"
+    },
+    "DAN": {
+      "document": "major-prophets",
+      "anchor": "daniel"
+    }
+  },
+  "notInLibrary": {
+    "en": "bible/studies/en/not-in-library.md"
+  }
+}

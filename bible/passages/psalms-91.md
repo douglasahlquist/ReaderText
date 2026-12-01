@@ -4,6 +4,8 @@
 
 > **Study** · 和合本 (Chinese Union Version, 1919), simplified and traditional · Westminster Leningrad Codex (WLC), without cantillation marks · World English Bible (WEB)
 
+> **Study notes:** [Psalms · Poetry & Wisdom](../studies/en/poetry-wisdom.md#psalms)
+
 ## 第1–5节 | Dì 1–5 jié | Verses 1–5
 
 <!-- reader: table=verses -->

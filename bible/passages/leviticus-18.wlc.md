@@ -4,6 +4,8 @@
 
 > **WLC** · 和合本 (Chinese Union Version, 1919), simplified and traditional · Westminster Leningrad Codex (WLC) · King James Version (KJV, 1769) · 개역한글 (Korean Revised Version, 1961) · Vietnamese (1934) · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · Martin (1744) · Luther (1912)
 
+> **Study notes:** [Leviticus · Pentateuch (The Law)](../studies/en/pentateuch.md#leviticus)
+
 ## 第1–7节 | Dì 1–7 jié | Verses 1–7
 
 <!-- reader: table=verses -->

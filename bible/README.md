@@ -1,5 +1,16 @@
 ## 圣经 The Bible
 
+### Study Notes
+
+- [Pentateuch (The Law)](studies/en/pentateuch.md)
+- [Historical Books](studies/en/historical-books.md)
+- [Poetry & Wisdom](studies/en/poetry-wisdom.md)
+- [Minor Prophets](studies/en/minor-prophets.md)
+- [Major Prophets](studies/en/major-prophets.md)
+- [Messianic Prophecies](studies/en/messianic-prophecies.md)
+
+<!-- Planned (add to ReaderStudies/studies.json when written): Gospels & Acts, Epistles, Revelation -->
+
 ### 书卷 Books of the Bible
 
 #### English

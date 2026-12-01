@@ -4,6 +4,8 @@
 
 > **WLC** · 和合本 (Chinese Union Version, 1919), simplified and traditional · Westminster Leningrad Codex (WLC) · King James Version (KJV, 1769) · 개역한글 (Korean Revised Version, 1961) · Vietnamese (1934) · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · Martin (1744) · Luther (1912)
 
+> **Study notes:** [2 Samuel · Historical Books](../studies/en/historical-books.md#2-samuel)
+
 ## 第1–11节 | Dì 1–11 jié | Verses 1–11
 
 <!-- reader: table=verses -->

@@ -4,6 +4,8 @@
 
 > **개역한글** · 和合本 (Chinese Union Version, 1919), simplified and traditional · 개역한글 (Korean Revised Version, 1961) · Westminster Leningrad Codex (WLC), without cantillation marks · World English Bible (WEB)
 
+> **Study notes:** [Psalms · Poetry & Wisdom](../studies/en/poetry-wisdom.md#psalms)
+
 ## 第1–6节 | Dì 1–6 jié | Verses 1–6
 
 <!-- reader: table=verses -->
