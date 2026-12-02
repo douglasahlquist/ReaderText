@@ -1,0 +1,164 @@
+{
+ "kind": "characters",
+ "title": "วรรณยุกต์ · Tone marks and signs",
+ "description": "The four tone marks and the other signs, shown on อ.",
+ "language": "th-TH",
+ "readingLabel": "Romanization",
+ "sources": [
+  "Names, classes and sounds: the standard Thai alphabet (Royal Thai General System)"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "อ่",
+   "traditional": [
+    "อ่"
+   ],
+   "pinyin": [
+    "mai ek"
+   ],
+   "english": "mai ek · ไม้เอก",
+   "meanings": [
+    {
+     "pinyin": "mai ek",
+     "definitions": [
+      "tone mark 1: low tone on middle and high consonants, falling on low"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "อ้",
+   "traditional": [
+    "อ้"
+   ],
+   "pinyin": [
+    "mai tho"
+   ],
+   "english": "mai tho · ไม้โท",
+   "meanings": [
+    {
+     "pinyin": "mai tho",
+     "definitions": [
+      "tone mark 2: falling tone on middle and high consonants, high on low"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "อ๊",
+   "traditional": [
+    "อ๊"
+   ],
+   "pinyin": [
+    "mai tri"
+   ],
+   "english": "mai tri · ไม้ตรี",
+   "meanings": [
+    {
+     "pinyin": "mai tri",
+     "definitions": [
+      "tone mark 3: high tone (middle consonants)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "อ๋",
+   "traditional": [
+    "อ๋"
+   ],
+   "pinyin": [
+    "mai chattawa"
+   ],
+   "english": "mai chattawa · ไม้จัตวา",
+   "meanings": [
+    {
+     "pinyin": "mai chattawa",
+     "definitions": [
+      "tone mark 4: rising tone (middle consonants)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "อ็",
+   "traditional": [
+    "อ็"
+   ],
+   "pinyin": [
+    "mai tai khu"
+   ],
+   "english": "mai tai khu · ไม้ไต่คู้",
+   "meanings": [
+    {
+     "pinyin": "mai tai khu",
+     "definitions": [
+      "shortens the vowel (as in เด็ก)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "อ์",
+   "traditional": [
+    "อ์"
+   ],
+   "pinyin": [
+    "thanthakhat"
+   ],
+   "english": "thanthakhat · ทัณฑฆาต",
+   "meanings": [
+    {
+     "pinyin": "thanthakhat",
+     "definitions": [
+      "the letter under it is silent (mostly in loanwords)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "ๆ",
+   "traditional": [
+    "ๆ"
+   ],
+   "pinyin": [
+    "mai yamok"
+   ],
+   "english": "mai yamok · ไม้ยมก",
+   "meanings": [
+    {
+     "pinyin": "mai yamok",
+     "definitions": [
+      "repeat the word before it"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "ฯ",
+   "traditional": [
+    "ฯ"
+   ],
+   "pinyin": [
+    "paiyan noi"
+   ],
+   "english": "paiyan noi · ไปยาลน้อย",
+   "meanings": [
+    {
+     "pinyin": "paiyan noi",
+     "definitions": [
+      "abbreviation (as in กรุงเทพฯ)"
+     ]
+    }
+   ]
+  }
+ ]
+}

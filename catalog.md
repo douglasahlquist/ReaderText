@@ -28,6 +28,22 @@ when the title changes. Under the heading: the section's index file, then one li
 - index: [idioms/README.md](idioms/README.md)
 - About 6,300 common Chinese idioms with pinyin, Chinese meaning and English.
 
+## korean-characters · 한글 Korean Characters
+- index: [characters/korean/README.md](characters/korean/README.md)
+- The Korean alphabet: the 40 letters (jamo) with their names, sounds, an example word and stroke order. Word lists to follow.
+
+## thai-characters · อักษรไทย Thai Characters
+- index: [characters/thai/README.md](characters/thai/README.md)
+- The Thai alphabet: the 44 consonants with their classes, the vowel forms, tone marks and signs, and the digits. Stroke order and word lists to follow.
+
+## greek-characters · Ἑλληνικά Greek Characters
+- index: [characters/greek/README.md](characters/greek/README.md)
+- The Greek alphabet as read in the New Testament: 24 letters, lowercase and capital, with names, sounds, number values, a New Testament word and stroke order. Vocabulary to follow.
+
+## hebrew-characters · עברית Hebrew Characters
+- index: [characters/hebrew/README.md](characters/hebrew/README.md)
+- The Hebrew alphabet: 22 letters and 5 final forms with names, sounds, number values, a word from the Hebrew Bible and stroke order. Vocabulary to follow.
+
 ## egyptian-glyphs · 𓂀 Egyptian Glyphs
 - index: [egyptian/README.md](egyptian/README.md)
 - Gardiner's list of hieroglyphic signs: 769 signs in 26 groups, each with its code, what it shows and how it's used.

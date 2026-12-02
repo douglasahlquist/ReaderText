@@ -4,7 +4,7 @@
 
 > **Basic English** · 和合本 (Chinese Union Version, 1919) · Bible in Basic English (BBE, 1949/1964)
 
-> **Study notes:** [Psalms · Poetry & Wisdom](../studies/en/poetry-wisdom.md#psalms)
+> Study notes: [Psalms — Poetry & Wisdom](../studies/en/poetry-wisdom.md#psalms)
 
 ## 第1–5节 | Dì 1–5 jié | Verses 1–5
 

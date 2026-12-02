@@ -1,0 +1,502 @@
+{
+ "kind": "characters",
+ "title": "האלף־בית · The 22 letters",
+ "description": "The Hebrew letters in order; tap Final form for the five that change at the end of a word (ך ם ן ף ץ).",
+ "language": "he-IL",
+ "readingLabel": "Transliteration",
+ "sources": [
+  "Names, sounds and number values: the Hebrew alphabet as taught for the Hebrew Bible",
+  "Stroke shapes: drawn for this library (printed square letters)"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "א",
+   "traditional": [
+    "א"
+   ],
+   "pinyin": [
+    "ʾ"
+   ],
+   "english": "Aleph · ʾ",
+   "meanings": [
+    {
+     "pinyin": "ʾ",
+     "definitions": [
+      "name: Aleph",
+      "sound: silent (a glottal stop); carries a vowel",
+      "number: 1",
+      "example: אֱלֹהִים Elohim — God"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "ב",
+   "traditional": [
+    "ב"
+   ],
+   "pinyin": [
+    "b / v"
+   ],
+   "english": "Bet · b / v",
+   "meanings": [
+    {
+     "pinyin": "b / v",
+     "definitions": [
+      "name: Bet",
+      "sound: b with a dot (בּ), v without",
+      "number: 2",
+      "example: בְּרֵאשִׁית bereshit — in the beginning"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "ג",
+   "traditional": [
+    "ג"
+   ],
+   "pinyin": [
+    "g"
+   ],
+   "english": "Gimel · g",
+   "meanings": [
+    {
+     "pinyin": "g",
+     "definitions": [
+      "name: Gimel",
+      "sound: g",
+      "number: 3",
+      "example: גּוֹי goy — nation"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "ד",
+   "traditional": [
+    "ד"
+   ],
+   "pinyin": [
+    "d"
+   ],
+   "english": "Dalet · d",
+   "meanings": [
+    {
+     "pinyin": "d",
+     "definitions": [
+      "name: Dalet",
+      "sound: d",
+      "number: 4",
+      "example: דָּבָר davar — word; thing"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "ה",
+   "traditional": [
+    "ה"
+   ],
+   "pinyin": [
+    "h"
+   ],
+   "english": "He · h",
+   "meanings": [
+    {
+     "pinyin": "h",
+     "definitions": [
+      "name: He",
+      "sound: h (silent at the end of a word)",
+      "number: 5",
+      "example: הַר har — mountain"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "ו",
+   "traditional": [
+    "ו"
+   ],
+   "pinyin": [
+    "v / w"
+   ],
+   "english": "Vav · v / w",
+   "meanings": [
+    {
+     "pinyin": "v / w",
+     "definitions": [
+      "name: Vav",
+      "sound: v (w in older Hebrew); also the vowels o (וֹ) and u (וּ)",
+      "number: 6",
+      "example: וְ ve — and"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "ז",
+   "traditional": [
+    "ז"
+   ],
+   "pinyin": [
+    "z"
+   ],
+   "english": "Zayin · z",
+   "meanings": [
+    {
+     "pinyin": "z",
+     "definitions": [
+      "name: Zayin",
+      "sound: z",
+      "number: 7",
+      "example: זֶרַע zera — seed"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "ח",
+   "traditional": [
+    "ח"
+   ],
+   "pinyin": [
+    "ḥ"
+   ],
+   "english": "Het · ḥ",
+   "meanings": [
+    {
+     "pinyin": "ḥ",
+     "definitions": [
+      "name: Het",
+      "sound: a rough h, as in German Bach",
+      "number: 8",
+      "example: חֶסֶד chesed — steadfast love"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "simplified": "ט",
+   "traditional": [
+    "ט"
+   ],
+   "pinyin": [
+    "ṭ"
+   ],
+   "english": "Tet · ṭ",
+   "meanings": [
+    {
+     "pinyin": "ṭ",
+     "definitions": [
+      "name: Tet",
+      "sound: t",
+      "number: 9",
+      "example: טוֹב tov — good"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "simplified": "י",
+   "traditional": [
+    "י"
+   ],
+   "pinyin": [
+    "y"
+   ],
+   "english": "Yod · y",
+   "meanings": [
+    {
+     "pinyin": "y",
+     "definitions": [
+      "name: Yod",
+      "sound: y; also the vowel i (ִי)",
+      "number: 10",
+      "example: יִשְׂרָאֵל Yisrael — Israel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "simplified": "כ",
+   "traditional": [
+    "ך"
+   ],
+   "pinyin": [
+    "k / kh"
+   ],
+   "english": "Kaf · k / kh · final ך",
+   "meanings": [
+    {
+     "pinyin": "k / kh",
+     "definitions": [
+      "name: Kaf",
+      "sound: k with a dot (כּ), kh without",
+      "final form: ך, used at the end of a word",
+      "number: 20",
+      "example: כֹּל kol — all"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "simplified": "ל",
+   "traditional": [
+    "ל"
+   ],
+   "pinyin": [
+    "l"
+   ],
+   "english": "Lamed · l",
+   "meanings": [
+    {
+     "pinyin": "l",
+     "definitions": [
+      "name: Lamed",
+      "sound: l",
+      "number: 30",
+      "example: לֵב lev — heart"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "simplified": "מ",
+   "traditional": [
+    "ם"
+   ],
+   "pinyin": [
+    "m"
+   ],
+   "english": "Mem · m · final ם",
+   "meanings": [
+    {
+     "pinyin": "m",
+     "definitions": [
+      "name: Mem",
+      "sound: m",
+      "final form: ם, used at the end of a word",
+      "number: 40",
+      "example: מֶלֶךְ melekh — king"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "simplified": "נ",
+   "traditional": [
+    "ן"
+   ],
+   "pinyin": [
+    "n"
+   ],
+   "english": "Nun · n · final ן",
+   "meanings": [
+    {
+     "pinyin": "n",
+     "definitions": [
+      "name: Nun",
+      "sound: n",
+      "final form: ן, used at the end of a word",
+      "number: 50",
+      "example: נֶפֶשׁ nefesh — soul; life"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "simplified": "ס",
+   "traditional": [
+    "ס"
+   ],
+   "pinyin": [
+    "s"
+   ],
+   "english": "Samekh · s",
+   "meanings": [
+    {
+     "pinyin": "s",
+     "definitions": [
+      "name: Samekh",
+      "sound: s",
+      "number: 60",
+      "example: סֵפֶר sefer — book; scroll"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "simplified": "ע",
+   "traditional": [
+    "ע"
+   ],
+   "pinyin": [
+    "ʿ"
+   ],
+   "english": "Ayin · ʿ",
+   "meanings": [
+    {
+     "pinyin": "ʿ",
+     "definitions": [
+      "name: Ayin",
+      "sound: silent today (once a sound from the throat); carries a vowel",
+      "number: 70",
+      "example: עַם am — people"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "simplified": "פ",
+   "traditional": [
+    "ף"
+   ],
+   "pinyin": [
+    "p / f"
+   ],
+   "english": "Pe · p / f · final ף",
+   "meanings": [
+    {
+     "pinyin": "p / f",
+     "definitions": [
+      "name: Pe",
+      "sound: p with a dot (פּ), f without",
+      "final form: ף, used at the end of a word",
+      "number: 80",
+      "example: פֶּה peh — mouth"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "simplified": "צ",
+   "traditional": [
+    "ץ"
+   ],
+   "pinyin": [
+    "ts"
+   ],
+   "english": "Tsade · ts · final ץ",
+   "meanings": [
+    {
+     "pinyin": "ts",
+     "definitions": [
+      "name: Tsade",
+      "sound: ts",
+      "final form: ץ, used at the end of a word",
+      "number: 90",
+      "example: צַדִּיק tsaddiq — righteous"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "simplified": "ק",
+   "traditional": [
+    "ק"
+   ],
+   "pinyin": [
+    "q"
+   ],
+   "english": "Qof · q",
+   "meanings": [
+    {
+     "pinyin": "q",
+     "definitions": [
+      "name: Qof",
+      "sound: k",
+      "number: 100",
+      "example: קָדוֹשׁ qadosh — holy"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "simplified": "ר",
+   "traditional": [
+    "ר"
+   ],
+   "pinyin": [
+    "r"
+   ],
+   "english": "Resh · r",
+   "meanings": [
+    {
+     "pinyin": "r",
+     "definitions": [
+      "name: Resh",
+      "sound: r",
+      "number: 200",
+      "example: רוּחַ ruach — spirit; wind"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "simplified": "ש",
+   "traditional": [
+    "ש"
+   ],
+   "pinyin": [
+    "sh / s"
+   ],
+   "english": "Shin / Sin · sh / s",
+   "meanings": [
+    {
+     "pinyin": "sh / s",
+     "definitions": [
+      "name: Shin / Sin",
+      "sound: sh with the dot on the right (שׁ), s with it on the left (שׂ)",
+      "number: 300",
+      "example: שָׁלוֹם shalom — peace"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "simplified": "ת",
+   "traditional": [
+    "ת"
+   ],
+   "pinyin": [
+    "t"
+   ],
+   "english": "Tav · t",
+   "meanings": [
+    {
+     "pinyin": "t",
+     "definitions": [
+      "name: Tav",
+      "sound: t",
+      "number: 400",
+      "example: תּוֹרָה torah — law; teaching"
+     ]
+    }
+   ]
+  }
+ ]
+}

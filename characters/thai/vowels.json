@@ -1,0 +1,652 @@
+{
+ "kind": "characters",
+ "title": "สระ · Vowels",
+ "description": "The vowel forms, short and long, shown on อ (the consonant that carries a vowel).",
+ "language": "th-TH",
+ "readingLabel": "Romanization",
+ "sources": [
+  "Names, classes and sounds: the standard Thai alphabet (Royal Thai General System)"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "อะ",
+   "traditional": [
+    "อะ"
+   ],
+   "pinyin": [
+    "a"
+   ],
+   "english": "a · short",
+   "meanings": [
+    {
+     "pinyin": "a",
+     "definitions": [
+      "sound: a (short; IPA /a/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "อา",
+   "traditional": [
+    "อา"
+   ],
+   "pinyin": [
+    "a"
+   ],
+   "english": "a · long",
+   "meanings": [
+    {
+     "pinyin": "a",
+     "definitions": [
+      "sound: a (long; IPA /aː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "อิ",
+   "traditional": [
+    "อิ"
+   ],
+   "pinyin": [
+    "i"
+   ],
+   "english": "i · short",
+   "meanings": [
+    {
+     "pinyin": "i",
+     "definitions": [
+      "sound: i (short; IPA /i/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "อี",
+   "traditional": [
+    "อี"
+   ],
+   "pinyin": [
+    "i"
+   ],
+   "english": "i · long",
+   "meanings": [
+    {
+     "pinyin": "i",
+     "definitions": [
+      "sound: i (long; IPA /iː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "อึ",
+   "traditional": [
+    "อึ"
+   ],
+   "pinyin": [
+    "ue"
+   ],
+   "english": "ue · short",
+   "meanings": [
+    {
+     "pinyin": "ue",
+     "definitions": [
+      "sound: ue (short; IPA /ɯ/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "อื",
+   "traditional": [
+    "อื"
+   ],
+   "pinyin": [
+    "ue"
+   ],
+   "english": "ue · long",
+   "meanings": [
+    {
+     "pinyin": "ue",
+     "definitions": [
+      "sound: ue (long; IPA /ɯː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "อุ",
+   "traditional": [
+    "อุ"
+   ],
+   "pinyin": [
+    "u"
+   ],
+   "english": "u · short",
+   "meanings": [
+    {
+     "pinyin": "u",
+     "definitions": [
+      "sound: u (short; IPA /u/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "อู",
+   "traditional": [
+    "อู"
+   ],
+   "pinyin": [
+    "u"
+   ],
+   "english": "u · long",
+   "meanings": [
+    {
+     "pinyin": "u",
+     "definitions": [
+      "sound: u (long; IPA /uː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "simplified": "เอะ",
+   "traditional": [
+    "เอะ"
+   ],
+   "pinyin": [
+    "e"
+   ],
+   "english": "e · short",
+   "meanings": [
+    {
+     "pinyin": "e",
+     "definitions": [
+      "sound: e (short; IPA /e/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "simplified": "เอ",
+   "traditional": [
+    "เอ"
+   ],
+   "pinyin": [
+    "e"
+   ],
+   "english": "e · long",
+   "meanings": [
+    {
+     "pinyin": "e",
+     "definitions": [
+      "sound: e (long; IPA /eː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "simplified": "แอะ",
+   "traditional": [
+    "แอะ"
+   ],
+   "pinyin": [
+    "ae"
+   ],
+   "english": "ae · short",
+   "meanings": [
+    {
+     "pinyin": "ae",
+     "definitions": [
+      "sound: ae (short; IPA /ɛ/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "simplified": "แอ",
+   "traditional": [
+    "แอ"
+   ],
+   "pinyin": [
+    "ae"
+   ],
+   "english": "ae · long",
+   "meanings": [
+    {
+     "pinyin": "ae",
+     "definitions": [
+      "sound: ae (long; IPA /ɛː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "simplified": "โอะ",
+   "traditional": [
+    "โอะ"
+   ],
+   "pinyin": [
+    "o"
+   ],
+   "english": "o · short",
+   "meanings": [
+    {
+     "pinyin": "o",
+     "definitions": [
+      "sound: o (short; IPA /o/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "simplified": "โอ",
+   "traditional": [
+    "โอ"
+   ],
+   "pinyin": [
+    "o"
+   ],
+   "english": "o · long",
+   "meanings": [
+    {
+     "pinyin": "o",
+     "definitions": [
+      "sound: o (long; IPA /oː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "simplified": "เอาะ",
+   "traditional": [
+    "เอาะ"
+   ],
+   "pinyin": [
+    "o"
+   ],
+   "english": "o · short",
+   "meanings": [
+    {
+     "pinyin": "o",
+     "definitions": [
+      "sound: o (short; IPA /ɔ/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "simplified": "ออ",
+   "traditional": [
+    "ออ"
+   ],
+   "pinyin": [
+    "o"
+   ],
+   "english": "o · long",
+   "meanings": [
+    {
+     "pinyin": "o",
+     "definitions": [
+      "sound: o (long; IPA /ɔː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "simplified": "เออะ",
+   "traditional": [
+    "เออะ"
+   ],
+   "pinyin": [
+    "oe"
+   ],
+   "english": "oe · short",
+   "meanings": [
+    {
+     "pinyin": "oe",
+     "definitions": [
+      "sound: oe (short; IPA /ɤ/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "simplified": "เออ",
+   "traditional": [
+    "เออ"
+   ],
+   "pinyin": [
+    "oe"
+   ],
+   "english": "oe · long",
+   "meanings": [
+    {
+     "pinyin": "oe",
+     "definitions": [
+      "sound: oe (long; IPA /ɤː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "simplified": "เอียะ",
+   "traditional": [
+    "เอียะ"
+   ],
+   "pinyin": [
+    "ia"
+   ],
+   "english": "ia · short",
+   "meanings": [
+    {
+     "pinyin": "ia",
+     "definitions": [
+      "sound: ia (short; IPA /ia/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "simplified": "เอีย",
+   "traditional": [
+    "เอีย"
+   ],
+   "pinyin": [
+    "ia"
+   ],
+   "english": "ia · long",
+   "meanings": [
+    {
+     "pinyin": "ia",
+     "definitions": [
+      "sound: ia (long; IPA /iːa/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "simplified": "เอือะ",
+   "traditional": [
+    "เอือะ"
+   ],
+   "pinyin": [
+    "uea"
+   ],
+   "english": "uea · short",
+   "meanings": [
+    {
+     "pinyin": "uea",
+     "definitions": [
+      "sound: uea (short; IPA /ɯa/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "simplified": "เอือ",
+   "traditional": [
+    "เอือ"
+   ],
+   "pinyin": [
+    "uea"
+   ],
+   "english": "uea · long",
+   "meanings": [
+    {
+     "pinyin": "uea",
+     "definitions": [
+      "sound: uea (long; IPA /ɯːa/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "simplified": "อัวะ",
+   "traditional": [
+    "อัวะ"
+   ],
+   "pinyin": [
+    "ua"
+   ],
+   "english": "ua · short",
+   "meanings": [
+    {
+     "pinyin": "ua",
+     "definitions": [
+      "sound: ua (short; IPA /ua/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "simplified": "อัว",
+   "traditional": [
+    "อัว"
+   ],
+   "pinyin": [
+    "ua"
+   ],
+   "english": "ua · long",
+   "meanings": [
+    {
+     "pinyin": "ua",
+     "definitions": [
+      "sound: ua (long; IPA /uːa/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "simplified": "อำ",
+   "traditional": [
+    "อำ"
+   ],
+   "pinyin": [
+    "am"
+   ],
+   "english": "am · short",
+   "meanings": [
+    {
+     "pinyin": "am",
+     "definitions": [
+      "sound: am (short; IPA /am/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "simplified": "ใอ",
+   "traditional": [
+    "ใอ"
+   ],
+   "pinyin": [
+    "ai"
+   ],
+   "english": "ai · short",
+   "meanings": [
+    {
+     "pinyin": "ai",
+     "definitions": [
+      "sound: ai (short; IPA /aj/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "simplified": "ไอ",
+   "traditional": [
+    "ไอ"
+   ],
+   "pinyin": [
+    "ai"
+   ],
+   "english": "ai · short",
+   "meanings": [
+    {
+     "pinyin": "ai",
+     "definitions": [
+      "sound: ai (short; IPA /aj/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "simplified": "เอา",
+   "traditional": [
+    "เอา"
+   ],
+   "pinyin": [
+    "ao"
+   ],
+   "english": "ao · short",
+   "meanings": [
+    {
+     "pinyin": "ao",
+     "definitions": [
+      "sound: ao (short; IPA /aw/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "simplified": "ฤ",
+   "traditional": [
+    "ฤ"
+   ],
+   "pinyin": [
+    "rue"
+   ],
+   "english": "rue · short",
+   "meanings": [
+    {
+     "pinyin": "rue",
+     "definitions": [
+      "sound: rue (short; IPA /rɯ/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "simplified": "ฤๅ",
+   "traditional": [
+    "ฤๅ"
+   ],
+   "pinyin": [
+    "rue"
+   ],
+   "english": "rue · long",
+   "meanings": [
+    {
+     "pinyin": "rue",
+     "definitions": [
+      "sound: rue (long; IPA /rɯː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "simplified": "ฦ",
+   "traditional": [
+    "ฦ"
+   ],
+   "pinyin": [
+    "lue"
+   ],
+   "english": "lue · short",
+   "meanings": [
+    {
+     "pinyin": "lue",
+     "definitions": [
+      "sound: lue (short; IPA /lɯ/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "simplified": "ฦๅ",
+   "traditional": [
+    "ฦๅ"
+   ],
+   "pinyin": [
+    "lue"
+   ],
+   "english": "lue · long",
+   "meanings": [
+    {
+     "pinyin": "lue",
+     "definitions": [
+      "sound: lue (long; IPA /lɯː/)",
+      "shown on อ, the consonant that carries a vowel"
+     ]
+    }
+   ]
+  }
+ ]
+}

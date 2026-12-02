@@ -1,0 +1,202 @@
+{
+ "kind": "characters",
+ "title": "ตัวเลข · Digits",
+ "description": "The Thai digits 0 to 9.",
+ "language": "th-TH",
+ "readingLabel": "Romanization",
+ "sources": [
+  "Names, classes and sounds: the standard Thai alphabet (Royal Thai General System)"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "๐",
+   "traditional": [
+    "๐"
+   ],
+   "pinyin": [
+    "sun"
+   ],
+   "english": "0 · sun",
+   "meanings": [
+    {
+     "pinyin": "sun",
+     "definitions": [
+      "0, read ศูนย์ (sun)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "๑",
+   "traditional": [
+    "๑"
+   ],
+   "pinyin": [
+    "nueng"
+   ],
+   "english": "1 · nueng",
+   "meanings": [
+    {
+     "pinyin": "nueng",
+     "definitions": [
+      "1, read หนึ่ง (nueng)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "๒",
+   "traditional": [
+    "๒"
+   ],
+   "pinyin": [
+    "song"
+   ],
+   "english": "2 · song",
+   "meanings": [
+    {
+     "pinyin": "song",
+     "definitions": [
+      "2, read สอง (song)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "๓",
+   "traditional": [
+    "๓"
+   ],
+   "pinyin": [
+    "sam"
+   ],
+   "english": "3 · sam",
+   "meanings": [
+    {
+     "pinyin": "sam",
+     "definitions": [
+      "3, read สาม (sam)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "๔",
+   "traditional": [
+    "๔"
+   ],
+   "pinyin": [
+    "si"
+   ],
+   "english": "4 · si",
+   "meanings": [
+    {
+     "pinyin": "si",
+     "definitions": [
+      "4, read สี่ (si)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "๕",
+   "traditional": [
+    "๕"
+   ],
+   "pinyin": [
+    "ha"
+   ],
+   "english": "5 · ha",
+   "meanings": [
+    {
+     "pinyin": "ha",
+     "definitions": [
+      "5, read ห้า (ha)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "๖",
+   "traditional": [
+    "๖"
+   ],
+   "pinyin": [
+    "hok"
+   ],
+   "english": "6 · hok",
+   "meanings": [
+    {
+     "pinyin": "hok",
+     "definitions": [
+      "6, read หก (hok)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "๗",
+   "traditional": [
+    "๗"
+   ],
+   "pinyin": [
+    "chet"
+   ],
+   "english": "7 · chet",
+   "meanings": [
+    {
+     "pinyin": "chet",
+     "definitions": [
+      "7, read เจ็ด (chet)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "simplified": "๘",
+   "traditional": [
+    "๘"
+   ],
+   "pinyin": [
+    "paet"
+   ],
+   "english": "8 · paet",
+   "meanings": [
+    {
+     "pinyin": "paet",
+     "definitions": [
+      "8, read แปด (paet)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "simplified": "๙",
+   "traditional": [
+    "๙"
+   ],
+   "pinyin": [
+    "kao"
+   ],
+   "english": "9 · kao",
+   "meanings": [
+    {
+     "pinyin": "kao",
+     "definitions": [
+      "9, read เก้า (kao)"
+     ]
+    }
+   ]
+  }
+ ]
+}

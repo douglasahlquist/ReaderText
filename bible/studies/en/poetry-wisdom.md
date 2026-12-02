@@ -34,8 +34,8 @@ The five poetic books of the English Old Testament are **Job, Psalms, Proverbs, 
 2. Job and his three friends, in three cycles of dialogue (3–27)
 3. Hymn to wisdom (28) and Job's final defense (29–31)
 4. Elihu's speeches (32–37)
-5. The LORD answers from the whirlwind; Job repents ([38:1–42:6](../../passages/job-38.wlc.md#v1))
-6. Epilogue: Job restored and the friends rebuked ([42:7-17](../../passages/job-42.wlc.md#v7))
+5. The LORD answers from the whirlwind; Job repents ([38:1–42:6](../../passages/job-38.wlc.md#v1-41))
+6. Epilogue: Job restored and the friends rebuked ([42:7-17](../../passages/job-42.wlc.md#v7-17))
 
 **Key themes.**
 
@@ -45,19 +45,19 @@ The five poetic books of the English Old Testament are **Job, Psalms, Proverbs, 
 - The limits on Satan: he acts only with God's permission ([1:12](../../passages/job-1.wlc.md#v12); [2:6](../../passages/job-2.wlc.md#v6))
 - The longing for a mediator and a Redeemer ([9:33](../../passages/job-9.wlc.md#v33); [19:25](../../passages/job-19.wlc.md#v25))
 
-**Christ in Job.** Job's cry for an arbiter who can lay a hand on both God and man ([9:33](../../passages/job-9.wlc.md#v33)) and for a living Redeemer ([19:25-27](../../passages/job-19.wlc.md#v25)) finds its answer in Christ, the one mediator ([1 Tim 2:5](../../passages/1-timothy-2.kjv.md#v5)). Job, the righteous man who suffers undeservedly and then intercedes for his friends ([42:8-10](../../passages/job-42.wlc.md#v8)), anticipates the sufferer who prays for His enemies.
+**Christ in Job.** Job's cry for an arbiter who can lay a hand on both God and man ([9:33](../../passages/job-9.wlc.md#v33)) and for a living Redeemer ([19:25-27](../../passages/job-19.wlc.md#v25-27)) finds its answer in Christ, the one mediator ([1 Tim 2:5](../../passages/1-timothy-2.kjv.md#v5)). Job, the righteous man who suffers undeservedly and then intercedes for his friends ([42:8-10](../../passages/job-42.wlc.md#v8-10)), anticipates the sufferer who prays for His enemies.
 
-**Key verses.** [1:21](../../passages/job-1.wlc.md#v21); [13:15](../../passages/job-13.wlc.md#v15); [19:25-27](../../passages/job-19.wlc.md#v25); [23:10](../../passages/job-23.wlc.md#v10); [38:4](../../passages/job-38.wlc.md#v4); [42:5-6](../../passages/job-42.wlc.md#v5).
+**Key verses.** [1:21](../../passages/job-1.wlc.md#v21); [13:15](../../passages/job-13.wlc.md#v15); [19:25-27](../../passages/job-19.wlc.md#v25-27); [23:10](../../passages/job-23.wlc.md#v10); [38:4](../../passages/job-38.wlc.md#v4); [42:5-6](../../passages/job-42.wlc.md#v5-6).
 
 **Baptist note.** Job refutes the idea that faith guarantees health and wealth, which Baptists and other Evangelicals reject. The friends speak true statements about God in the wrong context, a reminder to check pastoral counsel against the whole of Scripture. Job also teaches that the response to suffering is trust in God's character, not a full explanation.
 
 ### Looking Back: Earlier Scripture in Job
 
-- **Creation ([Gen 1–2](../../passages/genesis-1.md)).** [Job 3:3-9](../../passages/job-3.wlc.md#v3) reverses the language of [Genesis 1](../../passages/genesis-1.md) (day, light, darkness). [Job 38:4-11](../../passages/job-38.wlc.md#v4) lays out the Creator's work in an order similar to [Genesis 1](../../passages/genesis-1.md).
+- **Creation ([Gen 1–2](../../passages/genesis-1.md)).** [Job 3:3-9](../../passages/job-3.wlc.md#v3-9) reverses the language of [Genesis 1](../../passages/genesis-1.md) (day, light, darkness). [Job 38:4-11](../../passages/job-38.wlc.md#v4-11) lays out the Creator's work in an order similar to [Genesis 1](../../passages/genesis-1.md).
 - **Adam and the fall.** [Job 31:33](../../passages/job-31.wlc.md#v33) ("like Adam," in some translations) and the dust motif ([10:9](../../passages/job-10.wlc.md#v9); [34:15](../../passages/job-34.wlc.md#v15)) recall [Gen 2:7](../../passages/genesis-2.wlc.md#v7); [3:19](../../passages/genesis-3.wlc.md#v19).
-- **The Flood.** [Job 22:15-16](../../passages/job-22.wlc.md#v15) alludes to the antediluvian world.
+- **The Flood.** [Job 22:15-16](../../passages/job-22.wlc.md#v15-16) alludes to the antediluvian world.
 - **Patriarchal setting.** Family priesthood, wealth in livestock, and a "piece of money" (Hebrew *qesitah*, [42:11](../../passages/job-42.wlc.md#v11)) that also appears in [Gen 33:19](../../passages/genesis-33.wlc.md#v19).
-- **[Psalm 8](../../passages/psalms-8.chinese-trad.md).** [Job 7:17-18](../../passages/job-7.wlc.md#v17) is often read as a bitter reversal of [Ps 8:4](../../passages/psalms-8.chinese-trad.md#v4); scholars differ on which text came first.
+- **[Psalm 8](../../passages/psalms-8.chinese-trad.md).** [Job 7:17-18](../../passages/job-7.wlc.md#v17-18) is often read as a bitter reversal of [Ps 8:4](../../passages/psalms-8.chinese-trad.md#v4); scholars differ on which text came first.
 
 ### Looking Forward: Job in the New Testament
 
@@ -82,7 +82,7 @@ The book of Job names no outside book. Related writings include:
 ### Church Fathers on Job
 
 - **1 Clement** (chs. 17–18, 26) cites Job as an example of humility and quotes [Job 19:26](../../passages/job-19.wlc.md#v26) for the resurrection of the body.
-- **Tertullian** (*On Patience* 14; *On the Resurrection of the Flesh* 29) and **Cyprian** (*On the Advantage of Patience*) hold up Job's patience, and Tertullian cites [Job 19:25-26](../../passages/job-19.wlc.md#v25).
+- **Tertullian** (*On Patience* 14; *On the Resurrection of the Flesh* 29) and **Cyprian** (*On the Advantage of Patience*) hold up Job's patience, and Tertullian cites [Job 19:25-26](../../passages/job-19.wlc.md#v25-26).
 - **Origen** wrote on Job (surviving in fragments), and **Didymus the Blind** (commentary found among the Tura papyri) and **John Chrysostom** wrote commentaries.
 - **Augustine** (*City of God* 18.47) presents Job, from outside Israel, as a sign that God had worshipers among the Gentiles.
 - **Gregory the Great** (*Moralia on Job*, late 6th century) wrote the most influential Latin commentary, after the early patristic period.
@@ -115,7 +115,7 @@ All counts follow the Hebrew superscriptions; David's psalms are counted as thos
 **Outline (five books, each ending with a doxology).**
 
 1. Book I (1–41): mostly David's psalms; ends [41:13](../../passages/psalms-41.chinese-trad.md#v13)
-2. Book II (42–72): Korah, David, Solomon; ends [72:18-20](../../passages/psalms-72.chinese-trad.md#v18)
+2. Book II (42–72): Korah, David, Solomon; ends [72:18-20](../../passages/psalms-72.chinese-trad.md#v18-20)
 3. Book III (73–89): Asaph and Korah, and the crisis of the exile; ends [89:52](../../passages/psalms-89.chinese-trad.md#v52)
 4. Book IV (90–106): Moses, and God's kingship after the exile; ends [106:48](../../passages/psalms-106.chinese-trad.md#v48)
 5. Book V (107–150): return, praise, Torah (119), ascents, and the closing Hallelujah psalms (146–150)
@@ -133,54 +133,54 @@ All counts follow the Hebrew superscriptions; David's psalms are counted as thos
 
 **Christ in Psalms.** Jesus said that everything written about Him in "the Psalms" must be fulfilled ([Luke 24:44](../../passages/luke-24.kjv.md#v44)). Messianic psalms include [Ps 2](../../passages/psalms-2.chinese-trad.md) (the Son and king), 16 (resurrection), 22 (the crucified sufferer), 40, 45 (the royal bridegroom), 69, 72, 110 (king and priest), and 118 (the rejected cornerstone). Jesus quoted [Ps 22:1](../../passages/psalms-22.chinese-trad.md#v1) on the cross and [Ps 31:5](../../passages/psalms-31.chinese-trad.md#v5) in His last words.
 
-**Key verses.** [1:1-3](../../passages/psalms-1.md#v1); [19:1](../../passages/psalms-19.chinese-trad.md#v1); [23:1](../../passages/psalms-23.md#v1); [51:10](../../passages/psalms-51.chinese-trad.md#v10); [90:12](../../passages/psalms-90.chinese-trad.md#v12); [110:1](../../passages/psalms-110.chinese-trad.md#v1); [119:105](../../passages/psalms-119.chinese-trad.md#v105); [139:13-14](../../passages/psalms-139.chinese-trad.md#v13); [150:6](../../passages/psalms-150.chinese-trad.md#v6).
+**Key verses.** [1:1-3](../../passages/psalms-1.md#v1-3); [19:1](../../passages/psalms-19.chinese-trad.md#v1); [23:1](../../passages/psalms-23.md#v1); [51:10](../../passages/psalms-51.chinese-trad.md#v10); [90:12](../../passages/psalms-90.chinese-trad.md#v12); [110:1](../../passages/psalms-110.chinese-trad.md#v1); [119:105](../../passages/psalms-119.chinese-trad.md#v105); [139:13-14](../../passages/psalms-139.chinese-trad.md#v13-14); [150:6](../../passages/psalms-150.chinese-trad.md#v6).
 
-**Baptist note.** The imprecatory psalms (calls for judgment on enemies) are read in light of Christ's command to love enemies ([Matt 5:44](../../passages/matthew-5.kjv.md#v44)) and Paul's instruction to leave vengeance to God ([Rom 12:19-21](../../passages/romans-12.md#v19)); they teach us to bring hostility to God honestly while trusting Him to judge. Baptists emphasize that congregational praise is Spirit-filled singing of Scripture ([Col 3:16](../../passages/colossians-3.kjv.md#v16)), not performance.
+**Baptist note.** The imprecatory psalms (calls for judgment on enemies) are read in light of Christ's command to love enemies ([Matt 5:44](../../passages/matthew-5.kjv.md#v44)) and Paul's instruction to leave vengeance to God ([Rom 12:19-21](../../passages/romans-12.md#v19-21)); they teach us to bring hostility to God honestly while trusting Him to judge. Baptists emphasize that congregational praise is Spirit-filled singing of Scripture ([Col 3:16](../../passages/colossians-3.kjv.md#v16)), not performance.
 
 ### Looking Back: Earlier Scripture in Psalms
 
-- **Creation.** [Ps 8](../../passages/psalms-8.chinese-trad.md), [19:1-6](../../passages/psalms-19.chinese-trad.md#v1), and 104 draw on [Genesis 1–2](../../passages/genesis-1.md).
+- **Creation.** [Ps 8](../../passages/psalms-8.chinese-trad.md), [19:1-6](../../passages/psalms-19.chinese-trad.md#v1-6), and 104 draw on [Genesis 1–2](../../passages/genesis-1.md).
 - **Exodus and wilderness.** [Ps 77](../../passages/psalms-77.chinese-trad.md), [78](../../passages/psalms-78.chinese-trad.md), [105](../../passages/psalms-105.chinese-trad.md), [106](../../passages/psalms-106.chinese-trad.md), [114](../../passages/psalms-114.chinese-trad.md), and 136 retell the Exodus, the covenant, and Israel's rebellion (Exodus–Numbers).
-- **Abraham.** [Ps 105:8-12](../../passages/psalms-105.chinese-trad.md#v8) recalls the covenant of [Gen 12](../../passages/genesis-12.wlc.md); [15](../../passages/genesis-15.wlc.md); [17](../../passages/genesis-17.wlc.md).
-- **The Torah.** [Ps 1](../../passages/psalms-1.md), [19:7-14](../../passages/psalms-19.chinese-trad.md#v7), and 119 celebrate the law ([Deut 6:6-9](../../passages/deuteronomy-6.wlc.md#v6); [Josh 1:8](../../passages/joshua-1.wlc.md#v8)).
-- **The priestly blessing.** [Ps 67:1](../../passages/psalms-67.chinese-trad.md#v1) echoes [Num 6:24-26](../../passages/numbers-6.wlc.md#v24).
+- **Abraham.** [Ps 105:8-12](../../passages/psalms-105.chinese-trad.md#v8-12) recalls the covenant of [Gen 12](../../passages/genesis-12.wlc.md); [15](../../passages/genesis-15.wlc.md); [17](../../passages/genesis-17.wlc.md).
+- **The Torah.** [Ps 1](../../passages/psalms-1.md), [19:7-14](../../passages/psalms-19.chinese-trad.md#v7-14), and 119 celebrate the law ([Deut 6:6-9](../../passages/deuteronomy-6.wlc.md#v6-9); [Josh 1:8](../../passages/joshua-1.wlc.md#v8)).
+- **The priestly blessing.** [Ps 67:1](../../passages/psalms-67.chinese-trad.md#v1) echoes [Num 6:24-26](../../passages/numbers-6.wlc.md#v24-26).
 - **David's story (Samuel).** Superscriptions tie [Ps 3](../../passages/psalms-3.chinese-trad.md), [7](../../passages/psalms-7.chinese-trad.md), [18](../../passages/psalms-18.chinese-trad.md), [34](../../passages/psalms-34.chinese-trad.md), [51](../../passages/psalms-51.chinese-trad.md), [52](../../passages/psalms-52.chinese-trad.md), [54](../../passages/psalms-54.chinese-trad.md), [56](../../passages/psalms-56.chinese-trad.md), [57](../../passages/psalms-57.chinese-trad.md), [59](../../passages/psalms-59.chinese-trad.md), [60](../../passages/psalms-60.chinese-trad.md), [63](../../passages/psalms-63.chinese-trad.md), and 142 to events in 1–2 Samuel.
-- **Duplicate passages:** [Ps 18](../../passages/psalms-18.chinese-trad.md) = [2 Sam 22](../../passages/2-samuel-22.wlc.md); [Ps 14](../../passages/psalms-14.chinese-trad.md) = [Ps 53](../../passages/psalms-53.chinese-trad.md); [Ps 40:13-17](../../passages/psalms-40.chinese-trad.md#v13) = [Ps 70](../../passages/psalms-70.chinese-trad.md); [Ps 105:1-15](../../passages/psalms-105.chinese-trad.md#v1), [Ps 96](../../passages/psalms-96.chinese-trad.md), and [Ps 106:1](../../passages/psalms-106.chinese-trad.md#v1), [47-48](../../passages/psalms-106.chinese-trad.md#v47) appear in [1 Chron 16:8-36](../../passages/1-chronicles-16.wlc.md#v8); [Ps 108](../../passages/psalms-108.chinese-trad.md) combines parts of [Ps 57](../../passages/psalms-57.chinese-trad.md) and 60.
+- **Duplicate passages:** [Ps 18](../../passages/psalms-18.chinese-trad.md) = [2 Sam 22](../../passages/2-samuel-22.wlc.md); [Ps 14](../../passages/psalms-14.chinese-trad.md) = [Ps 53](../../passages/psalms-53.chinese-trad.md); [Ps 40:13-17](../../passages/psalms-40.chinese-trad.md#v13-17) = [Ps 70](../../passages/psalms-70.chinese-trad.md); [Ps 105:1-15](../../passages/psalms-105.chinese-trad.md#v1-15), [Ps 96](../../passages/psalms-96.chinese-trad.md), and [Ps 106:1](../../passages/psalms-106.chinese-trad.md#v1), [47-48](../../passages/psalms-106.chinese-trad.md#v47-48) appear in [1 Chron 16:8-36](../../passages/1-chronicles-16.wlc.md#v8-36); [Ps 108](../../passages/psalms-108.chinese-trad.md) combines parts of [Ps 57](../../passages/psalms-57.chinese-trad.md) and 60.
 
 ### Looking Forward: Psalms in the New Testament
 
 Psalms is the Old Testament book most often quoted in the New Testament, with well over a hundred quotations and allusions. Examples:
 
-- **[Ps 2:1-2](../../passages/psalms-2.chinese-trad.md#v1)** in [Acts 4:25-26](../../passages/acts-4.kjv.md#v25); **[Ps 2:7](../../passages/psalms-2.chinese-trad.md#v7)** in [Acts 13:33](../../passages/acts-13.kjv.md#v33); [Heb 1:5](../../passages/hebrews-1.kjv.md#v5); [5:5](../../passages/hebrews-5.kjv.md#v5)
-- **[Ps 8:2](../../passages/psalms-8.chinese-trad.md#v2)** in [Matt 21:16](../../passages/matthew-21.kjv.md#v16); **[Ps 8:4-6](../../passages/psalms-8.chinese-trad.md#v4)** in [1 Cor 15:27](../../passages/1-corinthians-15.kjv.md#v27); [Eph 1:22](../../passages/ephesians-1.kjv.md#v22); [Heb 2:6-8](../../passages/hebrews-2.kjv.md#v6)
-- **[Ps 14:1-3](../../passages/psalms-14.chinese-trad.md#v1); [5:9](../../passages/psalms-5.chinese-trad.md#v9); [10:7](../../passages/psalms-10.chinese-trad.md#v7); [36:1](../../passages/psalms-36.chinese-trad.md#v1); [140:3](../../passages/psalms-140.chinese-trad.md#v3)** in [Rom 3:10-18](../../passages/romans-3.kjv.md#v10)
-- **[Ps 16:8-11](../../passages/psalms-16.chinese-trad.md#v8)** in [Acts 2:25-28](../../passages/acts-2.kjv.md#v25); [13:35](../../passages/acts-13.kjv.md#v35)
+- **[Ps 2:1-2](../../passages/psalms-2.chinese-trad.md#v1-2)** in [Acts 4:25-26](../../passages/acts-4.kjv.md#v25-26); **[Ps 2:7](../../passages/psalms-2.chinese-trad.md#v7)** in [Acts 13:33](../../passages/acts-13.kjv.md#v33); [Heb 1:5](../../passages/hebrews-1.kjv.md#v5); [5:5](../../passages/hebrews-5.kjv.md#v5)
+- **[Ps 8:2](../../passages/psalms-8.chinese-trad.md#v2)** in [Matt 21:16](../../passages/matthew-21.kjv.md#v16); **[Ps 8:4-6](../../passages/psalms-8.chinese-trad.md#v4-6)** in [1 Cor 15:27](../../passages/1-corinthians-15.kjv.md#v27); [Eph 1:22](../../passages/ephesians-1.kjv.md#v22); [Heb 2:6-8](../../passages/hebrews-2.kjv.md#v6-8)
+- **[Ps 14:1-3](../../passages/psalms-14.chinese-trad.md#v1-3); [5:9](../../passages/psalms-5.chinese-trad.md#v9); [10:7](../../passages/psalms-10.chinese-trad.md#v7); [36:1](../../passages/psalms-36.chinese-trad.md#v1); [140:3](../../passages/psalms-140.chinese-trad.md#v3)** in [Rom 3:10-18](../../passages/romans-3.kjv.md#v10-18)
+- **[Ps 16:8-11](../../passages/psalms-16.chinese-trad.md#v8-11)** in [Acts 2:25-28](../../passages/acts-2.kjv.md#v25-28); [13:35](../../passages/acts-13.kjv.md#v35)
 - **[Ps 19:4](../../passages/psalms-19.chinese-trad.md#v4)** in [Rom 10:18](../../passages/romans-10.kjv.md#v18)
-- **[Ps 22:1](../../passages/psalms-22.chinese-trad.md#v1)** in [Matt 27:46](../../passages/matthew-27.kjv.md#v46); [Mark 15:34](../../passages/mark-15.kjv.md#v34); **[Ps 22:7-8](../../passages/psalms-22.chinese-trad.md#v7)** in [Matt 27:39](../../passages/matthew-27.kjv.md#v39), [43](../../passages/matthew-27.kjv.md#v43); **[Ps 22:18](../../passages/psalms-22.chinese-trad.md#v18)** in [John 19:24](../../passages/john-19.chinese-trad.md#v24); **[Ps 22:22](../../passages/psalms-22.chinese-trad.md#v22)** in [Heb 2:12](../../passages/hebrews-2.kjv.md#v12)
+- **[Ps 22:1](../../passages/psalms-22.chinese-trad.md#v1)** in [Matt 27:46](../../passages/matthew-27.kjv.md#v46); [Mark 15:34](../../passages/mark-15.kjv.md#v34); **[Ps 22:7-8](../../passages/psalms-22.chinese-trad.md#v7-8)** in [Matt 27:39](../../passages/matthew-27.kjv.md#v39), [43](../../passages/matthew-27.kjv.md#v43); **[Ps 22:18](../../passages/psalms-22.chinese-trad.md#v18)** in [John 19:24](../../passages/john-19.chinese-trad.md#v24); **[Ps 22:22](../../passages/psalms-22.chinese-trad.md#v22)** in [Heb 2:12](../../passages/hebrews-2.kjv.md#v12)
 - **[Ps 24:1](../../passages/psalms-24.chinese-trad.md#v1)** in [1 Cor 10:26](../../passages/1-corinthians-10.kjv.md#v26)
 - **[Ps 31:5](../../passages/psalms-31.chinese-trad.md#v5)** in [Luke 23:46](../../passages/luke-23.kjv.md#v46)
-- **[Ps 32:1-2](../../passages/psalms-32.chinese-trad.md#v1)** in [Rom 4:7-8](../../passages/romans-4.kjv.md#v7)
-- **[Ps 34:8](../../passages/psalms-34.chinese-trad.md#v8)** in [1 Pet 2:3](../../passages/1-peter-2.kjv.md#v3); **[Ps 34:12-16](../../passages/psalms-34.chinese-trad.md#v12)** in [1 Pet 3:10-12](../../passages/1-peter-3.kjv.md#v10); **[Ps 34:20](../../passages/psalms-34.chinese-trad.md#v20)** in [John 19:36](../../passages/john-19.chinese-trad.md#v36)
+- **[Ps 32:1-2](../../passages/psalms-32.chinese-trad.md#v1-2)** in [Rom 4:7-8](../../passages/romans-4.kjv.md#v7-8)
+- **[Ps 34:8](../../passages/psalms-34.chinese-trad.md#v8)** in [1 Pet 2:3](../../passages/1-peter-2.kjv.md#v3); **[Ps 34:12-16](../../passages/psalms-34.chinese-trad.md#v12-16)** in [1 Pet 3:10-12](../../passages/1-peter-3.kjv.md#v10-12); **[Ps 34:20](../../passages/psalms-34.chinese-trad.md#v20)** in [John 19:36](../../passages/john-19.chinese-trad.md#v36)
 - **[Ps 35:19](../../passages/psalms-35.chinese-trad.md#v19); [69:4](../../passages/psalms-69.chinese-trad.md#v4)** in [John 15:25](../../passages/john-15.chinese-trad.md#v25)
 - **[Ps 37:11](../../passages/psalms-37.chinese-trad.md#v11)** in [Matt 5:5](../../passages/matthew-5.kjv.md#v5)
-- **[Ps 40:6-8](../../passages/psalms-40.chinese-trad.md#v6)** in [Heb 10:5-7](../../passages/hebrews-10.kjv.md#v5)
+- **[Ps 40:6-8](../../passages/psalms-40.chinese-trad.md#v6-8)** in [Heb 10:5-7](../../passages/hebrews-10.kjv.md#v5-7)
 - **[Ps 41:9](../../passages/psalms-41.chinese-trad.md#v9)** in [John 13:18](../../passages/john-13.chinese-trad.md#v18)
 - **[Ps 44:22](../../passages/psalms-44.chinese-trad.md#v22)** in [Rom 8:36](../../passages/romans-8.kjv.md#v36)
-- **[Ps 45:6-7](../../passages/psalms-45.chinese-trad.md#v6)** in [Heb 1:8-9](../../passages/hebrews-1.kjv.md#v8)
+- **[Ps 45:6-7](../../passages/psalms-45.chinese-trad.md#v6-7)** in [Heb 1:8-9](../../passages/hebrews-1.kjv.md#v8-9)
 - **[Ps 51:4](../../passages/psalms-51.chinese-trad.md#v4)** in [Rom 3:4](../../passages/romans-3.kjv.md#v4)
 - **[Ps 62:12](../../passages/psalms-62.chinese-trad.md#v12)** in [Rom 2:6](../../passages/romans-2.kjv.md#v6)
 - **[Ps 68:18](../../passages/psalms-68.chinese-trad.md#v18)** in [Eph 4:8](../../passages/ephesians-4.kjv.md#v8)
 - **[Ps 69:9](../../passages/psalms-69.chinese-trad.md#v9)** in [John 2:17](../../passages/john-2.chinese-trad.md#v17); [Rom 15:3](../../passages/romans-15.kjv.md#v3); **[Ps 69:21](../../passages/psalms-69.chinese-trad.md#v21)** in [Matt 27:34](../../passages/matthew-27.kjv.md#v34), [48](../../passages/matthew-27.kjv.md#v48); **[Ps 69:25](../../passages/psalms-69.chinese-trad.md#v25) and [109:8](../../passages/psalms-109.chinese-trad.md#v8)** in [Acts 1:20](../../passages/acts-1.kjv.md#v20)
 - **[Ps 78:2](../../passages/psalms-78.chinese-trad.md#v2)** in [Matt 13:35](../../passages/matthew-13.kjv.md#v35); **[Ps 78:24](../../passages/psalms-78.chinese-trad.md#v24)** in [John 6:31](../../passages/john-6.chinese-trad.md#v31)
 - **[Ps 82:6](../../passages/psalms-82.chinese-trad.md#v6)** in [John 10:34](../../passages/john-10.chinese-trad.md#v34)
-- **[Ps 91:11-12](../../passages/psalms-91.md#v11)** in [Matt 4:6](../../passages/matthew-4.kjv.md#v6); [Luke 4:10-11](../../passages/luke-4.kjv.md#v10)
+- **[Ps 91:11-12](../../passages/psalms-91.md#v11-12)** in [Matt 4:6](../../passages/matthew-4.kjv.md#v6); [Luke 4:10-11](../../passages/luke-4.kjv.md#v10-11)
 - **[Ps 94:11](../../passages/psalms-94.chinese-trad.md#v11)** in [1 Cor 3:20](../../passages/1-corinthians-3.kjv.md#v20)
-- **[Ps 95:7-11](../../passages/psalms-95.chinese-trad.md#v7)** in [Heb 3:7–4:11](../../passages/hebrews-3.kjv.md#v7)
-- **[Ps 102:25-27](../../passages/psalms-102.chinese-trad.md#v25)** in [Heb 1:10-12](../../passages/hebrews-1.kjv.md#v10)
-- **[Ps 110:1](../../passages/psalms-110.chinese-trad.md#v1)** in [Matt 22:44](../../passages/matthew-22.kjv.md#v44); [Acts 2:34-35](../../passages/acts-2.kjv.md#v34); [Heb 1:13](../../passages/hebrews-1.kjv.md#v13); **[Ps 110:4](../../passages/psalms-110.chinese-trad.md#v4)** in [Heb 5:6](../../passages/hebrews-5.kjv.md#v6); [7:17](../../passages/hebrews-7.kjv.md#v17)
+- **[Ps 95:7-11](../../passages/psalms-95.chinese-trad.md#v7-11)** in [Heb 3:7–4:11](../../passages/hebrews-3.kjv.md#v7-19)
+- **[Ps 102:25-27](../../passages/psalms-102.chinese-trad.md#v25-27)** in [Heb 1:10-12](../../passages/hebrews-1.kjv.md#v10-12)
+- **[Ps 110:1](../../passages/psalms-110.chinese-trad.md#v1)** in [Matt 22:44](../../passages/matthew-22.kjv.md#v44); [Acts 2:34-35](../../passages/acts-2.kjv.md#v34-35); [Heb 1:13](../../passages/hebrews-1.kjv.md#v13); **[Ps 110:4](../../passages/psalms-110.chinese-trad.md#v4)** in [Heb 5:6](../../passages/hebrews-5.kjv.md#v6); [7:17](../../passages/hebrews-7.kjv.md#v17)
 - **[Ps 112:9](../../passages/psalms-112.chinese-trad.md#v9)** in [2 Cor 9:9](../../passages/2-corinthians-9.kjv.md#v9)
 - **[Ps 116:10](../../passages/psalms-116.chinese-trad.md#v10)** in [2 Cor 4:13](../../passages/2-corinthians-4.kjv.md#v13)
-- **[Ps 118:22-23](../../passages/psalms-118.chinese-trad.md#v22)** in [Matt 21:42](../../passages/matthew-21.kjv.md#v42); [Acts 4:11](../../passages/acts-4.kjv.md#v11); [1 Pet 2:7](../../passages/1-peter-2.kjv.md#v7); **[Ps 118:25-26](../../passages/psalms-118.chinese-trad.md#v25)** in [Matt 21:9](../../passages/matthew-21.kjv.md#v9); [23:39](../../passages/matthew-23.kjv.md#v39); **[Ps 118:6](../../passages/psalms-118.chinese-trad.md#v6)** in [Heb 13:6](../../passages/hebrews-13.kjv.md#v6)
+- **[Ps 118:22-23](../../passages/psalms-118.chinese-trad.md#v22-23)** in [Matt 21:42](../../passages/matthew-21.kjv.md#v42); [Acts 4:11](../../passages/acts-4.kjv.md#v11); [1 Pet 2:7](../../passages/1-peter-2.kjv.md#v7); **[Ps 118:25-26](../../passages/psalms-118.chinese-trad.md#v25-26)** in [Matt 21:9](../../passages/matthew-21.kjv.md#v9); [23:39](../../passages/matthew-23.kjv.md#v39); **[Ps 118:6](../../passages/psalms-118.chinese-trad.md#v6)** in [Heb 13:6](../../passages/hebrews-13.kjv.md#v6)
 - **[Ps 132:11](../../passages/psalms-132.chinese-trad.md#v11)** in [Acts 2:30](../../passages/acts-2.kjv.md#v30)
 - **[Ps 143:2](../../passages/psalms-143.chinese-trad.md#v2)** in [Rom 3:20](../../passages/romans-3.kjv.md#v20); [Gal 2:16](../../passages/galatians-2.kjv.md#v16)
 
@@ -193,7 +193,7 @@ The Psalms mention no outside book by name. Related writings:
 - **[Psalm 151](not-in-library.md#Psalm%20151)** (and Syriac [Psalms 152–155](not-in-library.md#Psalms%20152%E2%80%93155)): additional psalms attributed to David. [Ps 151](not-in-library.md#Ps%20151) is in the Septuagint and some Eastern Orthodox canons, and a Hebrew form was found at Qumran.
 - **The Great Psalms Scroll** (11Q5, c. AD 50): a Qumran scroll with canonical psalms in a different order plus additional compositions and a prose note crediting David with 4,050 songs.
 - ***Hodayot*** (Thanksgiving Hymns, Qumran, 2nd–1st century BC): hymns of the Qumran community modeled on the Psalms.
-- **Ancient Near Eastern parallels (not cited):** [Psalm 29](../../passages/psalms-29.chinese-trad.md) resembles Canaanite storm-god poetry from Ugarit but gives Yahweh the glory. [Ps 104:20-30](../../passages/psalms-104.chinese-trad.md#v20) has similarities with Egypt's *Hymn to the Aten* (c. 1350 BC). These show shared poetic forms, not borrowed theology.
+- **Ancient Near Eastern parallels (not cited):** [Psalm 29](../../passages/psalms-29.chinese-trad.md) resembles Canaanite storm-god poetry from Ugarit but gives Yahweh the glory. [Ps 104:20-30](../../passages/psalms-104.chinese-trad.md#v20-30) has similarities with Egypt's *Hymn to the Aten* (c. 1350 BC). These show shared poetic forms, not borrowed theology.
 
 ### Church Fathers on Psalms
 
@@ -214,67 +214,67 @@ The Psalter was the most-used book in early Christian worship and teaching.
 
 **Name.** Hebrew *Mishlei* ("proverbs"), from *mashal*, a short saying or comparison.
 
-**Author and date.** Mostly Solomon ([1:1](../../passages/proverbs-1.wlc.md#v1); [10:1](../../passages/proverbs-10.wlc.md#v1); [25:1](../../passages/proverbs-25.wlc.md#v1)), who spoke 3,000 proverbs ([1 Kgs 4:32](../../passages/1-kings-4.wlc.md#v32)), c. 971–931 BC. Other contributors are "the wise" ([22:17–24:34](../../passages/proverbs-22.wlc.md#v17)), Agur son of Jakeh (ch. 30), and King Lemuel, whose mother taught him ([31:1-9](../../passages/proverbs-31.wlc.md#v1)). Chapters 25–29 were copied by "the men of Hezekiah" ([25:1](../../passages/proverbs-25.wlc.md#v1)), c. 715–686 BC. The book reached its final form by the late eighth century BC or soon after.
+**Author and date.** Mostly Solomon ([1:1](../../passages/proverbs-1.wlc.md#v1); [10:1](../../passages/proverbs-10.wlc.md#v1); [25:1](../../passages/proverbs-25.wlc.md#v1)), who spoke 3,000 proverbs ([1 Kgs 4:32](../../passages/1-kings-4.wlc.md#v32)), c. 971–931 BC. Other contributors are "the wise" ([22:17–24:34](../../passages/proverbs-22.wlc.md#v17-29)), Agur son of Jakeh (ch. 30), and King Lemuel, whose mother taught him ([31:1-9](../../passages/proverbs-31.wlc.md#v1-9)). Chapters 25–29 were copied by "the men of Hezekiah" ([25:1](../../passages/proverbs-25.wlc.md#v1)), c. 715–686 BC. The book reached its final form by the late eighth century BC or soon after.
 
 **Background.** The book is a father's instruction to his son ([1:8](../../passages/proverbs-1.wlc.md#v8); [4:1](../../passages/proverbs-4.wlc.md#v1)) in how to live skillfully before God in family, work, speech, money, and civic life. It was used in the education of young Israelites, particularly in the court.
 
 **Outline.**
 
 1. Prologue and the invitation of Wisdom (1–9), including Wisdom personified (8) and the contrast between Lady Wisdom and Folly (9)
-2. Proverbs of Solomon ([10:1–22:16](../../passages/proverbs-10.wlc.md#v1))
-3. Sayings of the wise ([22:17–24:34](../../passages/proverbs-22.wlc.md#v17))
+2. Proverbs of Solomon ([10:1–22:16](../../passages/proverbs-10.wlc.md#v1-32))
+3. Sayings of the wise ([22:17–24:34](../../passages/proverbs-22.wlc.md#v17-29))
 4. Proverbs of Solomon copied by Hezekiah's men (25–29)
-5. Words of Agur (30) and of Lemuel ([31:1-9](../../passages/proverbs-31.wlc.md#v1))
-6. The woman of strength, an acrostic poem ([31:10-31](../../passages/proverbs-31.wlc.md#v10))
+5. Words of Agur (30) and of Lemuel ([31:1-9](../../passages/proverbs-31.wlc.md#v1-9))
+6. The woman of strength, an acrostic poem ([31:10-31](../../passages/proverbs-31.wlc.md#v10-31))
 
 **Key themes.**
 
 - "The fear of the LORD is the beginning of knowledge" ([1:7](../../passages/proverbs-1.wlc.md#v7); [9:10](../../passages/proverbs-9.wlc.md#v10))
-- Wisdom against folly, and the two paths ([4:18-19](../../passages/proverbs-4.wlc.md#v18))
+- Wisdom against folly, and the two paths ([4:18-19](../../passages/proverbs-4.wlc.md#v18-19))
 - The power of words ([12:18](../../passages/proverbs-12.wlc.md#v18); [18:21](../../passages/proverbs-18.wlc.md#v21))
 - Work, diligence, and honest wealth
 - Justice and care for the poor ([14:31](../../passages/proverbs-14.wlc.md#v31); [19:17](../../passages/proverbs-19.wlc.md#v17))
 - God's sovereignty over human plans ([16:9](../../passages/proverbs-16.wlc.md#v9))
 
-**Christ in Proverbs.** Wisdom speaks as present with God at creation, "as a master workman" ([8:22-31](../../passages/proverbs-8.wlc.md#v22)). The New Testament presents Christ as the wisdom of God ([1 Cor 1:24](../../passages/1-corinthians-1.kjv.md#v24), [30](../../passages/1-corinthians-1.kjv.md#v30); [Col 2:3](../../passages/colossians-2.kjv.md#v3)) and as the agent of creation ([John 1:1-3](../../passages/john-1.md#v1); [Col 1:15-17](../../passages/colossians-1.kjv.md#v15)). Proverbs shows what a righteous life looks like; Christ perfectly lived it.
+**Christ in Proverbs.** Wisdom speaks as present with God at creation, "as a master workman" ([8:22-31](../../passages/proverbs-8.wlc.md#v22-31)). The New Testament presents Christ as the wisdom of God ([1 Cor 1:24](../../passages/1-corinthians-1.kjv.md#v24), [30](../../passages/1-corinthians-1.kjv.md#v30); [Col 2:3](../../passages/colossians-2.kjv.md#v3)) and as the agent of creation ([John 1:1-3](../../passages/john-1.md#v1-3); [Col 1:15-17](../../passages/colossians-1.kjv.md#v15-17)). Proverbs shows what a righteous life looks like; Christ perfectly lived it.
 
-**Key verses.** [1:7](../../passages/proverbs-1.wlc.md#v7); [3:5-6](../../passages/proverbs-3.wlc.md#v5); [8:22-31](../../passages/proverbs-8.wlc.md#v22); [9:10](../../passages/proverbs-9.wlc.md#v10); [16:9](../../passages/proverbs-16.wlc.md#v9); [18:21](../../passages/proverbs-18.wlc.md#v21); [31:30](../../passages/proverbs-31.wlc.md#v30).
+**Key verses.** [1:7](../../passages/proverbs-1.wlc.md#v7); [3:5-6](../../passages/proverbs-3.wlc.md#v5-6); [8:22-31](../../passages/proverbs-8.wlc.md#v22-31); [9:10](../../passages/proverbs-9.wlc.md#v10); [16:9](../../passages/proverbs-16.wlc.md#v9); [18:21](../../passages/proverbs-18.wlc.md#v21); [31:30](../../passages/proverbs-31.wlc.md#v30).
 
 **Baptist note.** Proverbs states general principles of how God's world works, not guarantees; [Prov 22:6](../../passages/proverbs-22.wlc.md#v6), for example, describes the typical result of faithful training, not a promise for every child. Wisdom begins in a personal relationship of reverence for God, which Baptists connect to the new birth and discipleship, since no moral instruction replaces a changed heart ([John 3:3](../../passages/john-3.chinese-trad.md#v3)).
 
 ### Looking Back: Earlier Scripture in Proverbs
 
-- **Deuteronomy.** The father's teaching ([Prov 3:1-3](../../passages/proverbs-3.wlc.md#v1); [6:20-23](../../passages/proverbs-6.wlc.md#v20); [7:1-3](../../passages/proverbs-7.wlc.md#v1)) echoes the commands to teach children and bind God's words as signs ([Deut 6:6-9](../../passages/deuteronomy-6.wlc.md#v6)).
-- **Genesis.** The "tree of life" ([Prov 3:18](../../passages/proverbs-3.wlc.md#v18); [11:30](../../passages/proverbs-11.wlc.md#v30); [13:12](../../passages/proverbs-13.wlc.md#v12); [15:4](../../passages/proverbs-15.wlc.md#v4)) recalls [Gen 2–3](../../passages/genesis-2.wlc.md), and Wisdom at creation ([8:22-31](../../passages/proverbs-8.wlc.md#v22)) follows [Gen 1](../../passages/genesis-1.md).
-- **Mosaic law.** Honest weights ([Prov 11:1](../../passages/proverbs-11.wlc.md#v1); [20:10](../../passages/proverbs-20.wlc.md#v10)) reflect [Lev 19:35-36](../../passages/leviticus-19.wlc.md#v35), and the ancient boundary marker ([22:28](../../passages/proverbs-22.wlc.md#v28); [23:10](../../passages/proverbs-23.wlc.md#v10)) reflects [Deut 19:14](../../passages/deuteronomy-19.wlc.md#v14).
-- **Solomon's wisdom.** The book reflects his gift of wisdom ([1 Kgs 3:5-14](../../passages/1-kings-3.wlc.md#v5); [4:29-34](../../passages/1-kings-4.wlc.md#v29)).
+- **Deuteronomy.** The father's teaching ([Prov 3:1-3](../../passages/proverbs-3.wlc.md#v1-3); [6:20-23](../../passages/proverbs-6.wlc.md#v20-23); [7:1-3](../../passages/proverbs-7.wlc.md#v1-3)) echoes the commands to teach children and bind God's words as signs ([Deut 6:6-9](../../passages/deuteronomy-6.wlc.md#v6-9)).
+- **Genesis.** The "tree of life" ([Prov 3:18](../../passages/proverbs-3.wlc.md#v18); [11:30](../../passages/proverbs-11.wlc.md#v30); [13:12](../../passages/proverbs-13.wlc.md#v12); [15:4](../../passages/proverbs-15.wlc.md#v4)) recalls [Gen 2–3](../../passages/genesis-2.wlc.md), and Wisdom at creation ([8:22-31](../../passages/proverbs-8.wlc.md#v22-31)) follows [Gen 1](../../passages/genesis-1.md).
+- **Mosaic law.** Honest weights ([Prov 11:1](../../passages/proverbs-11.wlc.md#v1); [20:10](../../passages/proverbs-20.wlc.md#v10)) reflect [Lev 19:35-36](../../passages/leviticus-19.wlc.md#v35-36), and the ancient boundary marker ([22:28](../../passages/proverbs-22.wlc.md#v28); [23:10](../../passages/proverbs-23.wlc.md#v10)) reflects [Deut 19:14](../../passages/deuteronomy-19.wlc.md#v14).
+- **Solomon's wisdom.** The book reflects his gift of wisdom ([1 Kgs 3:5-14](../../passages/1-kings-3.wlc.md#v5-14); [4:29-34](../../passages/1-kings-4.wlc.md#v29-34)).
 
 ### Looking Forward: Proverbs in the New Testament
 
 - **[Prov 3:7](../../passages/proverbs-3.wlc.md#v7)** echoed in [Rom 12:16](../../passages/romans-12.md#v16)
-- **[Prov 3:11-12](../../passages/proverbs-3.wlc.md#v11)** in [Heb 12:5-6](../../passages/hebrews-12.kjv.md#v5)
+- **[Prov 3:11-12](../../passages/proverbs-3.wlc.md#v11-12)** in [Heb 12:5-6](../../passages/hebrews-12.kjv.md#v5-6)
 - **[Prov 3:34](../../passages/proverbs-3.wlc.md#v34)** in [Jas 4:6](../../passages/james-4.kjv.md#v6); [1 Pet 5:5](../../passages/1-peter-5.kjv.md#v5)
 - **[Prov 4:26](../../passages/proverbs-4.wlc.md#v26)** in [Heb 12:13](../../passages/hebrews-12.kjv.md#v13)
 - **[Prov 10:12](../../passages/proverbs-10.wlc.md#v12)** in [1 Pet 4:8](../../passages/1-peter-4.kjv.md#v8)
 - **[Prov 11:31](../../passages/proverbs-11.wlc.md#v31)** in [1 Pet 4:18](../../passages/1-peter-4.kjv.md#v18)
 - **[Prov 22:8](../../passages/proverbs-22.wlc.md#v8) (Septuagint)** in [2 Cor 9:7](../../passages/2-corinthians-9.kjv.md#v7)
-- **[Prov 25:21-22](../../passages/proverbs-25.wlc.md#v21)** in [Rom 12:20](../../passages/romans-12.md#v20)
+- **[Prov 25:21-22](../../passages/proverbs-25.wlc.md#v21-22)** in [Rom 12:20](../../passages/romans-12.md#v20)
 - **[Prov 26:11](../../passages/proverbs-26.wlc.md#v11)** in [2 Pet 2:22](../../passages/2-peter-2.kjv.md#v22)
-- **[Prov 8:22-31](../../passages/proverbs-8.wlc.md#v22)** echoed in [John 1:1-3](../../passages/john-1.md#v1); [Col 1:15-17](../../passages/colossians-1.kjv.md#v15); [Rev 3:14](../../passages/revelation-3.kjv.md#v14)
-- **[Prov 27:1](../../passages/proverbs-27.wlc.md#v1)** echoed in [Jas 4:13-14](../../passages/james-4.kjv.md#v13), and [Prov 25:6-7](../../passages/proverbs-25.wlc.md#v6) in [Luke 14:8-10](../../passages/luke-14.kjv.md#v8)
+- **[Prov 8:22-31](../../passages/proverbs-8.wlc.md#v22-31)** echoed in [John 1:1-3](../../passages/john-1.md#v1-3); [Col 1:15-17](../../passages/colossians-1.kjv.md#v15-17); [Rev 3:14](../../passages/revelation-3.kjv.md#v14)
+- **[Prov 27:1](../../passages/proverbs-27.wlc.md#v1)** echoed in [Jas 4:13-14](../../passages/james-4.kjv.md#v13-14), and [Prov 25:6-7](../../passages/proverbs-25.wlc.md#v6-7) in [Luke 14:8-10](../../passages/luke-14.kjv.md#v8-10)
 
 ### Outside Writings Related to Proverbs
 
 Proverbs names its collectors ("the wise," [22:17](../../passages/proverbs-22.wlc.md#v17); "the men of Hezekiah," [25:1](../../passages/proverbs-25.wlc.md#v1)) but cites no outside book. Related writings:
 
-- ***Instruction of Amenemope*** (Egypt, c. 1200–1000 BC): a collection of thirty chapters that closely parallels [Prov 22:17–24:22](../../passages/proverbs-22.wlc.md#v17) (compare the "thirty sayings," [Prov 22:20](../../passages/proverbs-22.wlc.md#v20)). Scholars debate the direction of influence; many Evangelicals see Solomon or the compilers adapting familiar wisdom forms under inspiration, not borrowing theology. The text survives on papyrus in the British Museum.
+- ***Instruction of Amenemope*** (Egypt, c. 1200–1000 BC): a collection of thirty chapters that closely parallels [Prov 22:17–24:22](../../passages/proverbs-22.wlc.md#v17-29) (compare the "thirty sayings," [Prov 22:20](../../passages/proverbs-22.wlc.md#v20)). Scholars debate the direction of influence; many Evangelicals see Solomon or the compilers adapting familiar wisdom forms under inspiration, not borrowing theology. The text survives on papyrus in the British Museum.
 - ***Instruction of Ptahhotep*** (Egypt, c. 2400 BC) and Sumerian proverb collections show that instruction in proverbs was common across the ancient Near East.
 - ***Words of Ahiqar*** (Aramaic, found at Elephantine, 5th century BC): a wise courtier's sayings, with some proverbs similar to the biblical ones.
 - ***Sirach*** (Ben Sira, c. 180 BC) and the ***Wisdom of Solomon*** (c. 1st century BC to 1st century AD): later Jewish wisdom books that build on [Proverbs 8](../../passages/proverbs-8.wlc.md). They are canonical for Roman Catholics and Orthodox, but not for Protestants, and survive in Greek (Sirach also in Hebrew fragments).
 
 ### Church Fathers on Proverbs
 
-- **1 Clement 57** quotes [Prov 1:23-33](../../passages/proverbs-1.wlc.md#v23) at length to urge the Corinthian church to submit to its leaders.
+- **1 Clement 57** quotes [Prov 1:23-33](../../passages/proverbs-1.wlc.md#v23-33) at length to urge the Corinthian church to submit to its leaders.
 - **Justin Martyr** (*Dialogue with Trypho*, chs. 61, 129), **Theophilus of Antioch**, **Irenaeus**, and **Tertullian** read the Wisdom of [Prov 8](../../passages/proverbs-8.wlc.md) as the Son (or, in some writers, the Spirit) who was with God at creation.
 - **Clement of Alexandria** and **Origen** (*On First Principles* 1.2) draw on [Prov 8](../../passages/proverbs-8.wlc.md) in explaining Christ's preexistence.
 - **The Arian controversy** turned on [Prov 8:22](../../passages/proverbs-8.wlc.md#v22): the Septuagint reads "The LORD created me." **Athanasius** (*Orations against the Arians*, bk. 2) argued that the verse refers to Christ's humanity and role as mediator, not His divine being.
@@ -290,35 +290,35 @@ Proverbs names its collectors ("the wise," [22:17](../../passages/proverbs-22.wl
 
 **Author and date.** Traditionally Solomon (the Preacher is "son of David, king in Jerusalem," [1:1](../../passages/ecclesiastes-1.wlc.md#v1), [12](../../passages/ecclesiastes-1.wlc.md#v12)), writing late in his reign, c. 935 BC. Some Evangelicals propose a later date and a Solomonic persona, and the book is still read as inspired Scripture on either view. Jewish tradition also credits Hezekiah's scribes with preserving it.
 
-**Background.** The writer, with wealth, wisdom, and every pleasure at hand ([2:1-11](../../passages/ecclesiastes-2.wlc.md#v1)), investigates whether anything "under the sun" can satisfy. The Hebrew *hebel* ("vapor," "breath," translated "vanity" or "meaningless") describes the fleeting, unreliable nature of life apart from God.
+**Background.** The writer, with wealth, wisdom, and every pleasure at hand ([2:1-11](../../passages/ecclesiastes-2.wlc.md#v1-11)), investigates whether anything "under the sun" can satisfy. The Hebrew *hebel* ("vapor," "breath," translated "vanity" or "meaningless") describes the fleeting, unreliable nature of life apart from God.
 
 **Outline.**
 
-1. Prologue: the weariness of the cycles of life ([1:1-11](../../passages/ecclesiastes-1.wlc.md#v1))
-2. The search through wisdom, pleasure, and work ([1:12–2:26](../../passages/ecclesiastes-1.wlc.md#v12))
+1. Prologue: the weariness of the cycles of life ([1:1-11](../../passages/ecclesiastes-1.wlc.md#v1-11))
+2. The search through wisdom, pleasure, and work ([1:12–2:26](../../passages/ecclesiastes-1.wlc.md#v12-18))
 3. Time, injustice, and the limits of life (3–6)
 4. Counsel for living wisely amid uncertainty (7–11:6)
-5. Remember your Creator; the conclusion ([11:7–12:14](../../passages/ecclesiastes-11.wlc.md#v7))
+5. Remember your Creator; the conclusion ([11:7–12:14](../../passages/ecclesiastes-11.wlc.md#v7-10))
 
 **Key themes.**
 
 - Life "under the sun" apart from God is fleeting and cannot be fully grasped
 - God's timing: "For everything there is a season" ([3:1](../../passages/ecclesiastes-3.wlc.md#v1))
-- Enjoying God's gifts of food, work, and family as from His hand ([2:24-25](../../passages/ecclesiastes-2.wlc.md#v24); [9:7-9](../../passages/ecclesiastes-9.wlc.md#v7))
+- Enjoying God's gifts of food, work, and family as from His hand ([2:24-25](../../passages/ecclesiastes-2.wlc.md#v24-25); [9:7-9](../../passages/ecclesiastes-9.wlc.md#v7-9))
 - Death, and judgment to come ([12:14](../../passages/ecclesiastes-12.wlc.md#v14))
-- The conclusion: "Fear God and keep his commandments" ([12:13-14](../../passages/ecclesiastes-12.wlc.md#v13))
+- The conclusion: "Fear God and keep his commandments" ([12:13-14](../../passages/ecclesiastes-12.wlc.md#v13-14))
 
 **Christ in Ecclesiastes.** The book exposes futility and mortality, creating a longing that the gospel answers. Paul says creation was "subjected to futility" ([Rom 8:20](../../passages/romans-8.kjv.md#v20)) and will be freed, and the resurrection means that "your labor is not in vain" ([1 Cor 15:58](../../passages/1-corinthians-15.kjv.md#v58)). The Preacher's "one Shepherd" ([12:11](../../passages/ecclesiastes-12.wlc.md#v11)) is applied by Christians to Christ ([John 10:11](../../passages/john-10.chinese-trad.md#v11)).
 
-**Key verses.** [1:2](../../passages/ecclesiastes-1.wlc.md#v2); [3:1](../../passages/ecclesiastes-3.wlc.md#v1), [11](../../passages/ecclesiastes-3.wlc.md#v11); [5:1-2](../../passages/ecclesiastes-5.wlc.md#v1); [11:9–12:1](../../passages/ecclesiastes-11.wlc.md#v9); [12:13-14](../../passages/ecclesiastes-12.wlc.md#v13).
+**Key verses.** [1:2](../../passages/ecclesiastes-1.wlc.md#v2); [3:1](../../passages/ecclesiastes-3.wlc.md#v1), [11](../../passages/ecclesiastes-3.wlc.md#v11); [5:1-2](../../passages/ecclesiastes-5.wlc.md#v1-2); [11:9–12:1](../../passages/ecclesiastes-11.wlc.md#v9-10); [12:13-14](../../passages/ecclesiastes-12.wlc.md#v13-14).
 
 **Baptist note.** The book must be read as a whole: the Preacher's observations "under the sun" are honest but incomplete, and the closing verses give the divine conclusion. Baptists see it as a guard against both despair and secularism: enjoy the gifts God gives, accept life's limits, and live for the coming judgment, which only Christ's atonement makes bearable.
 
 ### Looking Back: Earlier Scripture in Ecclesiastes
 
-- **[Genesis 1–3](../../passages/genesis-1.md).** The dust motif ([Eccl 3:20](../../passages/ecclesiastes-3.wlc.md#v20); [12:7](../../passages/ecclesiastes-12.wlc.md#v7)) recalls [Gen 2:7](../../passages/genesis-2.wlc.md#v7); [3:19](../../passages/genesis-3.wlc.md#v19); toil under the curse ([2:22-23](../../passages/ecclesiastes-2.wlc.md#v22)) recalls [Gen 3:17-19](../../passages/genesis-3.wlc.md#v17); the name Abel is the same Hebrew word as *hebel* ([Gen 4](../../passages/genesis-4.wlc.md)).
-- **Solomon's reign.** The projects and wealth in [Eccl 2:4-9](../../passages/ecclesiastes-2.wlc.md#v4) match [1 Kgs 4–10](../../passages/1-kings-4.wlc.md), and the warnings about a king's wealth and wives in [Deut 17:16-17](../../passages/deuteronomy-17.wlc.md#v16).
-- **Vows.** [Eccl 5:4-6](../../passages/ecclesiastes-5.wlc.md#v4) follows [Deut 23:21-23](../../passages/deuteronomy-23.wlc.md#v21).
+- **[Genesis 1–3](../../passages/genesis-1.md).** The dust motif ([Eccl 3:20](../../passages/ecclesiastes-3.wlc.md#v20); [12:7](../../passages/ecclesiastes-12.wlc.md#v7)) recalls [Gen 2:7](../../passages/genesis-2.wlc.md#v7); [3:19](../../passages/genesis-3.wlc.md#v19); toil under the curse ([2:22-23](../../passages/ecclesiastes-2.wlc.md#v22-23)) recalls [Gen 3:17-19](../../passages/genesis-3.wlc.md#v17-19); the name Abel is the same Hebrew word as *hebel* ([Gen 4](../../passages/genesis-4.wlc.md)).
+- **Solomon's reign.** The projects and wealth in [Eccl 2:4-9](../../passages/ecclesiastes-2.wlc.md#v4-9) match [1 Kgs 4–10](../../passages/1-kings-4.wlc.md), and the warnings about a king's wealth and wives in [Deut 17:16-17](../../passages/deuteronomy-17.wlc.md#v16-17).
+- **Vows.** [Eccl 5:4-6](../../passages/ecclesiastes-5.wlc.md#v4-6) follows [Deut 23:21-23](../../passages/deuteronomy-23.wlc.md#v21-23).
 - **Fear of God.** The ending ([12:13](../../passages/ecclesiastes-12.wlc.md#v13)) echoes [Deut 6:2](../../passages/deuteronomy-6.wlc.md#v2); [10:12](../../passages/deuteronomy-10.wlc.md#v12).
 
 ### Looking Forward: Ecclesiastes in the New Testament
@@ -328,7 +328,7 @@ Ecclesiastes is not directly quoted in the New Testament. Echoes include:
 - **[Eccl 1:2](../../passages/ecclesiastes-1.wlc.md#v2) (Septuagint, *mataiotes*)** and [Rom 8:20](../../passages/romans-8.kjv.md#v20), which uses the same Greek word for creation's futility
 - **[Eccl 5:2](../../passages/ecclesiastes-5.wlc.md#v2)** and [Matt 6:7](../../passages/matthew-6.kjv.md#v7) on many words in prayer
 - **[Eccl 5:15](../../passages/ecclesiastes-5.wlc.md#v15)** and [1 Tim 6:7](../../passages/1-timothy-6.kjv.md#v7) on leaving the world with nothing
-- **[Eccl 7:20](../../passages/ecclesiastes-7.wlc.md#v20)** and [Rom 3:9-12](../../passages/romans-3.kjv.md#v9) on universal sin
+- **[Eccl 7:20](../../passages/ecclesiastes-7.wlc.md#v20)** and [Rom 3:9-12](../../passages/romans-3.kjv.md#v9-12) on universal sin
 - **[Eccl 8:15](../../passages/ecclesiastes-8.wlc.md#v15)** and [Luke 12:19](../../passages/luke-12.kjv.md#v19) (the rich fool's "eat, drink, be merry")
 - **[Eccl 11:5](../../passages/ecclesiastes-11.wlc.md#v5)** and [John 3:8](../../passages/john-3.chinese-trad.md#v8) on the unseen wind
 - **[Eccl 12:14](../../passages/ecclesiastes-12.wlc.md#v14)** and [Rom 2:16](../../passages/romans-2.kjv.md#v16); [2 Cor 5:10](../../passages/2-corinthians-5.kjv.md#v10) on final judgment
@@ -337,7 +337,7 @@ Ecclesiastes is not directly quoted in the New Testament. Echoes include:
 
 The Preacher refers to "many books" in a general way ([12:12](../../passages/ecclesiastes-12.wlc.md#v12)) but names none. Related writings:
 
-- ***Epic of Gilgamesh*** (Old Babylonian version, c. 1800 BC): the barmaid Siduri tells Gilgamesh to enjoy food, a spouse, and children, a counsel similar to [Eccl 9:7-9](../../passages/ecclesiastes-9.wlc.md#v7), though without Ecclesiastes' fear of God.
+- ***Epic of Gilgamesh*** (Old Babylonian version, c. 1800 BC): the barmaid Siduri tells Gilgamesh to enjoy food, a spouse, and children, a counsel similar to [Eccl 9:7-9](../../passages/ecclesiastes-9.wlc.md#v7-9), though without Ecclesiastes' fear of God.
 - ***Song of the Harper*** (Egypt, Middle Kingdom, c. 2000–1300 BC): a tomb song urging people to enjoy life since death comes to all.
 - ***Dialogue of Pessimism*** (Babylon, c. 1000 BC): a master and servant weigh every course of action as pointless.
 - ***Wisdom of Solomon*** (1st century BC to AD): chapter 2 presents the "eat, drink, and be merry" view of life, and the author responds to it.
@@ -365,38 +365,38 @@ The Preacher refers to "many books" in a general way ([12:12](../../passages/ecc
 
 **Outline.**
 
-1. Courtship and longing ([1:1–3:5](../../passages/song-of-songs-1.wlc.md#v1))
-2. The wedding ([3:6–5:1](../../passages/song-of-songs-3.wlc.md#v6))
-3. Growth, separation, and reunion in marriage ([5:2–8:4](../../passages/song-of-songs-5.wlc.md#v2))
-4. Love's strength and the closing refrain ([8:5-14](../../passages/song-of-songs-8.wlc.md#v5))
+1. Courtship and longing ([1:1–3:5](../../passages/song-of-songs-1.wlc.md#v1-17))
+2. The wedding ([3:6–5:1](../../passages/song-of-songs-3.wlc.md#v6-11))
+3. Growth, separation, and reunion in marriage ([5:2–8:4](../../passages/song-of-songs-5.wlc.md#v2-16))
+4. Love's strength and the closing refrain ([8:5-14](../../passages/song-of-songs-8.wlc.md#v5-14))
 
 **Key themes.**
 
-- Marriage and sexual love as a good gift from God ([Gen 2:24](../../passages/genesis-2.wlc.md#v24); [Prov 5:18-19](../../passages/proverbs-5.wlc.md#v18))
+- Marriage and sexual love as a good gift from God ([Gen 2:24](../../passages/genesis-2.wlc.md#v24); [Prov 5:18-19](../../passages/proverbs-5.wlc.md#v18-19))
 - Exclusive commitment: "My beloved is mine, and I am his" ([2:16](../../passages/song-of-songs-2.wlc.md#v16))
-- Love as "strong as death" ([8:6-7](../../passages/song-of-songs-8.wlc.md#v6))
+- Love as "strong as death" ([8:6-7](../../passages/song-of-songs-8.wlc.md#v6-7))
 - Patience: "Do not stir up or awaken love until it pleases" ([2:7](../../passages/song-of-songs-2.wlc.md#v7); [3:5](../../passages/song-of-songs-3.wlc.md#v5); [8:4](../../passages/song-of-songs-8.wlc.md#v4))
 
-**Christ in Song of Songs.** Interpreters differ. Most Evangelicals read the Song first as a celebration of marital love, and many also see the marriage image used in the New Testament for Christ and the church ([Eph 5:25-32](../../passages/ephesians-5.kjv.md#v25); [John 3:29](../../passages/john-3.chinese-trad.md#v29); [Rev 19:7-9](../../passages/revelation-19.kjv.md#v7); [21:2](../../passages/revelation-21.kjv.md#v2)). Older allegorical readings treated every detail as Christ and the church; modern interpreters prefer to ground the typology in the literal text and the wider Bible.
+**Christ in Song of Songs.** Interpreters differ. Most Evangelicals read the Song first as a celebration of marital love, and many also see the marriage image used in the New Testament for Christ and the church ([Eph 5:25-32](../../passages/ephesians-5.kjv.md#v25-32); [John 3:29](../../passages/john-3.chinese-trad.md#v29); [Rev 19:7-9](../../passages/revelation-19.kjv.md#v7-9); [21:2](../../passages/revelation-21.kjv.md#v2)). Older allegorical readings treated every detail as Christ and the church; modern interpreters prefer to ground the typology in the literal text and the wider Bible.
 
-**Key verses.** [2:16](../../passages/song-of-songs-2.wlc.md#v16); [4:12](../../passages/song-of-songs-4.wlc.md#v12); [7:10](../../passages/song-of-songs-7.wlc.md#v10); [8:6-7](../../passages/song-of-songs-8.wlc.md#v6).
+**Key verses.** [2:16](../../passages/song-of-songs-2.wlc.md#v16); [4:12](../../passages/song-of-songs-4.wlc.md#v12); [7:10](../../passages/song-of-songs-7.wlc.md#v10); [8:6-7](../../passages/song-of-songs-8.wlc.md#v6-7).
 
 **Baptist note.** The Song supports the Baptist and broader Evangelical view of marriage as a covenant between one man and one woman ([Gen 2:24](../../passages/genesis-2.wlc.md#v24)), with sexual love blessed within it and not apart from it. The refrain about not awakening love prematurely adds a call to purity before marriage. Baptists generally caution against allegory that ignores the plain sense of the text.
 
 ### Looking Back: Earlier Scripture in Song of Songs
 
-- **Eden imagery.** The garden, spices, and fountains ([4:12-15](../../passages/song-of-songs-4.wlc.md#v12); [5:1](../../passages/song-of-songs-5.wlc.md#v1)) evoke [Gen 2](../../passages/genesis-2.wlc.md); and "his desire is for me" ([7:10](../../passages/song-of-songs-7.wlc.md#v10)) uses the same Hebrew word as [Gen 3:16](../../passages/genesis-3.wlc.md#v16) (*teshuqah*), here without conflict.
+- **Eden imagery.** The garden, spices, and fountains ([4:12-15](../../passages/song-of-songs-4.wlc.md#v12-15); [5:1](../../passages/song-of-songs-5.wlc.md#v1)) evoke [Gen 2](../../passages/genesis-2.wlc.md); and "his desire is for me" ([7:10](../../passages/song-of-songs-7.wlc.md#v10)) uses the same Hebrew word as [Gen 3:16](../../passages/genesis-3.wlc.md#v16) (*teshuqah*), here without conflict.
 - **"One flesh."** The mutual belonging in [2:16](../../passages/song-of-songs-2.wlc.md#v16) and [6:3](../../passages/song-of-songs-6.wlc.md#v3) echoes [Gen 2:24](../../passages/genesis-2.wlc.md#v24).
-- **Solomon's court.** Solomon's litter and wealth ([3:6-11](../../passages/song-of-songs-3.wlc.md#v6)) reflect [1 Kgs 4–10](../../passages/1-kings-4.wlc.md).
+- **Solomon's court.** Solomon's litter and wealth ([3:6-11](../../passages/song-of-songs-3.wlc.md#v6-11)) reflect [1 Kgs 4–10](../../passages/1-kings-4.wlc.md).
 
 ### Looking Forward: Song of Songs in the New Testament
 
 The Song is not directly quoted in the New Testament. The marriage imagery appears in:
 
-- **[Eph 5:25-32](../../passages/ephesians-5.kjv.md#v25)** (Christ and the church as husband and wife)
-- **[John 3:29](../../passages/john-3.chinese-trad.md#v29)** (Jesus as the bridegroom) and [Matt 9:15](../../passages/matthew-9.kjv.md#v15); [25:1-13](../../passages/matthew-25.kjv.md#v1)
+- **[Eph 5:25-32](../../passages/ephesians-5.kjv.md#v25-32)** (Christ and the church as husband and wife)
+- **[John 3:29](../../passages/john-3.chinese-trad.md#v29)** (Jesus as the bridegroom) and [Matt 9:15](../../passages/matthew-9.kjv.md#v15); [25:1-13](../../passages/matthew-25.kjv.md#v1-13)
 - **[2 Cor 11:2](../../passages/2-corinthians-11.kjv.md#v2)** (the church betrothed to one husband, Christ)
-- **[Rev 19:7-9](../../passages/revelation-19.kjv.md#v7); [21:2](../../passages/revelation-21.kjv.md#v2)** (the marriage of the Lamb)
+- **[Rev 19:7-9](../../passages/revelation-19.kjv.md#v7-9); [21:2](../../passages/revelation-21.kjv.md#v2)** (the marriage of the Lamb)
 
 ### Outside Writings Related to Song of Songs
 

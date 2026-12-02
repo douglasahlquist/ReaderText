@@ -8,9 +8,9 @@
 
 The "Major" Prophets are **Isaiah, Jeremiah, Lamentations, Ezekiel, and Daniel**, called major because of their length, not their importance. In the Hebrew Bible Isaiah, Jeremiah, and Ezekiel are the "Latter Prophets," while Lamentations and Daniel sit in the "Writings." Together they span the crisis of Assyrian power (Isaiah, c. 740–700 BC), the fall of Judah to Babylon (Jeremiah and Lamentations, c. 627–570 BC), the exile (Ezekiel and Daniel, c. 605–530 BC), and the hope of return.
 
-**How to read them.** Prophets are covenant messengers: they "forthtell" God's call to repent in light of the Mosaic covenant ([Deut 28–30](../../passages/deuteronomy-28.wlc.md)) and "foretell" future judgment and salvation. A true prophet's predictions come true ([Deut 18:20-22](../../passages/deuteronomy-18.wlc.md#v20)). Many prophecies have layers, with a near fulfillment and a fuller fulfillment in Christ ([Matt 1:22-23](../../passages/matthew-1.kjv.md#v22); [2:15](../../passages/matthew-2.kjv.md#v15)).
+**How to read them.** Prophets are covenant messengers: they "forthtell" God's call to repent in light of the Mosaic covenant ([Deut 28–30](../../passages/deuteronomy-28.wlc.md)) and "foretell" future judgment and salvation. A true prophet's predictions come true ([Deut 18:20-22](../../passages/deuteronomy-18.wlc.md#v20-22)). Many prophecies have layers, with a near fulfillment and a fuller fulfillment in Christ ([Matt 1:22-23](../../passages/matthew-1.kjv.md#v22-23); [2:15](../../passages/matthew-2.kjv.md#v15)).
 
-**Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture's full truthfulness and Christ's personal, visible return. Baptists read the prophets Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27); [1 Pet 1:10-12](../../passages/1-peter-1.kjv.md#v10)), and hold a range of views on the millennium and the future of Israel (dispensational and historic premillennial, and amillennial). The notes below mark where those views diverge.
+**Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture's full truthfulness and Christ's personal, visible return. Baptists read the prophets Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27); [1 Pet 1:10-12](../../passages/1-peter-1.kjv.md#v10-12)), and hold a range of views on the millennium and the future of Israel (dispensational and historic premillennial, and amillennial). The notes below mark where those views diverge.
 
 **What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and four appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical works and sources that the text mentions or that relate to it, and what survives), and **Church Fathers** (early Christian use).
 
@@ -24,14 +24,14 @@ The "Major" Prophets are **Isaiah, Jeremiah, Lamentations, Ezekiel, and Daniel**
 
 **Name.** Hebrew *Yeshayahu*, "the LORD is salvation."
 
-**Author and date.** Isaiah son of Amoz, a prophet in Jerusalem during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah ([1:1](../../passages/isaiah-1.wlc.md#v1)), called in the year King Uzziah died, c. 740 BC ([6:1](../../passages/isaiah-6.wlc.md#v1)); his ministry ran to c. 700–681 BC. Jewish and Christian tradition holds that he was martyred under Manasseh. Evangelicals defend the unity of the book: the New Testament quotes both halves under Isaiah's name ([John 12:38-41](../../passages/john-12.chinese-trad.md#v38) combines [Isa 53:1](../../passages/isaiah-53.wlc.md#v1) and [6:10](../../passages/isaiah-6.wlc.md#v10)), and Isaiah names Cyrus about 150 years before his decree ([44:28](../../passages/isaiah-44.wlc.md#v28); [45:1](../../passages/isaiah-45.wlc.md#v1)). Critical scholars assign chapters 40–66 to a later author; the Great Isaiah Scroll from Qumran presents all 66 chapters as one book.
+**Author and date.** Isaiah son of Amoz, a prophet in Jerusalem during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah ([1:1](../../passages/isaiah-1.wlc.md#v1)), called in the year King Uzziah died, c. 740 BC ([6:1](../../passages/isaiah-6.wlc.md#v1)); his ministry ran to c. 700–681 BC. Jewish and Christian tradition holds that he was martyred under Manasseh. Evangelicals defend the unity of the book: the New Testament quotes both halves under Isaiah's name ([John 12:38-41](../../passages/john-12.chinese-trad.md#v38-41) combines [Isa 53:1](../../passages/isaiah-53.wlc.md#v1) and [6:10](../../passages/isaiah-6.wlc.md#v10)), and Isaiah names Cyrus about 150 years before his decree ([44:28](../../passages/isaiah-44.wlc.md#v28); [45:1](../../passages/isaiah-45.wlc.md#v1)). Critical scholars assign chapters 40–66 to a later author; the Great Isaiah Scroll from Qumran presents all 66 chapters as one book.
 
 **Background.** Judah faces the Assyrian threat: the Syro-Ephraimite crisis (c. 735–732 BC), the fall of Samaria (722 BC), and Sennacherib's invasion (701 BC). Chapters 40–66 address those who will be in Babylonian exile and promise comfort.
 
 **Outline.**
 
 1. Judgment and promise for Judah and the nations (1–39): Isaiah's call (6), the Immanuel sign (7), the Child and the Branch (9; 11), the Assyrian crisis (36–39)
-2. The book of comfort (40–55): the incomparable God, the Servant songs (42; 49; 50; [52:13–53:12](../../passages/isaiah-52.wlc.md#v13))
+2. The book of comfort (40–55): the incomparable God, the Servant songs (42; 49; 50; [52:13–53:12](../../passages/isaiah-52.wlc.md#v13-15))
 3. The new heavens and new earth (56–66): worship, righteousness, glory
 
 **Key themes.**
@@ -42,16 +42,16 @@ The "Major" Prophets are **Isaiah, Jeremiah, Lamentations, Ezekiel, and Daniel**
 - The Servant of the LORD who suffers for sin (53)
 - A new exodus, a new creation, a coming King
 
-**Christ in Isaiah.** Isaiah is often called the fifth Gospel: the virgin-born Immanuel ([7:14](../../passages/isaiah-7.wlc.md#v14)), the child who is "Mighty God, Everlasting Father" ([9:6-7](../../passages/isaiah-9.wlc.md#v6)), the Branch from Jesse ([11:1-10](../../passages/isaiah-11.wlc.md#v1)), the voice crying in the wilderness ([40:3](../../passages/isaiah-40.wlc.md#v3)), the gentle Servant ([42:1-4](../../passages/isaiah-42.wlc.md#v1)), the one beaten and spat upon ([50:6](../../passages/isaiah-50.wlc.md#v6)), the sin-bearer ([52:13–53:12](../../passages/isaiah-52.wlc.md#v13)), and the anointed preacher of good news ([61:1-2](../../passages/isaiah-61.wlc.md#v1)).
+**Christ in Isaiah.** Isaiah is often called the fifth Gospel: the virgin-born Immanuel ([7:14](../../passages/isaiah-7.wlc.md#v14)), the child who is "Mighty God, Everlasting Father" ([9:6-7](../../passages/isaiah-9.wlc.md#v6-7)), the Branch from Jesse ([11:1-10](../../passages/isaiah-11.wlc.md#v1-10)), the voice crying in the wilderness ([40:3](../../passages/isaiah-40.wlc.md#v3)), the gentle Servant ([42:1-4](../../passages/isaiah-42.wlc.md#v1-4)), the one beaten and spat upon ([50:6](../../passages/isaiah-50.wlc.md#v6)), the sin-bearer ([52:13–53:12](../../passages/isaiah-52.wlc.md#v13-15)), and the anointed preacher of good news ([61:1-2](../../passages/isaiah-61.wlc.md#v1-2)).
 
-**Key verses.** [1:18](../../passages/isaiah-1.wlc.md#v18); [6:3](../../passages/isaiah-6.wlc.md#v3), [8](../../passages/isaiah-6.wlc.md#v8); [7:14](../../passages/isaiah-7.wlc.md#v14); [9:6](../../passages/isaiah-9.wlc.md#v6); [40:31](../../passages/isaiah-40.wlc.md#v31); [53:5-6](../../passages/isaiah-53.wlc.md#v5); [55:1](../../passages/isaiah-55.wlc.md#v1); [61:1-2](../../passages/isaiah-61.wlc.md#v1).
+**Key verses.** [1:18](../../passages/isaiah-1.wlc.md#v18); [6:3](../../passages/isaiah-6.wlc.md#v3), [8](../../passages/isaiah-6.wlc.md#v8); [7:14](../../passages/isaiah-7.wlc.md#v14); [9:6](../../passages/isaiah-9.wlc.md#v6); [40:31](../../passages/isaiah-40.wlc.md#v31); [53:5-6](../../passages/isaiah-53.wlc.md#v5-6); [55:1](../../passages/isaiah-55.wlc.md#v1); [61:1-2](../../passages/isaiah-61.wlc.md#v1-2).
 
-**Baptist note.** [Isaiah 53](../../passages/isaiah-53.wlc.md) is the clearest Old Testament statement of penal substitution, which Baptists treat as central to the gospel ([1 Pet 2:24](../../passages/1-peter-2.kjv.md#v24)). Whether the "young woman" of [7:14](../../passages/isaiah-7.wlc.md#v14) is a virgin has been debated; Matthew applies it to the virgin birth of Jesus ([Matt 1:22-23](../../passages/matthew-1.kjv.md#v22)), and Baptists accept it as a prophecy fulfilled in Christ, with a sign for Ahaz's day as well.
+**Baptist note.** [Isaiah 53](../../passages/isaiah-53.wlc.md) is the clearest Old Testament statement of penal substitution, which Baptists treat as central to the gospel ([1 Pet 2:24](../../passages/1-peter-2.kjv.md#v24)). Whether the "young woman" of [7:14](../../passages/isaiah-7.wlc.md#v14) is a virgin has been debated; Matthew applies it to the virgin birth of Jesus ([Matt 1:22-23](../../passages/matthew-1.kjv.md#v22-23)), and Baptists accept it as a prophecy fulfilled in Christ, with a sign for Ahaz's day as well.
 
 ### Looking Back: Earlier Scripture in Isaiah
 
-- **Exodus.** The "new exodus" theme ([11:15-16](../../passages/isaiah-11.wlc.md#v15); [43:16-21](../../passages/isaiah-43.wlc.md#v16); [51:9-11](../../passages/isaiah-51.wlc.md#v9)) draws on the Red Sea and wilderness.
-- **Sodom and Gomorrah** ([1:9-10](../../passages/isaiah-1.wlc.md#v9); [13:19](../../passages/isaiah-13.wlc.md#v19)), **Noah** ([54:9](../../passages/isaiah-54.wlc.md#v9)), and **Eden** ([51:3](../../passages/isaiah-51.wlc.md#v3)) recall Genesis.
+- **Exodus.** The "new exodus" theme ([11:15-16](../../passages/isaiah-11.wlc.md#v15-16); [43:16-21](../../passages/isaiah-43.wlc.md#v16-21); [51:9-11](../../passages/isaiah-51.wlc.md#v9-11)) draws on the Red Sea and wilderness.
+- **Sodom and Gomorrah** ([1:9-10](../../passages/isaiah-1.wlc.md#v9-10); [13:19](../../passages/isaiah-13.wlc.md#v19)), **Noah** ([54:9](../../passages/isaiah-54.wlc.md#v9)), and **Eden** ([51:3](../../passages/isaiah-51.wlc.md#v3)) recall Genesis.
 - **Abraham** ([41:8](../../passages/isaiah-41.wlc.md#v8); [51:2](../../passages/isaiah-51.wlc.md#v2)) and **David** ([9:7](../../passages/isaiah-9.wlc.md#v7); [11:1](../../passages/isaiah-11.wlc.md#v1); [55:3](../../passages/isaiah-55.wlc.md#v3), "the sure mercies of David") recall the covenants.
 - **Deuteronomy.** The call to heaven and earth as witnesses ([1:2](../../passages/isaiah-1.wlc.md#v2)) echoes [Deut 32:1](../../passages/deuteronomy-32.wlc.md#v1); the covenant curses of [Deut 28](../../passages/deuteronomy-28.wlc.md) stand behind many oracles.
 - **Kings.** [Isa 36–39](../../passages/isaiah-36.wlc.md) parallels [2 Kgs 18–20](../../passages/2-kings-18.wlc.md).
@@ -60,30 +60,30 @@ The "Major" Prophets are **Isaiah, Jeremiah, Lamentations, Ezekiel, and Daniel**
 
 Isaiah is among the most quoted Old Testament books in the New Testament. Examples:
 
-- **[Isa 1:9](../../passages/isaiah-1.wlc.md#v9)** in [Rom 9:29](../../passages/romans-9.kjv.md#v29); **[Isa 10:22-23](../../passages/isaiah-10.wlc.md#v22)** in [Rom 9:27-28](../../passages/romans-9.kjv.md#v27)
-- **[Isa 6:9-10](../../passages/isaiah-6.wlc.md#v9)** in [Matt 13:14-15](../../passages/matthew-13.kjv.md#v14); [Mark 4:12](../../passages/mark-4.kjv.md#v12); [Luke 8:10](../../passages/luke-8.kjv.md#v10); [John 12:40](../../passages/john-12.chinese-trad.md#v40); [Acts 28:26-27](../../passages/acts-28.kjv.md#v26)
+- **[Isa 1:9](../../passages/isaiah-1.wlc.md#v9)** in [Rom 9:29](../../passages/romans-9.kjv.md#v29); **[Isa 10:22-23](../../passages/isaiah-10.wlc.md#v22-23)** in [Rom 9:27-28](../../passages/romans-9.kjv.md#v27-28)
+- **[Isa 6:9-10](../../passages/isaiah-6.wlc.md#v9-10)** in [Matt 13:14-15](../../passages/matthew-13.kjv.md#v14-15); [Mark 4:12](../../passages/mark-4.kjv.md#v12); [Luke 8:10](../../passages/luke-8.kjv.md#v10); [John 12:40](../../passages/john-12.chinese-trad.md#v40); [Acts 28:26-27](../../passages/acts-28.kjv.md#v26-27)
 - **[Isa 7:14](../../passages/isaiah-7.wlc.md#v14)** in [Matt 1:23](../../passages/matthew-1.kjv.md#v23)
 - **[Isa 8:14](../../passages/isaiah-8.wlc.md#v14)** in [Rom 9:33](../../passages/romans-9.kjv.md#v33); [1 Pet 2:8](../../passages/1-peter-2.kjv.md#v8); **[Isa 28:16](../../passages/isaiah-28.wlc.md#v16)** in [Rom 9:33](../../passages/romans-9.kjv.md#v33); [10:11](../../passages/romans-10.kjv.md#v11); [1 Pet 2:6](../../passages/1-peter-2.kjv.md#v6)
-- **[Isa 9:1-2](../../passages/isaiah-9.wlc.md#v1)** in [Matt 4:14-16](../../passages/matthew-4.kjv.md#v14)
+- **[Isa 9:1-2](../../passages/isaiah-9.wlc.md#v1-2)** in [Matt 4:14-16](../../passages/matthew-4.kjv.md#v14-16)
 - **[Isa 11:10](../../passages/isaiah-11.wlc.md#v10)** in [Rom 15:12](../../passages/romans-15.kjv.md#v12)
 - **[Isa 22:13](../../passages/isaiah-22.wlc.md#v13)** in [1 Cor 15:32](../../passages/1-corinthians-15.kjv.md#v32); **[Isa 25:8](../../passages/isaiah-25.wlc.md#v8)** in [1 Cor 15:54](../../passages/1-corinthians-15.kjv.md#v54)
-- **[Isa 28:11-12](../../passages/isaiah-28.wlc.md#v11)** in [1 Cor 14:21](../../passages/1-corinthians-14.kjv.md#v21)
-- **[Isa 29:13](../../passages/isaiah-29.wlc.md#v13)** in [Matt 15:8-9](../../passages/matthew-15.kjv.md#v8); [Mark 7:6-7](../../passages/mark-7.kjv.md#v6)
-- **[Isa 40:3](../../passages/isaiah-40.wlc.md#v3)** in [Matt 3:3](../../passages/matthew-3.kjv.md#v3); [Mark 1:2-3](../../passages/mark-1.kjv.md#v2); [Luke 3:4-6](../../passages/luke-3.kjv.md#v4); [John 1:23](../../passages/john-1.md#v23)
-- **[Isa 40:6-8](../../passages/isaiah-40.wlc.md#v6)** in [1 Pet 1:24-25](../../passages/1-peter-1.kjv.md#v24); **[Isa 40:13](../../passages/isaiah-40.wlc.md#v13)** in [Rom 11:34](../../passages/romans-11.kjv.md#v34); [1 Cor 2:16](../../passages/1-corinthians-2.kjv.md#v16)
-- **[Isa 42:1-4](../../passages/isaiah-42.wlc.md#v1)** in [Matt 12:18-21](../../passages/matthew-12.kjv.md#v18)
-- **[Isa 45:23](../../passages/isaiah-45.wlc.md#v23)** in [Rom 14:11](../../passages/romans-14.kjv.md#v11); [Phil 2:10-11](../../passages/philippians-2.kjv.md#v10)
+- **[Isa 28:11-12](../../passages/isaiah-28.wlc.md#v11-12)** in [1 Cor 14:21](../../passages/1-corinthians-14.kjv.md#v21)
+- **[Isa 29:13](../../passages/isaiah-29.wlc.md#v13)** in [Matt 15:8-9](../../passages/matthew-15.kjv.md#v8-9); [Mark 7:6-7](../../passages/mark-7.kjv.md#v6-7)
+- **[Isa 40:3](../../passages/isaiah-40.wlc.md#v3)** in [Matt 3:3](../../passages/matthew-3.kjv.md#v3); [Mark 1:2-3](../../passages/mark-1.kjv.md#v2-3); [Luke 3:4-6](../../passages/luke-3.kjv.md#v4-6); [John 1:23](../../passages/john-1.md#v23)
+- **[Isa 40:6-8](../../passages/isaiah-40.wlc.md#v6-8)** in [1 Pet 1:24-25](../../passages/1-peter-1.kjv.md#v24-25); **[Isa 40:13](../../passages/isaiah-40.wlc.md#v13)** in [Rom 11:34](../../passages/romans-11.kjv.md#v34); [1 Cor 2:16](../../passages/1-corinthians-2.kjv.md#v16)
+- **[Isa 42:1-4](../../passages/isaiah-42.wlc.md#v1-4)** in [Matt 12:18-21](../../passages/matthew-12.kjv.md#v18-21)
+- **[Isa 45:23](../../passages/isaiah-45.wlc.md#v23)** in [Rom 14:11](../../passages/romans-14.kjv.md#v11); [Phil 2:10-11](../../passages/philippians-2.kjv.md#v10-11)
 - **[Isa 49:6](../../passages/isaiah-49.wlc.md#v6)** in [Luke 2:32](../../passages/luke-2.kjv.md#v32); [Acts 13:47](../../passages/acts-13.kjv.md#v47); **[Isa 49:8](../../passages/isaiah-49.wlc.md#v8)** in [2 Cor 6:2](../../passages/2-corinthians-6.kjv.md#v2)
 - **[Isa 52:5](../../passages/isaiah-52.wlc.md#v5)** in [Rom 2:24](../../passages/romans-2.kjv.md#v24); **[Isa 52:7](../../passages/isaiah-52.wlc.md#v7)** in [Rom 10:15](../../passages/romans-10.kjv.md#v15); **[Isa 52:11](../../passages/isaiah-52.wlc.md#v11)** in [2 Cor 6:17](../../passages/2-corinthians-6.kjv.md#v17)
-- **[Isa 53:1](../../passages/isaiah-53.wlc.md#v1)** in [John 12:38](../../passages/john-12.chinese-trad.md#v38); [Rom 10:16](../../passages/romans-10.kjv.md#v16); **[53:4](../../passages/isaiah-53.wlc.md#v4)** in [Matt 8:17](../../passages/matthew-8.kjv.md#v17); **[53:7-8](../../passages/isaiah-53.wlc.md#v7)** in [Acts 8:32-33](../../passages/acts-8.kjv.md#v32); **[53:9](../../passages/isaiah-53.wlc.md#v9)** in [1 Pet 2:22](../../passages/1-peter-2.kjv.md#v22); **[53:12](../../passages/isaiah-53.wlc.md#v12)** in [Luke 22:37](../../passages/luke-22.kjv.md#v37)
+- **[Isa 53:1](../../passages/isaiah-53.wlc.md#v1)** in [John 12:38](../../passages/john-12.chinese-trad.md#v38); [Rom 10:16](../../passages/romans-10.kjv.md#v16); **[53:4](../../passages/isaiah-53.wlc.md#v4)** in [Matt 8:17](../../passages/matthew-8.kjv.md#v17); **[53:7-8](../../passages/isaiah-53.wlc.md#v7-8)** in [Acts 8:32-33](../../passages/acts-8.kjv.md#v32-33); **[53:9](../../passages/isaiah-53.wlc.md#v9)** in [1 Pet 2:22](../../passages/1-peter-2.kjv.md#v22); **[53:12](../../passages/isaiah-53.wlc.md#v12)** in [Luke 22:37](../../passages/luke-22.kjv.md#v37)
 - **[Isa 54:1](../../passages/isaiah-54.wlc.md#v1)** in [Gal 4:27](../../passages/galatians-4.kjv.md#v27); **[Isa 55:3](../../passages/isaiah-55.wlc.md#v3)** in [Acts 13:34](../../passages/acts-13.kjv.md#v34)
 - **[Isa 56:7](../../passages/isaiah-56.wlc.md#v7)** in [Matt 21:13](../../passages/matthew-21.kjv.md#v13); [Mark 11:17](../../passages/mark-11.kjv.md#v17); [Luke 19:46](../../passages/luke-19.kjv.md#v46)
-- **[Isa 59:7-8](../../passages/isaiah-59.wlc.md#v7)** in [Rom 3:15-17](../../passages/romans-3.kjv.md#v15); **[Isa 59:20-21](../../passages/isaiah-59.wlc.md#v20)** in [Rom 11:26-27](../../passages/romans-11.kjv.md#v26)
-- **[Isa 61:1-2](../../passages/isaiah-61.wlc.md#v1)** in [Luke 4:18-19](../../passages/luke-4.kjv.md#v18)
+- **[Isa 59:7-8](../../passages/isaiah-59.wlc.md#v7-8)** in [Rom 3:15-17](../../passages/romans-3.kjv.md#v15-17); **[Isa 59:20-21](../../passages/isaiah-59.wlc.md#v20-21)** in [Rom 11:26-27](../../passages/romans-11.kjv.md#v26-27)
+- **[Isa 61:1-2](../../passages/isaiah-61.wlc.md#v1-2)** in [Luke 4:18-19](../../passages/luke-4.kjv.md#v18-19)
 - **[Isa 62:11](../../passages/isaiah-62.wlc.md#v11)** in [Matt 21:5](../../passages/matthew-21.kjv.md#v5)
 - **[Isa 64:4](../../passages/isaiah-64.wlc.md#v4)** in [1 Cor 2:9](../../passages/1-corinthians-2.kjv.md#v9)
-- **[Isa 65:1-2](../../passages/isaiah-65.wlc.md#v1)** in [Rom 10:20-21](../../passages/romans-10.kjv.md#v20)
-- **[Isa 66:1-2](../../passages/isaiah-66.wlc.md#v1)** in [Acts 7:49-50](../../passages/acts-7.kjv.md#v49); **[Isa 66:24](../../passages/isaiah-66.wlc.md#v24)** in [Mark 9:48](../../passages/mark-9.kjv.md#v48)
+- **[Isa 65:1-2](../../passages/isaiah-65.wlc.md#v1-2)** in [Rom 10:20-21](../../passages/romans-10.kjv.md#v20-21)
+- **[Isa 66:1-2](../../passages/isaiah-66.wlc.md#v1-2)** in [Acts 7:49-50](../../passages/acts-7.kjv.md#v49-50); **[Isa 66:24](../../passages/isaiah-66.wlc.md#v24)** in [Mark 9:48](../../passages/mark-9.kjv.md#v48)
 
 ### Outside Writings Related to Isaiah
 
@@ -120,7 +120,7 @@ Isaiah itself points to written records only in general terms ([8:1](../../passa
 **Outline.**
 
 1. Call and commission (1)
-2. Judgment on Judah (2–25), including the temple sermon (7) and the seventy years ([25:11-12](../../passages/jeremiah-25.wlc.md#v11))
+2. Judgment on Judah (2–25), including the temple sermon (7) and the seventy years ([25:11-12](../../passages/jeremiah-25.wlc.md#v11-12))
 3. Conflict, suffering, and hope (26–45): the letter to the exiles (29), the Book of Consolation and the new covenant (30–33), the siege and fall (34–39), flight to Egypt (40–45)
 4. Oracles against the nations (46–51)
 5. Historical appendix (52)
@@ -130,40 +130,40 @@ Isaiah itself points to written records only in general terms ([8:1](../../passa
 - Covenant unfaithfulness: Israel as an unfaithful spouse (2–3)
 - False prophets and false security in the temple ([7:4](../../passages/jeremiah-7.wlc.md#v4); [23](../../passages/jeremiah-23.wlc.md))
 - The deceitful heart ([17:9](../../passages/jeremiah-17.wlc.md#v9))
-- The new covenant written on the heart ([31:31-34](../../passages/jeremiah-31.wlc.md#v31))
+- The new covenant written on the heart ([31:31-34](../../passages/jeremiah-31.wlc.md#v31-34))
 - The suffering prophet (the "confessions," 11–20)
 
-**Christ in Jeremiah.** The new covenant ([31:31-34](../../passages/jeremiah-31.wlc.md#v31)) is established in Jesus' blood ([Luke 22:20](../../passages/luke-22.kjv.md#v20); [Heb 8:8-12](../../passages/hebrews-8.kjv.md#v8)). The righteous Branch of David ([23:5-6](../../passages/jeremiah-23.wlc.md#v5); [33:15-16](../../passages/jeremiah-33.wlc.md#v15)) is the coming King. Jeremiah's weeping over Jerusalem anticipates Jesus' tears ([Luke 19:41](../../passages/luke-19.kjv.md#v41)), and Jesus' temple cleansing quotes [Jeremiah 7:11](../../passages/jeremiah-7.wlc.md#v11) ([Matt 21:13](../../passages/matthew-21.kjv.md#v13)).
+**Christ in Jeremiah.** The new covenant ([31:31-34](../../passages/jeremiah-31.wlc.md#v31-34)) is established in Jesus' blood ([Luke 22:20](../../passages/luke-22.kjv.md#v20); [Heb 8:8-12](../../passages/hebrews-8.kjv.md#v8-12)). The righteous Branch of David ([23:5-6](../../passages/jeremiah-23.wlc.md#v5-6); [33:15-16](../../passages/jeremiah-33.wlc.md#v15-16)) is the coming King. Jeremiah's weeping over Jerusalem anticipates Jesus' tears ([Luke 19:41](../../passages/luke-19.kjv.md#v41)), and Jesus' temple cleansing quotes [Jeremiah 7:11](../../passages/jeremiah-7.wlc.md#v11) ([Matt 21:13](../../passages/matthew-21.kjv.md#v13)).
 
-**Key verses.** [1:5](../../passages/jeremiah-1.wlc.md#v5); [9:23-24](../../passages/jeremiah-9.wlc.md#v23); [17:9](../../passages/jeremiah-17.wlc.md#v9); [29:11](../../passages/jeremiah-29.wlc.md#v11); [31:31-34](../../passages/jeremiah-31.wlc.md#v31); [33:3](../../passages/jeremiah-33.wlc.md#v3).
+**Key verses.** [1:5](../../passages/jeremiah-1.wlc.md#v5); [9:23-24](../../passages/jeremiah-9.wlc.md#v23-24); [17:9](../../passages/jeremiah-17.wlc.md#v9); [29:11](../../passages/jeremiah-29.wlc.md#v11); [31:31-34](../../passages/jeremiah-31.wlc.md#v31-34); [33:3](../../passages/jeremiah-33.wlc.md#v3).
 
 **Baptist note.** The new covenant, in which "they shall all know me, from the least to the greatest" ([31:34](../../passages/jeremiah-31.wlc.md#v34)), supports the Baptist conviction that church membership is for the regenerate. [Jeremiah 29:11](../../passages/jeremiah-29.wlc.md#v11) was written to exiles who would remain in Babylon for seventy years; it expresses God's good purpose for His people, not a promise of personal ease.
 
 ### Looking Back: Earlier Scripture in Jeremiah
 
-- **Deuteronomy.** Jeremiah's language and covenant curses draw heavily on [Deut 28–30](../../passages/deuteronomy-28.wlc.md) (for example, [Jer 11:1-8](../../passages/jeremiah-11.wlc.md#v1); [5:15-17](../../passages/jeremiah-5.wlc.md#v15) and [Deut 28:49-52](../../passages/deuteronomy-28.wlc.md#v49)). His call ([1:9](../../passages/jeremiah-1.wlc.md#v9)) echoes the promise of a prophet like Moses ([Deut 18:18](../../passages/deuteronomy-18.wlc.md#v18)).
-- **Shiloh.** The temple sermon ([7:12-14](../../passages/jeremiah-7.wlc.md#v12)) recalls the fall of Shiloh ([1 Sam 4](../../passages/1-samuel-4.wlc.md)).
+- **Deuteronomy.** Jeremiah's language and covenant curses draw heavily on [Deut 28–30](../../passages/deuteronomy-28.wlc.md) (for example, [Jer 11:1-8](../../passages/jeremiah-11.wlc.md#v1-8); [5:15-17](../../passages/jeremiah-5.wlc.md#v15-17) and [Deut 28:49-52](../../passages/deuteronomy-28.wlc.md#v49-52)). His call ([1:9](../../passages/jeremiah-1.wlc.md#v9)) echoes the promise of a prophet like Moses ([Deut 18:18](../../passages/deuteronomy-18.wlc.md#v18)).
+- **Shiloh.** The temple sermon ([7:12-14](../../passages/jeremiah-7.wlc.md#v12-14)) recalls the fall of Shiloh ([1 Sam 4](../../passages/1-samuel-4.wlc.md)).
 - **Hosea.** The picture of Israel as an unfaithful wife ([Jer 2–3](../../passages/jeremiah-2.wlc.md)) develops [Hos 1–3](../../passages/hosea-1.wlc.md).
-- **Micah.** The elders cite [Mic 3:12](../../passages/micah-3.wlc.md#v12) to defend Jeremiah ([Jer 26:17-19](../../passages/jeremiah-26.wlc.md#v17)).
-- **Sodom** ([23:14](../../passages/jeremiah-23.wlc.md#v14); [49:18](../../passages/jeremiah-49.wlc.md#v18)), **Abrahamic covenant** ([33:25-26](../../passages/jeremiah-33.wlc.md#v25)), and **creation** ([31:35-37](../../passages/jeremiah-31.wlc.md#v35)) recall Genesis.
+- **Micah.** The elders cite [Mic 3:12](../../passages/micah-3.wlc.md#v12) to defend Jeremiah ([Jer 26:17-19](../../passages/jeremiah-26.wlc.md#v17-19)).
+- **Sodom** ([23:14](../../passages/jeremiah-23.wlc.md#v14); [49:18](../../passages/jeremiah-49.wlc.md#v18)), **Abrahamic covenant** ([33:25-26](../../passages/jeremiah-33.wlc.md#v25-26)), and **creation** ([31:35-37](../../passages/jeremiah-31.wlc.md#v35-37)) recall Genesis.
 
 ### Looking Forward: Jeremiah in the New Testament
 
-- **[Jer 31:15](../../passages/jeremiah-31.wlc.md#v15)** in [Matt 2:17-18](../../passages/matthew-2.kjv.md#v17)
-- **[Jer 31:31-34](../../passages/jeremiah-31.wlc.md#v31)** in [Luke 22:20](../../passages/luke-22.kjv.md#v20); [1 Cor 11:25](../../passages/1-corinthians-11.kjv.md#v25); [2 Cor 3:3](../../passages/2-corinthians-3.kjv.md#v3), [6](../../passages/2-corinthians-3.kjv.md#v6); [Heb 8:8-12](../../passages/hebrews-8.kjv.md#v8); [10:16-17](../../passages/hebrews-10.kjv.md#v16)
+- **[Jer 31:15](../../passages/jeremiah-31.wlc.md#v15)** in [Matt 2:17-18](../../passages/matthew-2.kjv.md#v17-18)
+- **[Jer 31:31-34](../../passages/jeremiah-31.wlc.md#v31-34)** in [Luke 22:20](../../passages/luke-22.kjv.md#v20); [1 Cor 11:25](../../passages/1-corinthians-11.kjv.md#v25); [2 Cor 3:3](../../passages/2-corinthians-3.kjv.md#v3), [6](../../passages/2-corinthians-3.kjv.md#v6); [Heb 8:8-12](../../passages/hebrews-8.kjv.md#v8-12); [10:16-17](../../passages/hebrews-10.kjv.md#v16-17)
 - **[Jer 7:11](../../passages/jeremiah-7.wlc.md#v11)** in [Matt 21:13](../../passages/matthew-21.kjv.md#v13); [Mark 11:17](../../passages/mark-11.kjv.md#v17); [Luke 19:46](../../passages/luke-19.kjv.md#v46)
-- **[Jer 9:23-24](../../passages/jeremiah-9.wlc.md#v23)** in [1 Cor 1:31](../../passages/1-corinthians-1.kjv.md#v31); [2 Cor 10:17](../../passages/2-corinthians-10.kjv.md#v17)
-- **[Jer 9:26](../../passages/jeremiah-9.wlc.md#v26); [4:4](../../passages/jeremiah-4.wlc.md#v4)** echoed in [Rom 2:28-29](../../passages/romans-2.kjv.md#v28)
+- **[Jer 9:23-24](../../passages/jeremiah-9.wlc.md#v23-24)** in [1 Cor 1:31](../../passages/1-corinthians-1.kjv.md#v31); [2 Cor 10:17](../../passages/2-corinthians-10.kjv.md#v17)
+- **[Jer 9:26](../../passages/jeremiah-9.wlc.md#v26); [4:4](../../passages/jeremiah-4.wlc.md#v4)** echoed in [Rom 2:28-29](../../passages/romans-2.kjv.md#v28-29)
 - **[Jer 5:21](../../passages/jeremiah-5.wlc.md#v21)** in [Mark 8:18](../../passages/mark-8.kjv.md#v18)
 - **[Jer 6:16](../../passages/jeremiah-6.wlc.md#v16)** in [Matt 11:29](../../passages/matthew-11.kjv.md#v29)
 - **[Jer 22:5](../../passages/jeremiah-22.wlc.md#v5)** in [Matt 23:38](../../passages/matthew-23.kjv.md#v38)
 - **[Jer 17:10](../../passages/jeremiah-17.wlc.md#v10)** in [Rev 2:23](../../passages/revelation-2.kjv.md#v23)
 - **[Jer 51:6](../../passages/jeremiah-51.wlc.md#v6), [45](../../passages/jeremiah-51.wlc.md#v45)** in [Rev 18:4](../../passages/revelation-18.kjv.md#v4); [Jer 50–51](../../passages/jeremiah-50.wlc.md) provides imagery for Babylon's fall in [Rev 17–18](../../passages/revelation-17.kjv.md)
-- **[Jer 32:6-9](../../passages/jeremiah-32.wlc.md#v6)** (the field at Anathoth), with [Zech 11:12-13](../../passages/zechariah-11.wlc.md#v12) and [Jer 18:2-3](../../passages/jeremiah-18.wlc.md#v2); [19:1-13](../../passages/jeremiah-19.wlc.md#v1), lies behind [Matt 27:9-10](../../passages/matthew-27.kjv.md#v9), which names Jeremiah
+- **[Jer 32:6-9](../../passages/jeremiah-32.wlc.md#v6-9)** (the field at Anathoth), with [Zech 11:12-13](../../passages/zechariah-11.wlc.md#v12-13) and [Jer 18:2-3](../../passages/jeremiah-18.wlc.md#v2-3); [19:1-13](../../passages/jeremiah-19.wlc.md#v1-13), lies behind [Matt 27:9-10](../../passages/matthew-27.kjv.md#v9-10), which names Jeremiah
 
 ### Outside Writings Related to Jeremiah
 
-Jeremiah mentions the scrolls he and Baruch wrote ([25:13](../../passages/jeremiah-25.wlc.md#v13); [30:2](../../passages/jeremiah-30.wlc.md#v2); [36:2](../../passages/jeremiah-36.wlc.md#v2); [45:1](../../passages/jeremiah-45.wlc.md#v1); [51:60-64](../../passages/jeremiah-51.wlc.md#v60)). Related writings:
+Jeremiah mentions the scrolls he and Baruch wrote ([25:13](../../passages/jeremiah-25.wlc.md#v13); [30:2](../../passages/jeremiah-30.wlc.md#v2); [36:2](../../passages/jeremiah-36.wlc.md#v2); [45:1](../../passages/jeremiah-45.wlc.md#v1); [51:60-64](../../passages/jeremiah-51.wlc.md#v60-64)). Related writings:
 
 - ***Baruch*** (Greek, 2nd–1st century BC) and the ***Letter of Jeremiah*** (against idols, often printed as Baruch 6): deuterocanonical books accepted by Roman Catholics and Orthodox but not Protestants. A Greek fragment of the Letter was found at Qumran (7Q2).
 - ***2 Baruch*** (the Syriac Apocalypse of Baruch, c. AD 100), ***3 Baruch*** (c. 1st–3rd century AD), and ***Paraleipomena of Jeremiah*** (4 Baruch, c. AD 100–130): later writings in Baruch's and Jeremiah's names. None is canonical.
@@ -174,7 +174,7 @@ Jeremiah mentions the scrolls he and Baruch wrote ([25:13](../../passages/jeremi
 
 ### Church Fathers on Jeremiah
 
-- **1 Clement 13** quotes [Jer 9:23-24](../../passages/jeremiah-9.wlc.md#v23) on humility.
+- **1 Clement 13** quotes [Jer 9:23-24](../../passages/jeremiah-9.wlc.md#v23-24) on humility.
 - **Justin Martyr** (*Dialogue with Trypho*, chs. 11–12, 78) cites the new covenant, and claims Jewish copyists deleted a passage from Jeremiah about the cross (a charge not confirmed by manuscripts).
 - **Irenaeus**, **Tertullian** (*Against Marcion* 3.19, on [Jer 11:19](../../passages/jeremiah-11.wlc.md#v19), "let us put wood in his bread"), and **Eusebius** (*Proof of the Gospel*) cite Jeremiah.
 - **Origen** (*Homilies on Jeremiah*: 20 in Greek and two in Jerome's Latin) is the main early commentator; his homilies treat Jeremiah's suffering and the soul.
@@ -197,7 +197,7 @@ Jeremiah mentions the scrolls he and Baruch wrote ([25:13](../../passages/jeremi
 
 1. The desolate city (1)
 2. The LORD's anger (2)
-3. The man of affliction and hope (3), with [3:22-33](../../passages/lamentations-3.wlc.md#v22) at the center
+3. The man of affliction and hope (3), with [3:22-33](../../passages/lamentations-3.wlc.md#v22-33) at the center
 4. The siege and its horrors (4)
 5. A prayer for restoration (5)
 
@@ -205,18 +205,18 @@ Jeremiah mentions the scrolls he and Baruch wrote ([25:13](../../passages/jeremi
 
 - Honest grief before God
 - Sin and its consequences: the covenant curses have come true
-- Hope in God's steadfast love, which is "new every morning" ([3:22-23](../../passages/lamentations-3.wlc.md#v22))
+- Hope in God's steadfast love, which is "new every morning" ([3:22-23](../../passages/lamentations-3.wlc.md#v22-23))
 - Prayer for restoration ([5:21](../../passages/lamentations-5.wlc.md#v21))
 
 **Christ in Lamentations.** The cry "Is it nothing to you, all you who pass by?" ([1:12](../../passages/lamentations-1.wlc.md#v12)) has often been read in light of the cross. The afflicted man who offers his cheek to the one who strikes ([3:30](../../passages/lamentations-3.wlc.md#v30)) anticipates Jesus ([Matt 5:39](../../passages/matthew-5.kjv.md#v39); [26:67](../../passages/matthew-26.kjv.md#v67)), and the mockers who wag their heads ([2:15](../../passages/lamentations-2.wlc.md#v15)) reappear at Calvary ([Matt 27:39](../../passages/matthew-27.kjv.md#v39)).
 
-**Key verses.** [1:12](../../passages/lamentations-1.wlc.md#v12); [3:22-26](../../passages/lamentations-3.wlc.md#v22); [3:31-33](../../passages/lamentations-3.wlc.md#v31); [5:21](../../passages/lamentations-5.wlc.md#v21).
+**Key verses.** [1:12](../../passages/lamentations-1.wlc.md#v12); [3:22-26](../../passages/lamentations-3.wlc.md#v22-26); [3:31-33](../../passages/lamentations-3.wlc.md#v31-33); [5:21](../../passages/lamentations-5.wlc.md#v21).
 
-**Baptist note.** Lamentations gives Christians permission to lament in worship, while grounding hope in God's faithful love, not in circumstances. It also teaches that God's discipline is just and, for His people, not final ([3:31-33](../../passages/lamentations-3.wlc.md#v31); [Heb 12:5-11](../../passages/hebrews-12.kjv.md#v5)).
+**Baptist note.** Lamentations gives Christians permission to lament in worship, while grounding hope in God's faithful love, not in circumstances. It also teaches that God's discipline is just and, for His people, not final ([3:31-33](../../passages/lamentations-3.wlc.md#v31-33); [Heb 12:5-11](../../passages/hebrews-12.kjv.md#v5-11)).
 
 ### Looking Back: Earlier Scripture in Lamentations
 
-- **Covenant curses** ([Lev 26:14-39](../../passages/leviticus-26.wlc.md#v14); [Deut 28:15-68](../../passages/deuteronomy-28.wlc.md#v15)) are the background for the siege and famine, including the horror of [4:10](../../passages/lamentations-4.wlc.md#v10) ([Deut 28:53-57](../../passages/deuteronomy-28.wlc.md#v53)).
+- **Covenant curses** ([Lev 26:14-39](../../passages/leviticus-26.wlc.md#v14-39); [Deut 28:15-68](../../passages/deuteronomy-28.wlc.md#v15-68)) are the background for the siege and famine, including the horror of [4:10](../../passages/lamentations-4.wlc.md#v10) ([Deut 28:53-57](../../passages/deuteronomy-28.wlc.md#v53-57)).
 - **Sodom** ([4:6](../../passages/lamentations-4.wlc.md#v6)) recalls [Gen 19](../../passages/genesis-19.wlc.md).
 - **Psalms of communal lament** such as [Ps 74](../../passages/psalms-74.chinese-trad.md) and 79 share the same events and language.
 - **Jeremiah** supplies the prophetic warnings now fulfilled.
@@ -273,23 +273,23 @@ The book names no outside source. Related writings:
 - The glory of the LORD, which leaves the temple and returns
 - "Then they will know that I am the LORD" (about 60 times)
 - Individual responsibility (ch. 18)
-- The watchman who warns ([3:17-21](../../passages/ezekiel-3.wlc.md#v17); [33:1-9](../../passages/ezekiel-33.wlc.md#v1))
-- A new heart and the Spirit ([36:25-27](../../passages/ezekiel-36.wlc.md#v25))
+- The watchman who warns ([3:17-21](../../passages/ezekiel-3.wlc.md#v17-21); [33:1-9](../../passages/ezekiel-33.wlc.md#v1-9))
+- A new heart and the Spirit ([36:25-27](../../passages/ezekiel-36.wlc.md#v25-27))
 - The shepherd and the restored people (34; 37)
 
-**Christ in Ezekiel.** God promises to set up one shepherd, David, over His flock ([34:23-24](../../passages/ezekiel-34.wlc.md#v23)), fulfilled in Christ, the Good Shepherd ([John 10:11](../../passages/john-10.chinese-trad.md#v11)). Ezekiel is called "son of man" about ninety times, a title Jesus applies to Himself. The glory that departs (ch. 10) is seen in the incarnation ([John 1:14](../../passages/john-1.md#v14)), and the river of life flowing from the temple ([47:1-12](../../passages/ezekiel-47.wlc.md#v1)) reappears in [Revelation 22:1-2](../../passages/revelation-22.kjv.md#v1).
+**Christ in Ezekiel.** God promises to set up one shepherd, David, over His flock ([34:23-24](../../passages/ezekiel-34.wlc.md#v23-24)), fulfilled in Christ, the Good Shepherd ([John 10:11](../../passages/john-10.chinese-trad.md#v11)). Ezekiel is called "son of man" about ninety times, a title Jesus applies to Himself. The glory that departs (ch. 10) is seen in the incarnation ([John 1:14](../../passages/john-1.md#v14)), and the river of life flowing from the temple ([47:1-12](../../passages/ezekiel-47.wlc.md#v1-12)) reappears in [Revelation 22:1-2](../../passages/revelation-22.kjv.md#v1-2).
 
-**Key verses.** [1:28](../../passages/ezekiel-1.wlc.md#v28); [18:20](../../passages/ezekiel-18.wlc.md#v20); [33:11](../../passages/ezekiel-33.wlc.md#v11); [34:11-16](../../passages/ezekiel-34.wlc.md#v11); [36:26-27](../../passages/ezekiel-36.wlc.md#v26); [37:4-6](../../passages/ezekiel-37.wlc.md#v4); [48:35](../../passages/ezekiel-48.wlc.md#v35).
+**Key verses.** [1:28](../../passages/ezekiel-1.wlc.md#v28); [18:20](../../passages/ezekiel-18.wlc.md#v20); [33:11](../../passages/ezekiel-33.wlc.md#v11); [34:11-16](../../passages/ezekiel-34.wlc.md#v11-16); [36:26-27](../../passages/ezekiel-36.wlc.md#v26-27); [37:4-6](../../passages/ezekiel-37.wlc.md#v4-6); [48:35](../../passages/ezekiel-48.wlc.md#v35).
 
-**Baptist note.** [Ezekiel 36:25-27](../../passages/ezekiel-36.wlc.md#v25) and 37 are foundational for the doctrine of regeneration, which Jesus links to being "born of water and the Spirit" ([John 3:5](../../passages/john-3.chinese-trad.md#v5)). The temple vision of chapters 40–48 is interpreted in different ways among Baptists: as a literal future temple (many dispensational premillennialists), as a symbolic picture of God's presence fulfilled in Christ and the church (many amillennialists), or as a vision of the age to come.
+**Baptist note.** [Ezekiel 36:25-27](../../passages/ezekiel-36.wlc.md#v25-27) and 37 are foundational for the doctrine of regeneration, which Jesus links to being "born of water and the Spirit" ([John 3:5](../../passages/john-3.chinese-trad.md#v5)). The temple vision of chapters 40–48 is interpreted in different ways among Baptists: as a literal future temple (many dispensational premillennialists), as a symbolic picture of God's presence fulfilled in Christ and the church (many amillennialists), or as a vision of the age to come.
 
 ### Looking Back: Earlier Scripture in Ezekiel
 
 - **Leviticus and Deuteronomy.** Priestly language ([Lev 17–26](../../passages/leviticus-17.wlc.md)) and covenant curses ([Lev 26](../../passages/leviticus-26.wlc.md); [Deut 28](../../passages/deuteronomy-28.wlc.md)) saturate the book.
-- **Exodus.** The glory that fills the tabernacle ([Exod 40:34-35](../../passages/exodus-40.wlc.md#v34)) leaves the temple in [Ezek 10](../../passages/ezekiel-10.wlc.md) and returns in [43:1-5](../../passages/ezekiel-43.wlc.md#v1).
+- **Exodus.** The glory that fills the tabernacle ([Exod 40:34-35](../../passages/exodus-40.wlc.md#v34-35)) leaves the temple in [Ezek 10](../../passages/ezekiel-10.wlc.md) and returns in [43:1-5](../../passages/ezekiel-43.wlc.md#v1-5).
 - **[Isaiah 6](../../passages/isaiah-6.wlc.md).** Ezekiel's call vision (1–3) parallels Isaiah's.
-- **Eden** ([28:13](../../passages/ezekiel-28.wlc.md#v13); [31:8-9](../../passages/ezekiel-31.wlc.md#v8); [36:35](../../passages/ezekiel-36.wlc.md#v35)), **Noah, Daniel, and Job** ([14:14](../../passages/ezekiel-14.wlc.md#v14), [20](../../passages/ezekiel-14.wlc.md#v20)), and **Sodom** ([16:46-56](../../passages/ezekiel-16.wlc.md#v46)) recall earlier history.
-- **Jeremiah.** [Ezek 34](../../passages/ezekiel-34.wlc.md) builds on [Jer 23:1-8](../../passages/jeremiah-23.wlc.md#v1); [Ezek 18:2](../../passages/ezekiel-18.wlc.md#v2) answers the proverb in [Jer 31:29-30](../../passages/jeremiah-31.wlc.md#v29).
+- **Eden** ([28:13](../../passages/ezekiel-28.wlc.md#v13); [31:8-9](../../passages/ezekiel-31.wlc.md#v8-9); [36:35](../../passages/ezekiel-36.wlc.md#v35)), **Noah, Daniel, and Job** ([14:14](../../passages/ezekiel-14.wlc.md#v14), [20](../../passages/ezekiel-14.wlc.md#v20)), and **Sodom** ([16:46-56](../../passages/ezekiel-16.wlc.md#v46-56)) recall earlier history.
+- **Jeremiah.** [Ezek 34](../../passages/ezekiel-34.wlc.md) builds on [Jer 23:1-8](../../passages/jeremiah-23.wlc.md#v1-8); [Ezek 18:2](../../passages/ezekiel-18.wlc.md#v2) answers the proverb in [Jer 31:29-30](../../passages/jeremiah-31.wlc.md#v29-30).
 - **Magog** ([38:2](../../passages/ezekiel-38.wlc.md#v2)) is found in the Table of Nations ([Gen 10:2](../../passages/genesis-10.wlc.md#v2)).
 
 ### Looking Forward: Ezekiel in the New Testament
@@ -297,15 +297,15 @@ The book names no outside source. Related writings:
 Ezekiel is quoted directly less often than it is echoed, especially in Revelation:
 
 - **[Ezek 20:11](../../passages/ezekiel-20.wlc.md#v11), [13](../../passages/ezekiel-20.wlc.md#v13), [21](../../passages/ezekiel-20.wlc.md#v21)** in [Rom 10:5](../../passages/romans-10.kjv.md#v5); [Gal 3:12](../../passages/galatians-3.kjv.md#v12)
-- **[Ezek 36:20-23](../../passages/ezekiel-36.wlc.md#v20)** in [Rom 2:24](../../passages/romans-2.kjv.md#v24)
-- **[Ezek 36:25-27](../../passages/ezekiel-36.wlc.md#v25)** echoed in [John 3:5](../../passages/john-3.chinese-trad.md#v5); [Heb 10:22](../../passages/hebrews-10.kjv.md#v22); [2 Cor 3:3](../../passages/2-corinthians-3.kjv.md#v3)
+- **[Ezek 36:20-23](../../passages/ezekiel-36.wlc.md#v20-23)** in [Rom 2:24](../../passages/romans-2.kjv.md#v24)
+- **[Ezek 36:25-27](../../passages/ezekiel-36.wlc.md#v25-27)** echoed in [John 3:5](../../passages/john-3.chinese-trad.md#v5); [Heb 10:22](../../passages/hebrews-10.kjv.md#v22); [2 Cor 3:3](../../passages/2-corinthians-3.kjv.md#v3)
 - **[Ezek 34](../../passages/ezekiel-34.wlc.md)** echoed in [John 10](../../passages/john-10.chinese-trad.md) (the Good Shepherd)
 - **[Ezek 28:2](../../passages/ezekiel-28.wlc.md#v2)** echoed in [2 Thess 2:4](../../passages/2-thessalonians-2.kjv.md#v4)
-- **[Ezek 1](../../passages/ezekiel-1.wlc.md)** in [Rev 4:6-8](../../passages/revelation-4.kjv.md#v6) (the four living creatures)
-- **[Ezek 2:8–3:3](../../passages/ezekiel-2.wlc.md#v8)** in [Rev 10:9-10](../../passages/revelation-10.kjv.md#v9) (eating the scroll)
+- **[Ezek 1](../../passages/ezekiel-1.wlc.md)** in [Rev 4:6-8](../../passages/revelation-4.kjv.md#v6-8) (the four living creatures)
+- **[Ezek 2:8–3:3](../../passages/ezekiel-2.wlc.md#v8-10)** in [Rev 10:9-10](../../passages/revelation-10.kjv.md#v9-10) (eating the scroll)
 - **[Ezek 9:4](../../passages/ezekiel-9.wlc.md#v4)** in [Rev 7:3](../../passages/revelation-7.kjv.md#v3); **[Ezek 37:5](../../passages/ezekiel-37.wlc.md#v5), [10](../../passages/ezekiel-37.wlc.md#v10)** in [Rev 11:11](../../passages/revelation-11.kjv.md#v11)
-- **[Ezek 27](../../passages/ezekiel-27.wlc.md)** (the lament over Tyre) in [Rev 18:9-19](../../passages/revelation-18.kjv.md#v9)
-- **[Ezek 38–39](../../passages/ezekiel-38.wlc.md)** in [Rev 19:17-21](../../passages/revelation-19.kjv.md#v17); [20:8](../../passages/revelation-20.kjv.md#v8) (Gog and Magog)
+- **[Ezek 27](../../passages/ezekiel-27.wlc.md)** (the lament over Tyre) in [Rev 18:9-19](../../passages/revelation-18.kjv.md#v9-19)
+- **[Ezek 38–39](../../passages/ezekiel-38.wlc.md)** in [Rev 19:17-21](../../passages/revelation-19.kjv.md#v17-21); [20:8](../../passages/revelation-20.kjv.md#v8) (Gog and Magog)
 - **[Ezek 40–48](../../passages/ezekiel-40.wlc.md)** in [Rev 21–22](../../passages/revelation-21.kjv.md) (the measuring of the city, the river of life, the tree of life)
 
 ### Outside Writings Related to Ezekiel
@@ -334,7 +334,7 @@ Ezekiel names no outside book. Related writings:
 
 **Name.** Hebrew *Daniyyel*, "God is my judge."
 
-**Author and date.** Daniel, taken to Babylon as a young man in 605 BC ([1:1-6](../../passages/daniel-1.wlc.md#v1)) and still active in the third year of Cyrus, 536 BC ([10:1](../../passages/daniel-10.wlc.md#v1)). Traditional date of writing: c. 530 BC. Critical scholars date the book to c. 165 BC, in the time of Antiochus IV, because of its detailed prophecies; Evangelicals reject this on several grounds: Jesus speaks of "Daniel the prophet" ([Matt 24:15](../../passages/matthew-24.kjv.md#v15)), Ezekiel mentions a Daniel (14:14, 20; 28:3), the book's accurate knowledge of Belshazzar (a co-regent not named in Greek histories but known from the Nabonidus Chronicle) fits a sixth-century author, and Daniel manuscripts at Qumran date to about 125 BC, leaving little time for a late composition to be accepted as Scripture. The book is written in Hebrew ([1:1–2:4a](../../passages/daniel-1.wlc.md#v1); [8–12](../../passages/daniel-8.wlc.md)) and Aramaic ([2:4b–7:28](../../passages/daniel-2.wlc.md#v4)).
+**Author and date.** Daniel, taken to Babylon as a young man in 605 BC ([1:1-6](../../passages/daniel-1.wlc.md#v1-6)) and still active in the third year of Cyrus, 536 BC ([10:1](../../passages/daniel-10.wlc.md#v1)). Traditional date of writing: c. 530 BC. Critical scholars date the book to c. 165 BC, in the time of Antiochus IV, because of its detailed prophecies; Evangelicals reject this on several grounds: Jesus speaks of "Daniel the prophet" ([Matt 24:15](../../passages/matthew-24.kjv.md#v15)), Ezekiel mentions a Daniel (14:14, 20; 28:3), the book's accurate knowledge of Belshazzar (a co-regent not named in Greek histories but known from the Nabonidus Chronicle) fits a sixth-century author, and Daniel manuscripts at Qumran date to about 125 BC, leaving little time for a late composition to be accepted as Scripture. The book is written in Hebrew ([1:1–2:4a](../../passages/daniel-1.wlc.md#v1-21); [8–12](../../passages/daniel-8.wlc.md)) and Aramaic ([2:4b–7:28](../../passages/daniel-2.wlc.md#v4-49)).
 
 **Background.** Daniel and his friends serve in the Babylonian and then Persian courts. The book teaches that the God of Israel rules world empires and preserves His faithful people in exile.
 
@@ -345,22 +345,22 @@ Ezekiel names no outside book. Related writings:
 
 **Key themes.**
 
-- God's sovereignty over kings and kingdoms ([4:34-35](../../passages/daniel-4.wlc.md#v34))
+- God's sovereignty over kings and kingdoms ([4:34-35](../../passages/daniel-4.wlc.md#v34-35))
 - Faithfulness under pressure: "But if not..." ([3:18](../../passages/daniel-3.wlc.md#v18))
-- The Son of Man and an everlasting kingdom ([7:13-14](../../passages/daniel-7.wlc.md#v13))
+- The Son of Man and an everlasting kingdom ([7:13-14](../../passages/daniel-7.wlc.md#v13-14))
 - Prayer and the seventy sevens (9)
-- Resurrection and judgment ([12:2-3](../../passages/daniel-12.wlc.md#v2))
+- Resurrection and judgment ([12:2-3](../../passages/daniel-12.wlc.md#v2-3))
 
-**Christ in Daniel.** The "son of man" who comes with the clouds and receives an everlasting kingdom ([7:13-14](../../passages/daniel-7.wlc.md#v13)) is the title Jesus uses of Himself ([Matt 26:64](../../passages/matthew-26.kjv.md#v64)). The stone cut without hands that fills the earth ([2:34-35](../../passages/daniel-2.wlc.md#v34), [44-45](../../passages/daniel-2.wlc.md#v44)) and the fourth figure in the furnace ([3:25](../../passages/daniel-3.wlc.md#v25)) are widely read as pointing to Christ, and [9:26](../../passages/daniel-9.wlc.md#v26) foretells the cutting off of the Messiah.
+**Christ in Daniel.** The "son of man" who comes with the clouds and receives an everlasting kingdom ([7:13-14](../../passages/daniel-7.wlc.md#v13-14)) is the title Jesus uses of Himself ([Matt 26:64](../../passages/matthew-26.kjv.md#v64)). The stone cut without hands that fills the earth ([2:34-35](../../passages/daniel-2.wlc.md#v34-35), [44-45](../../passages/daniel-2.wlc.md#v44-45)) and the fourth figure in the furnace ([3:25](../../passages/daniel-3.wlc.md#v25)) are widely read as pointing to Christ, and [9:26](../../passages/daniel-9.wlc.md#v26) foretells the cutting off of the Messiah.
 
-**Key verses.** [2:20-22](../../passages/daniel-2.wlc.md#v20); [3:17-18](../../passages/daniel-3.wlc.md#v17); [4:34-35](../../passages/daniel-4.wlc.md#v34); [6:26-27](../../passages/daniel-6.wlc.md#v26); [7:13-14](../../passages/daniel-7.wlc.md#v13); [9:24-27](../../passages/daniel-9.wlc.md#v24); [12:2-3](../../passages/daniel-12.wlc.md#v2).
+**Key verses.** [2:20-22](../../passages/daniel-2.wlc.md#v20-22); [3:17-18](../../passages/daniel-3.wlc.md#v17-18); [4:34-35](../../passages/daniel-4.wlc.md#v34-35); [6:26-27](../../passages/daniel-6.wlc.md#v26-27); [7:13-14](../../passages/daniel-7.wlc.md#v13-14); [9:24-27](../../passages/daniel-9.wlc.md#v24-27); [12:2-3](../../passages/daniel-12.wlc.md#v2-3).
 
-**Baptist note.** [Daniel 9:24-27](../../passages/daniel-9.wlc.md#v24) and the visions of chapters 7–12 are interpreted in different ways: as predictions of Christ's first coming and the fall of Jerusalem (many amillennialists), or with a gap before a future seventieth week (dispensational premillennialists), with historic premillennialists often seeing partial fulfillment. Baptists hold to the common hope: bodily resurrection ([12:2](../../passages/daniel-12.wlc.md#v2)), final judgment, and the everlasting kingdom of Christ.
+**Baptist note.** [Daniel 9:24-27](../../passages/daniel-9.wlc.md#v24-27) and the visions of chapters 7–12 are interpreted in different ways: as predictions of Christ's first coming and the fall of Jerusalem (many amillennialists), or with a gap before a future seventieth week (dispensational premillennialists), with historic premillennialists often seeing partial fulfillment. Baptists hold to the common hope: bodily resurrection ([12:2](../../passages/daniel-12.wlc.md#v2)), final judgment, and the everlasting kingdom of Christ.
 
 ### Looking Back: Earlier Scripture in Daniel
 
-- **Jeremiah.** Daniel explicitly studies "the books" and the seventy years of [Jer 25:11-12](../../passages/jeremiah-25.wlc.md#v11); [29:10](../../passages/jeremiah-29.wlc.md#v10) ([Dan 9:2](../../passages/daniel-9.wlc.md#v2)).
-- **The Law of Moses.** Daniel's prayer ([9:4-19](../../passages/daniel-9.wlc.md#v4)) recalls the covenant curses of [Lev 26](../../passages/leviticus-26.wlc.md) and [Deut 28–30](../../passages/deuteronomy-28.wlc.md) ("the curse... written in the Law of Moses," [9:11](../../passages/daniel-9.wlc.md#v11)).
+- **Jeremiah.** Daniel explicitly studies "the books" and the seventy years of [Jer 25:11-12](../../passages/jeremiah-25.wlc.md#v11-12); [29:10](../../passages/jeremiah-29.wlc.md#v10) ([Dan 9:2](../../passages/daniel-9.wlc.md#v2)).
+- **The Law of Moses.** Daniel's prayer ([9:4-19](../../passages/daniel-9.wlc.md#v4-19)) recalls the covenant curses of [Lev 26](../../passages/leviticus-26.wlc.md) and [Deut 28–30](../../passages/deuteronomy-28.wlc.md) ("the curse... written in the Law of Moses," [9:11](../../passages/daniel-9.wlc.md#v11)).
 - **Joseph.** Daniel's rise in a foreign court as an interpreter of dreams parallels [Gen 40–41](../../passages/genesis-40.wlc.md).
 - **Shinar** ([1:2](../../passages/daniel-1.wlc.md#v2)) recalls Babel ([Gen 10–11](../../passages/genesis-10.wlc.md)).
 - **The temple vessels** ([1:2](../../passages/daniel-1.wlc.md#v2)) recall [2 Kgs 24:13](../../passages/2-kings-24.wlc.md#v13) and [2 Chron 36:7](../../passages/2-chronicles-36.wlc.md#v7).
@@ -370,15 +370,15 @@ Ezekiel names no outside book. Related writings:
 - **[Dan 7:13](../../passages/daniel-7.wlc.md#v13)** in [Matt 24:30](../../passages/matthew-24.kjv.md#v30); [26:64](../../passages/matthew-26.kjv.md#v64); [Mark 13:26](../../passages/mark-13.kjv.md#v26); [14:62](../../passages/mark-14.kjv.md#v62); [Luke 21:27](../../passages/luke-21.kjv.md#v27); [Rev 1:7](../../passages/revelation-1.kjv.md#v7), [13](../../passages/revelation-1.kjv.md#v13); [14:14](../../passages/revelation-14.kjv.md#v14)
 - **[Dan 9:27](../../passages/daniel-9.wlc.md#v27); [11:31](../../passages/daniel-11.wlc.md#v31); [12:11](../../passages/daniel-12.wlc.md#v11)** (the abomination of desolation) in [Matt 24:15](../../passages/matthew-24.kjv.md#v15); [Mark 13:14](../../passages/mark-13.kjv.md#v14)
 - **[Dan 12:1](../../passages/daniel-12.wlc.md#v1)** in [Matt 24:21](../../passages/matthew-24.kjv.md#v21); [Mark 13:19](../../passages/mark-13.kjv.md#v19)
-- **[Dan 12:2](../../passages/daniel-12.wlc.md#v2)** in [John 5:28-29](../../passages/john-5.chinese-trad.md#v28); [Acts 24:15](../../passages/acts-24.kjv.md#v15); [Matt 25:46](../../passages/matthew-25.kjv.md#v46)
+- **[Dan 12:2](../../passages/daniel-12.wlc.md#v2)** in [John 5:28-29](../../passages/john-5.chinese-trad.md#v28-29); [Acts 24:15](../../passages/acts-24.kjv.md#v15); [Matt 25:46](../../passages/matthew-25.kjv.md#v46)
 - **[Dan 12:3](../../passages/daniel-12.wlc.md#v3)** in [Matt 13:43](../../passages/matthew-13.kjv.md#v43)
-- **[Dan 2:28-29](../../passages/daniel-2.wlc.md#v28), [44-45](../../passages/daniel-2.wlc.md#v44)** in [Rev 1:1](../../passages/revelation-1.kjv.md#v1); [Luke 1:33](../../passages/luke-1.kjv.md#v33)
+- **[Dan 2:28-29](../../passages/daniel-2.wlc.md#v28-29), [44-45](../../passages/daniel-2.wlc.md#v44-45)** in [Rev 1:1](../../passages/revelation-1.kjv.md#v1); [Luke 1:33](../../passages/luke-1.kjv.md#v33)
 - **[Dan 7:25](../../passages/daniel-7.wlc.md#v25); [12:7](../../passages/daniel-12.wlc.md#v7)** in [Rev 12:14](../../passages/revelation-12.kjv.md#v14); [13:5](../../passages/revelation-13.kjv.md#v5)
-- **[Dan 7:9-10](../../passages/daniel-7.wlc.md#v9)** in [Rev 5:11](../../passages/revelation-5.kjv.md#v11); [20:11](../../passages/revelation-20.kjv.md#v11)
+- **[Dan 7:9-10](../../passages/daniel-7.wlc.md#v9-10)** in [Rev 5:11](../../passages/revelation-5.kjv.md#v11); [20:11](../../passages/revelation-20.kjv.md#v11)
 - **[Dan 7:21](../../passages/daniel-7.wlc.md#v21)** in [Rev 13:7](../../passages/revelation-13.kjv.md#v7)
-- **[Dan 10:5-6](../../passages/daniel-10.wlc.md#v5)** in [Rev 1:13-15](../../passages/revelation-1.kjv.md#v13)
+- **[Dan 10:5-6](../../passages/daniel-10.wlc.md#v5-6)** in [Rev 1:13-15](../../passages/revelation-1.kjv.md#v13-15)
 - **[Dan 11:36](../../passages/daniel-11.wlc.md#v36)** in [2 Thess 2:4](../../passages/2-thessalonians-2.kjv.md#v4)
-- **[Dan 3](../../passages/daniel-3.wlc.md) and 6** alluded to in [Heb 11:33-34](../../passages/hebrews-11.kjv.md#v33) (shutting the mouths of lions and quenching the power of fire)
+- **[Dan 3](../../passages/daniel-3.wlc.md) and 6** alluded to in [Heb 11:33-34](../../passages/hebrews-11.kjv.md#v33-34) (shutting the mouths of lions and quenching the power of fire)
 - **[Dan 12:4](../../passages/daniel-12.wlc.md#v4), [9](../../passages/daniel-12.wlc.md#v9)** in [Rev 22:10](../../passages/revelation-22.kjv.md#v10) (sealing and unsealing the words)
 
 ### Outside Writings Related to Daniel
@@ -394,7 +394,7 @@ Daniel mentions "the books" of Jeremiah ([9:2](../../passages/daniel-9.wlc.md#v2
 
 ### Church Fathers on Daniel
 
-- **1 Clement** (ch. 45) cites Daniel in the lions' den and the three young men as examples of faithful endurance, and the **Epistle of Barnabas** (ch. 4) interprets [Dan 7:7-8](../../passages/daniel-7.wlc.md#v7) (the ten horns) as a warning about the end.
+- **1 Clement** (ch. 45) cites Daniel in the lions' den and the three young men as examples of faithful endurance, and the **Epistle of Barnabas** (ch. 4) interprets [Dan 7:7-8](../../passages/daniel-7.wlc.md#v7-8) (the ten horns) as a warning about the end.
 - **Hippolytus** (*Commentary on Daniel*, c. AD 204; *On Christ and Antichrist*) wrote the oldest surviving Christian commentary on any book of the Bible.
 - **Irenaeus** (*Against Heresies*, bk. 5) uses Daniel for his teaching on Antichrist.
 - **Tertullian** (*Against the Jews* 8), **Clement of Alexandria** (*Stromata* 1.21), **Julius Africanus**, and **Eusebius** (*Proof of the Gospel*, bk. 8) all discuss the seventy weeks.

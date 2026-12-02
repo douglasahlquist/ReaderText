@@ -4,7 +4,7 @@
 
 > **繁體 Traditional** · 和合本 (Chinese Union Version, 1919), traditional and simplified · Westminster Leningrad Codex (WLC) · World English Bible (WEB) · King James Version (KJV, 1769)
 
-> **Study notes:** [Psalms · Poetry & Wisdom](../studies/en/poetry-wisdom.md#psalms)
+> Study notes: [Psalms — Poetry & Wisdom](../studies/en/poetry-wisdom.md#psalms)
 
 ## 第1–12节 | Dì 1–12 jié | Verses 1–12
 

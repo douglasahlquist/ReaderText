@@ -1,0 +1,853 @@
+{
+ "kind": "characters",
+ "title": "자모 · The 40 letters",
+ "description": "The Korean letters (jamo): 14 consonants, 5 double consonants, 10 vowels and 11 compound vowels, in dictionary order.",
+ "language": "ko-KR",
+ "readingLabel": "Romanization",
+ "sources": [
+  "Names and sounds: the standard Korean alphabet (Revised Romanization)",
+  "Stroke shapes: drawn for this library"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "ㄱ",
+   "traditional": [
+    "ㄱ"
+   ],
+   "pinyin": [
+    "g / k"
+   ],
+   "english": "giyeok (기역) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "g / k",
+     "definitions": [
+      "name: 기역 (giyeok)",
+      "“g” at the start of a syllable, “k” at the end",
+      "example: 가방 gabang — bag"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "ㄴ",
+   "traditional": [
+    "ㄴ"
+   ],
+   "pinyin": [
+    "n"
+   ],
+   "english": "nieun (니은) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "n",
+     "definitions": [
+      "name: 니은 (nieun)",
+      "“n” at the start of a syllable, “n” at the end",
+      "example: 나무 namu — tree"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "ㄷ",
+   "traditional": [
+    "ㄷ"
+   ],
+   "pinyin": [
+    "d / t"
+   ],
+   "english": "digeut (디귿) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "d / t",
+     "definitions": [
+      "name: 디귿 (digeut)",
+      "“d” at the start of a syllable, “t” at the end",
+      "example: 다리 dari — leg; bridge"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "ㄹ",
+   "traditional": [
+    "ㄹ"
+   ],
+   "pinyin": [
+    "r / l"
+   ],
+   "english": "rieul (리을) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "r / l",
+     "definitions": [
+      "name: 리을 (rieul)",
+      "“r” at the start of a syllable, “l” at the end",
+      "example: 라면 ramyeon — ramen"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "ㅁ",
+   "traditional": [
+    "ㅁ"
+   ],
+   "pinyin": [
+    "m"
+   ],
+   "english": "mieum (미음) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "m",
+     "definitions": [
+      "name: 미음 (mieum)",
+      "“m” at the start of a syllable, “m” at the end",
+      "example: 말씀 malsseum — word (of God)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "ㅂ",
+   "traditional": [
+    "ㅂ"
+   ],
+   "pinyin": [
+    "b / p"
+   ],
+   "english": "bieup (비읍) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "b / p",
+     "definitions": [
+      "name: 비읍 (bieup)",
+      "“b” at the start of a syllable, “p” at the end",
+      "example: 바다 bada — sea"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "ㅅ",
+   "traditional": [
+    "ㅅ"
+   ],
+   "pinyin": [
+    "s / t"
+   ],
+   "english": "siot (시옷) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "s / t",
+     "definitions": [
+      "name: 시옷 (siot)",
+      "“s” at the start of a syllable, “t” at the end",
+      "example: 사랑 sarang — love"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "ㅇ",
+   "traditional": [
+    "ㅇ"
+   ],
+   "pinyin": [
+    "– / ng"
+   ],
+   "english": "ieung (이응) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "– / ng",
+     "definitions": [
+      "name: 이응 (ieung)",
+      "silent at the start of a syllable (a place-holder before a vowel); “ng” at the end",
+      "example: 아이 ai — child"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "simplified": "ㅈ",
+   "traditional": [
+    "ㅈ"
+   ],
+   "pinyin": [
+    "j / t"
+   ],
+   "english": "jieut (지읒) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "j / t",
+     "definitions": [
+      "name: 지읒 (jieut)",
+      "“j” at the start of a syllable, “t” at the end",
+      "example: 집 jip — house"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "simplified": "ㅊ",
+   "traditional": [
+    "ㅊ"
+   ],
+   "pinyin": [
+    "ch / t"
+   ],
+   "english": "chieut (치읓) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "ch / t",
+     "definitions": [
+      "name: 치읓 (chieut)",
+      "“ch” at the start of a syllable, “t” at the end",
+      "example: 책 chaek — book"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "simplified": "ㅋ",
+   "traditional": [
+    "ㅋ"
+   ],
+   "pinyin": [
+    "k"
+   ],
+   "english": "kieuk (키읔) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "k",
+     "definitions": [
+      "name: 키읔 (kieuk)",
+      "“k” at the start of a syllable, “k” at the end",
+      "example: 코 ko — nose"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "simplified": "ㅌ",
+   "traditional": [
+    "ㅌ"
+   ],
+   "pinyin": [
+    "t"
+   ],
+   "english": "tieut (티읕) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "t",
+     "definitions": [
+      "name: 티읕 (tieut)",
+      "“t” at the start of a syllable, “t” at the end",
+      "example: 토끼 tokki — rabbit"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "simplified": "ㅍ",
+   "traditional": [
+    "ㅍ"
+   ],
+   "pinyin": [
+    "p"
+   ],
+   "english": "pieup (피읖) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "p",
+     "definitions": [
+      "name: 피읖 (pieup)",
+      "“p” at the start of a syllable, “p” at the end",
+      "example: 포도 podo — grape"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "simplified": "ㅎ",
+   "traditional": [
+    "ㅎ"
+   ],
+   "pinyin": [
+    "h / t"
+   ],
+   "english": "hieut (히읗) · basic consonant",
+   "meanings": [
+    {
+     "pinyin": "h / t",
+     "definitions": [
+      "name: 히읗 (hieut)",
+      "“h” at the start of a syllable, “t” at the end",
+      "example: 하나님 Hananim — God"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "simplified": "ㄲ",
+   "traditional": [
+    "ㄲ"
+   ],
+   "pinyin": [
+    "kk / k"
+   ],
+   "english": "ssanggiyeok (쌍기역) · double consonant",
+   "meanings": [
+    {
+     "pinyin": "kk / k",
+     "definitions": [
+      "name: 쌍기역 (ssanggiyeok)",
+      "“kk” at the start of a syllable, “k” at the end",
+      "example: 꽃 kkot — flower"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "simplified": "ㄸ",
+   "traditional": [
+    "ㄸ"
+   ],
+   "pinyin": [
+    "tt"
+   ],
+   "english": "ssangdigeut (쌍디귿) · double consonant",
+   "meanings": [
+    {
+     "pinyin": "tt",
+     "definitions": [
+      "name: 쌍디귿 (ssangdigeut)",
+      "“tt” at the start of a syllable",
+      "example: 딸 ttal — daughter"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "simplified": "ㅃ",
+   "traditional": [
+    "ㅃ"
+   ],
+   "pinyin": [
+    "pp"
+   ],
+   "english": "ssangbieup (쌍비읍) · double consonant",
+   "meanings": [
+    {
+     "pinyin": "pp",
+     "definitions": [
+      "name: 쌍비읍 (ssangbieup)",
+      "“pp” at the start of a syllable",
+      "example: 빵 ppang — bread"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "simplified": "ㅆ",
+   "traditional": [
+    "ㅆ"
+   ],
+   "pinyin": [
+    "ss / t"
+   ],
+   "english": "ssangsiot (쌍시옷) · double consonant",
+   "meanings": [
+    {
+     "pinyin": "ss / t",
+     "definitions": [
+      "name: 쌍시옷 (ssangsiot)",
+      "“ss” at the start of a syllable, “t” at the end",
+      "example: 쌀 ssal — rice (uncooked)"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "simplified": "ㅉ",
+   "traditional": [
+    "ㅉ"
+   ],
+   "pinyin": [
+    "jj"
+   ],
+   "english": "ssangjieut (쌍지읒) · double consonant",
+   "meanings": [
+    {
+     "pinyin": "jj",
+     "definitions": [
+      "name: 쌍지읒 (ssangjieut)",
+      "“jj” at the start of a syllable",
+      "example: 짜다 jjada — to be salty"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "simplified": "ㅏ",
+   "traditional": [
+    "ㅏ"
+   ],
+   "pinyin": [
+    "a"
+   ],
+   "english": "a (아) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "a",
+     "definitions": [
+      "name: 아 (a)",
+      "sounds “a”; written with ㅇ before it when a syllable starts with the vowel (아)",
+      "example: 아버지 abeoji — father"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "simplified": "ㅑ",
+   "traditional": [
+    "ㅑ"
+   ],
+   "pinyin": [
+    "ya"
+   ],
+   "english": "ya (야) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "ya",
+     "definitions": [
+      "name: 야 (ya)",
+      "sounds “ya”; written with ㅇ before it when a syllable starts with the vowel (야)",
+      "example: 야구 yagu — baseball"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "simplified": "ㅓ",
+   "traditional": [
+    "ㅓ"
+   ],
+   "pinyin": [
+    "eo"
+   ],
+   "english": "eo (어) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "eo",
+     "definitions": [
+      "name: 어 (eo)",
+      "sounds “eo”; written with ㅇ before it when a syllable starts with the vowel (어)",
+      "example: 어머니 eomeoni — mother"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "simplified": "ㅕ",
+   "traditional": [
+    "ㅕ"
+   ],
+   "pinyin": [
+    "yeo"
+   ],
+   "english": "yeo (여) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "yeo",
+     "definitions": [
+      "name: 여 (yeo)",
+      "sounds “yeo”; written with ㅇ before it when a syllable starts with the vowel (여)",
+      "example: 여자 yeoja — woman"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "simplified": "ㅗ",
+   "traditional": [
+    "ㅗ"
+   ],
+   "pinyin": [
+    "o"
+   ],
+   "english": "o (오) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "o",
+     "definitions": [
+      "name: 오 (o)",
+      "sounds “o”; written with ㅇ before it when a syllable starts with the vowel (오)",
+      "example: 오이 oi — cucumber"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "simplified": "ㅛ",
+   "traditional": [
+    "ㅛ"
+   ],
+   "pinyin": [
+    "yo"
+   ],
+   "english": "yo (요) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "yo",
+     "definitions": [
+      "name: 요 (yo)",
+      "sounds “yo”; written with ㅇ before it when a syllable starts with the vowel (요)",
+      "example: 요리 yori — cooking"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "simplified": "ㅜ",
+   "traditional": [
+    "ㅜ"
+   ],
+   "pinyin": [
+    "u"
+   ],
+   "english": "u (우) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "u",
+     "definitions": [
+      "name: 우 (u)",
+      "sounds “u”; written with ㅇ before it when a syllable starts with the vowel (우)",
+      "example: 우유 uyu — milk"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "simplified": "ㅠ",
+   "traditional": [
+    "ㅠ"
+   ],
+   "pinyin": [
+    "yu"
+   ],
+   "english": "yu (유) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "yu",
+     "definitions": [
+      "name: 유 (yu)",
+      "sounds “yu”; written with ㅇ before it when a syllable starts with the vowel (유)",
+      "example: 유리 yuri — glass"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "simplified": "ㅡ",
+   "traditional": [
+    "ㅡ"
+   ],
+   "pinyin": [
+    "eu"
+   ],
+   "english": "eu (으) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "eu",
+     "definitions": [
+      "name: 으 (eu)",
+      "sounds “eu”; written with ㅇ before it when a syllable starts with the vowel (으)",
+      "example: 으뜸 eutteum — the best"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "simplified": "ㅣ",
+   "traditional": [
+    "ㅣ"
+   ],
+   "pinyin": [
+    "i"
+   ],
+   "english": "i (이) · basic vowel",
+   "meanings": [
+    {
+     "pinyin": "i",
+     "definitions": [
+      "name: 이 (i)",
+      "sounds “i”; written with ㅇ before it when a syllable starts with the vowel (이)",
+      "example: 이름 ireum — name"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "simplified": "ㅐ",
+   "traditional": [
+    "ㅐ"
+   ],
+   "pinyin": [
+    "ae"
+   ],
+   "english": "ae (애) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "ae",
+     "definitions": [
+      "name: 애 (ae)",
+      "sounds “ae”; written with ㅇ before it when a syllable starts with the vowel (애)",
+      "example: 개 gae — dog"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "simplified": "ㅒ",
+   "traditional": [
+    "ㅒ"
+   ],
+   "pinyin": [
+    "yae"
+   ],
+   "english": "yae (얘) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "yae",
+     "definitions": [
+      "name: 얘 (yae)",
+      "sounds “yae”; written with ㅇ before it when a syllable starts with the vowel (얘)",
+      "example: 얘기 yaegi — talk; story"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "simplified": "ㅔ",
+   "traditional": [
+    "ㅔ"
+   ],
+   "pinyin": [
+    "e"
+   ],
+   "english": "e (에) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "e",
+     "definitions": [
+      "name: 에 (e)",
+      "sounds “e”; written with ㅇ before it when a syllable starts with the vowel (에)",
+      "example: 게 ge — crab"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "simplified": "ㅖ",
+   "traditional": [
+    "ㅖ"
+   ],
+   "pinyin": [
+    "ye"
+   ],
+   "english": "ye (예) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "ye",
+     "definitions": [
+      "name: 예 (ye)",
+      "sounds “ye”; written with ㅇ before it when a syllable starts with the vowel (예)",
+      "example: 예수 Yesu — Jesus"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "simplified": "ㅘ",
+   "traditional": [
+    "ㅘ"
+   ],
+   "pinyin": [
+    "wa"
+   ],
+   "english": "wa (와) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "wa",
+     "definitions": [
+      "name: 와 (wa)",
+      "sounds “wa”; written with ㅇ before it when a syllable starts with the vowel (와)",
+      "example: 사과 sagwa — apple"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "simplified": "ㅙ",
+   "traditional": [
+    "ㅙ"
+   ],
+   "pinyin": [
+    "wae"
+   ],
+   "english": "wae (왜) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "wae",
+     "definitions": [
+      "name: 왜 (wae)",
+      "sounds “wae”; written with ㅇ before it when a syllable starts with the vowel (왜)",
+      "example: 왜 wae — why"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "simplified": "ㅚ",
+   "traditional": [
+    "ㅚ"
+   ],
+   "pinyin": [
+    "oe"
+   ],
+   "english": "oe (외) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "oe",
+     "definitions": [
+      "name: 외 (oe)",
+      "sounds “oe”; written with ㅇ before it when a syllable starts with the vowel (외)",
+      "example: 회사 hoesa — company"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "simplified": "ㅝ",
+   "traditional": [
+    "ㅝ"
+   ],
+   "pinyin": [
+    "wo"
+   ],
+   "english": "wo (워) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "wo",
+     "definitions": [
+      "name: 워 (wo)",
+      "sounds “wo”; written with ㅇ before it when a syllable starts with the vowel (워)",
+      "example: 원 won — won (Korean money); circle"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "simplified": "ㅞ",
+   "traditional": [
+    "ㅞ"
+   ],
+   "pinyin": [
+    "we"
+   ],
+   "english": "we (웨) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "we",
+     "definitions": [
+      "name: 웨 (we)",
+      "sounds “we”; written with ㅇ before it when a syllable starts with the vowel (웨)",
+      "example: 웨딩 weding — wedding"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "simplified": "ㅟ",
+   "traditional": [
+    "ㅟ"
+   ],
+   "pinyin": [
+    "wi"
+   ],
+   "english": "wi (위) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "wi",
+     "definitions": [
+      "name: 위 (wi)",
+      "sounds “wi”; written with ㅇ before it when a syllable starts with the vowel (위)",
+      "example: 귀 gwi — ear"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "simplified": "ㅢ",
+   "traditional": [
+    "ㅢ"
+   ],
+   "pinyin": [
+    "ui"
+   ],
+   "english": "ui (의) · compound vowel",
+   "meanings": [
+    {
+     "pinyin": "ui",
+     "definitions": [
+      "name: 의 (ui)",
+      "sounds “ui”; written with ㅇ before it when a syllable starts with the vowel (의)",
+      "example: 의사 uisa — doctor"
+     ]
+    }
+   ]
+  }
+ ]
+}

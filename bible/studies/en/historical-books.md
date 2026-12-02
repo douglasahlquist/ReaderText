@@ -12,7 +12,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Authorship.** Most of these books are anonymous. Jewish and Christian tradition names probable authors, and Scripture mentions prophetic record-keepers ([1 Chron 29:29](../../passages/1-chronicles-29.wlc.md#v29); [2 Chron 9:29](../../passages/2-chronicles-9.wlc.md#v29)). Evangelicals generally hold that the authors were inspired prophets or scribes working from earlier sources, and treat the attributions below as likely but not certain.
 
-**Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness of Scripture; Baptists read these books Christologically, seeing the Davidic line culminate in Jesus ([2 Sam 7](../../passages/2-samuel-7.wlc.md); [Luke 1:32-33](../../passages/luke-1.kjv.md#v32); [Matt 1:1](../../passages/matthew-1.kjv.md#v1)). The Old Testament nation Israel is not identical to the church: Baptists emphasize a regenerate church membership and a believers-only ordinance practice, so Israel's mixed covenant community is read as a type, not a template.
+**Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness of Scripture; Baptists read these books Christologically, seeing the Davidic line culminate in Jesus ([2 Sam 7](../../passages/2-samuel-7.wlc.md); [Luke 1:32-33](../../passages/luke-1.kjv.md#v32-33); [Matt 1:1](../../passages/matthew-1.kjv.md#v1)). The Old Testament nation Israel is not identical to the church: Baptists emphasize a regenerate church membership and a believers-only ordinance practice, so Israel's mixed covenant community is read as a type, not a template.
 
 **A note on the appendices.** The New Testament lists are standard cross-references (quotations plus clear allusions). Early church writers commented less on these books than on Genesis, Psalms, or Isaiah, so the patristic lists are shorter and name writers and works to explore; verify chapter-level references against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*) before quoting them.
 
@@ -24,9 +24,9 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Name.** Hebrew *Yehoshua* ("the LORD is salvation"), the same name as "Jesus" in Greek (*Iesous*).
 
-**Author and date.** Anonymous; tradition credits Joshua for most of it ([24:26](../../passages/joshua-24.wlc.md#v26)), with the account of his death ([24:29-33](../../passages/joshua-24.wlc.md#v29)) added by another, perhaps Eleazar's or Phinehas's circle. Events c. 1406–1380 BC; written c. 1380–1350 BC, since Rahab was still living ([6:25](../../passages/joshua-6.wlc.md#v25)) and Jebusites still held Jerusalem ([15:63](../../passages/joshua-15.wlc.md#v63)), implying a date before David (c. 1004 BC).
+**Author and date.** Anonymous; tradition credits Joshua for most of it ([24:26](../../passages/joshua-24.wlc.md#v26)), with the account of his death ([24:29-33](../../passages/joshua-24.wlc.md#v29-33)) added by another, perhaps Eleazar's or Phinehas's circle. Events c. 1406–1380 BC; written c. 1380–1350 BC, since Rahab was still living ([6:25](../../passages/joshua-6.wlc.md#v25)) and Jebusites still held Jerusalem ([15:63](../../passages/joshua-15.wlc.md#v63)), implying a date before David (c. 1004 BC).
 
-**Background.** After Moses' death, Joshua leads the new generation across the Jordan into the land promised to Abraham ([Gen 12:7](../../passages/genesis-12.wlc.md#v7); [15:18-21](../../passages/genesis-15.wlc.md#v18)). Canaanite culture was marked by idolatry, child sacrifice, and ritual immorality; the conquest is portrayed as a unique act of divine judgment ([Gen 15:16](../../passages/genesis-15.wlc.md#v16); [Deut 9:4-5](../../passages/deuteronomy-9.wlc.md#v4)) after centuries of patience.
+**Background.** After Moses' death, Joshua leads the new generation across the Jordan into the land promised to Abraham ([Gen 12:7](../../passages/genesis-12.wlc.md#v7); [15:18-21](../../passages/genesis-15.wlc.md#v18-21)). Canaanite culture was marked by idolatry, child sacrifice, and ritual immorality; the conquest is portrayed as a unique act of divine judgment ([Gen 15:16](../../passages/genesis-15.wlc.md#v16); [Deut 9:4-5](../../passages/deuteronomy-9.wlc.md#v4-5)) after centuries of patience.
 
 **Outline.**
 
@@ -43,19 +43,19 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - Rahab: grace for a Gentile who believes (ch. 2; [6:25](../../passages/joshua-6.wlc.md#v25))
 - Covenant loyalty: "Choose this day whom you will serve" ([24:15](../../passages/joshua-24.wlc.md#v15))
 
-**Christ in Joshua.** Joshua is a type of Jesus: both lead their people into rest ([Heb 4:8-9](../../passages/hebrews-4.kjv.md#v8)). The Commander of the LORD's army ([5:13-15](../../passages/joshua-5.wlc.md#v13)) is widely understood as a pre-incarnate appearance of Christ. Rahab's scarlet cord recalls Passover blood; the cities of refuge picture refuge in Christ.
+**Christ in Joshua.** Joshua is a type of Jesus: both lead their people into rest ([Heb 4:8-9](../../passages/hebrews-4.kjv.md#v8-9)). The Commander of the LORD's army ([5:13-15](../../passages/joshua-5.wlc.md#v13-15)) is widely understood as a pre-incarnate appearance of Christ. Rahab's scarlet cord recalls Passover blood; the cities of refuge picture refuge in Christ.
 
-**Key verses.** [1:8-9](../../passages/joshua-1.wlc.md#v8); [21:45](../../passages/joshua-21.wlc.md#v45); [24:15](../../passages/joshua-24.wlc.md#v15).
+**Key verses.** [1:8-9](../../passages/joshua-1.wlc.md#v8-9); [21:45](../../passages/joshua-21.wlc.md#v45); [24:15](../../passages/joshua-24.wlc.md#v15).
 
-**Baptist note.** Baptists treat the conquest as a unique, once-for-all judgment commanded by God for a specific people and time, not a model for the church, whose weapons are "not of the flesh" ([2 Cor 10:3-4](../../passages/2-corinthians-10.kjv.md#v3); [John 18:36](../../passages/john-18.chinese-trad.md#v36)). Joshua's "me and my house" ([24:15](../../passages/joshua-24.wlc.md#v15)) is a personal commitment of leadership, not a basis for infant membership: each person must believe.
+**Baptist note.** Baptists treat the conquest as a unique, once-for-all judgment commanded by God for a specific people and time, not a model for the church, whose weapons are "not of the flesh" ([2 Cor 10:3-4](../../passages/2-corinthians-10.kjv.md#v3-4); [John 18:36](../../passages/john-18.chinese-trad.md#v36)). Joshua's "me and my house" ([24:15](../../passages/joshua-24.wlc.md#v15)) is a personal commitment of leadership, not a basis for infant membership: each person must believe.
 
 ### Appendix: Joshua in the New Testament
 
 - **[Josh 1:5](../../passages/joshua-1.wlc.md#v5)** in [Heb 13:5](../../passages/hebrews-13.kjv.md#v5)
-- **[Josh 2](../../passages/joshua-2.wlc.md); [6:17-25](../../passages/joshua-6.wlc.md#v17) (Rahab)** in [Matt 1:5](../../passages/matthew-1.kjv.md#v5); [Heb 11:31](../../passages/hebrews-11.kjv.md#v31); [Jas 2:25](../../passages/james-2.kjv.md#v25)
+- **[Josh 2](../../passages/joshua-2.wlc.md); [6:17-25](../../passages/joshua-6.wlc.md#v17-25) (Rahab)** in [Matt 1:5](../../passages/matthew-1.kjv.md#v5); [Heb 11:31](../../passages/hebrews-11.kjv.md#v31); [Jas 2:25](../../passages/james-2.kjv.md#v25)
 - **[Josh 6:20](../../passages/joshua-6.wlc.md#v20)** in [Heb 11:30](../../passages/hebrews-11.kjv.md#v30)
 - **[Josh 3–24](../../passages/joshua-3.wlc.md) (conquest and entry)** summarized in [Acts 7:45](../../passages/acts-7.kjv.md#v45); [13:19](../../passages/acts-13.kjv.md#v19)
-- **[Josh 21:44](../../passages/joshua-21.wlc.md#v44); [22:4](../../passages/joshua-22.wlc.md#v4) (rest)** developed in [Heb 3:7–4:11](../../passages/hebrews-3.kjv.md#v7) (esp. [Heb 4:8](../../passages/hebrews-4.kjv.md#v8))
+- **[Josh 21:44](../../passages/joshua-21.wlc.md#v44); [22:4](../../passages/joshua-22.wlc.md#v4) (rest)** developed in [Heb 3:7–4:11](../../passages/hebrews-3.kjv.md#v7-19) (esp. [Heb 4:8](../../passages/hebrews-4.kjv.md#v8))
 
 ### Appendix: Joshua among the Early Church Fathers
 
@@ -79,8 +79,8 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Outline.**
 
-1. Prologue: incomplete obedience and the cycle introduced ([1:1–3:6](../../passages/judges-1.wlc.md#v1))
-2. The judges ([3:7–16:31](../../passages/judges-3.wlc.md#v7)): Othniel, Ehud, Deborah and Barak, Gideon, Jephthah, Samson, and others
+1. Prologue: incomplete obedience and the cycle introduced ([1:1–3:6](../../passages/judges-1.wlc.md#v1-36))
+2. The judges ([3:7–16:31](../../passages/judges-3.wlc.md#v7-31)): Othniel, Ehud, Deborah and Barak, Gideon, Jephthah, Samson, and others
 3. Epilogue: idolatry and moral chaos (17–21)
 
 **Key themes.**
@@ -91,17 +91,17 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - The need for a righteous king
 - God uses weak and flawed people (Gideon, Samson)
 
-**Christ in Judges.** The judges are imperfect "saviors" ([3:9](../../passages/judges-3.wlc.md#v9), [15](../../passages/judges-3.wlc.md#v15)) who point to the perfect Deliverer. The Angel of the LORD appears to Gideon ([6:11-24](../../passages/judges-6.wlc.md#v11)) and Samson's parents (13). The book's final verse longs for the King who will do what is right.
+**Christ in Judges.** The judges are imperfect "saviors" ([3:9](../../passages/judges-3.wlc.md#v9), [15](../../passages/judges-3.wlc.md#v15)) who point to the perfect Deliverer. The Angel of the LORD appears to Gideon ([6:11-24](../../passages/judges-6.wlc.md#v11-24)) and Samson's parents (13). The book's final verse longs for the King who will do what is right.
 
-**Key verses.** [2:16-19](../../passages/judges-2.wlc.md#v16); [6:12](../../passages/judges-6.wlc.md#v12); [21:25](../../passages/judges-21.wlc.md#v25).
+**Key verses.** [2:16-19](../../passages/judges-2.wlc.md#v16-19); [6:12](../../passages/judges-6.wlc.md#v12); [21:25](../../passages/judges-21.wlc.md#v25).
 
 **Baptist note.** "Everyone did what was right in his own eyes" ([21:25](../../passages/judges-21.wlc.md#v25)) is a warning against living by private authority. Baptists affirm both soul competency (each person answers to God) and Scripture as the final authority over every individual, congregation, and tradition. The ugly stories (Jephthah's vow, the Levite's concubine) are recorded as warnings, not examples.
 
 ### Appendix: Judges in the New Testament
 
-- **[Judg 4–16](../../passages/judges-4.wlc.md)** (Gideon, Barak, Samson, Jephthah) named together in [Heb 11:32-34](../../passages/hebrews-11.kjv.md#v32)
+- **[Judg 4–16](../../passages/judges-4.wlc.md)** (Gideon, Barak, Samson, Jephthah) named together in [Heb 11:32-34](../../passages/hebrews-11.kjv.md#v32-34)
 - **[Judg 2:16](../../passages/judges-2.wlc.md#v16); [3:9](../../passages/judges-3.wlc.md#v9)** summarized in [Acts 13:20](../../passages/acts-13.kjv.md#v20) ("he gave them judges until Samuel")
-- **[Judg 13:3-5](../../passages/judges-13.wlc.md#v3)** (Nazirite Samson) is often noted as a parallel to the angel's announcement about John the Baptist in [Luke 1:13-17](../../passages/luke-1.kjv.md#v13)
+- **[Judg 13:3-5](../../passages/judges-13.wlc.md#v3-5)** (Nazirite Samson) is often noted as a parallel to the angel's announcement about John the Baptist in [Luke 1:13-17](../../passages/luke-1.kjv.md#v13-17)
 
 ### Appendix: Judges among the Early Church Fathers
 
@@ -118,9 +118,9 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Name.** After the Moabite heroine, Ruth.
 
-**Author and date.** Anonymous; Jewish tradition says Samuel. Events c. 1100 BC "in the days when the judges ruled" ([1:1](../../passages/ruth-1.wlc.md#v1)). Written c. 1000 BC or soon after, since the genealogy ends with David ([4:17-22](../../passages/ruth-4.wlc.md#v17)) but not Solomon.
+**Author and date.** Anonymous; Jewish tradition says Samuel. Events c. 1100 BC "in the days when the judges ruled" ([1:1](../../passages/ruth-1.wlc.md#v1)). Written c. 1000 BC or soon after, since the genealogy ends with David ([4:17-22](../../passages/ruth-4.wlc.md#v17-22)) but not Solomon.
 
-**Background.** A famine drives Elimelech, Naomi, and their sons from Bethlehem to Moab. After the men die, Naomi returns with Ruth, a Moabite widow. Under Mosaic law, a near relative could redeem family land and marry a childless widow ([Lev 25:25](../../passages/leviticus-25.wlc.md#v25); [Deut 25:5-10](../../passages/deuteronomy-25.wlc.md#v5)). Ruth is a bright thread in a dark period.
+**Background.** A famine drives Elimelech, Naomi, and their sons from Bethlehem to Moab. After the men die, Naomi returns with Ruth, a Moabite widow. Under Mosaic law, a near relative could redeem family land and marry a childless widow ([Lev 25:25](../../passages/leviticus-25.wlc.md#v25); [Deut 25:5-10](../../passages/deuteronomy-25.wlc.md#v5-10)). Ruth is a bright thread in a dark period.
 
 **Outline.**
 
@@ -131,7 +131,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Key themes.**
 
-- *Hesed* (covenant loyalty) shown by Ruth, Boaz, and God ([1:16-17](../../passages/ruth-1.wlc.md#v16); [2:20](../../passages/ruth-2.wlc.md#v20); [3:10](../../passages/ruth-3.wlc.md#v10))
+- *Hesed* (covenant loyalty) shown by Ruth, Boaz, and God ([1:16-17](../../passages/ruth-1.wlc.md#v16-17); [2:20](../../passages/ruth-2.wlc.md#v20); [3:10](../../passages/ruth-3.wlc.md#v10))
 - Providence in ordinary events ("as it happened," [2:3](../../passages/ruth-2.wlc.md#v3))
 - The kinsman-redeemer
 - Gentile inclusion in God's people
@@ -139,14 +139,14 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Christ in Ruth.** Boaz is a picture of Christ our Redeemer, who buys back what was lost at His own cost. Ruth the Gentile enters the line of the Messiah ([Matt 1:5](../../passages/matthew-1.kjv.md#v5)), and the book ends with the genealogy that leads to David and ultimately Jesus.
 
-**Key verses.** [1:16-17](../../passages/ruth-1.wlc.md#v16); [3:11](../../passages/ruth-3.wlc.md#v11); [4:14-17](../../passages/ruth-4.wlc.md#v14).
+**Key verses.** [1:16-17](../../passages/ruth-1.wlc.md#v16-17); [3:11](../../passages/ruth-3.wlc.md#v11); [4:14-17](../../passages/ruth-4.wlc.md#v14-17).
 
 **Baptist note.** Ruth's conversion is an individual, voluntary commitment to God and His people ("your God my God"), consistent with the Baptist emphasis on personal faith. It also shows that God's saving purposes were never limited by ethnicity.
 
 ### Appendix: Ruth in the New Testament
 
-- **[Ruth 4:13-22](../../passages/ruth-4.wlc.md#v13)** in [Matt 1:5-6](../../passages/matthew-1.kjv.md#v5) (Salmon, Rahab, Boaz, Ruth, Obed, Jesse, David)
-- **[Ruth 4:17-22](../../passages/ruth-4.wlc.md#v17)** in [Luke 3:31-33](../../passages/luke-3.kjv.md#v31)
+- **[Ruth 4:13-22](../../passages/ruth-4.wlc.md#v13-22)** in [Matt 1:5-6](../../passages/matthew-1.kjv.md#v5-6) (Salmon, Rahab, Boaz, Ruth, Obed, Jesse, David)
+- **[Ruth 4:17-22](../../passages/ruth-4.wlc.md#v17-22)** in [Luke 3:31-33](../../passages/luke-3.kjv.md#v31-33)
 - Ruth is not directly quoted in the New Testament; the genealogies are its chief use.
 
 ### Appendix: Ruth among the Early Church Fathers
@@ -180,19 +180,19 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - Faith over fear (David and Goliath, ch. 17: "the battle is the LORD's," v. 47)
 - The danger of choosing leaders by appearance
 
-**Christ in 1 Samuel.** David the shepherd-king, anointed and rejected before he reigns, is a type of Christ. Hannah's song ([2:1-10](../../passages/1-samuel-2.wlc.md#v1)) speaks of God's "anointed" (Hebrew *mashiach*, v. 10). Samuel serves as prophet, priest, and judge, offices fulfilled together in Christ.
+**Christ in 1 Samuel.** David the shepherd-king, anointed and rejected before he reigns, is a type of Christ. Hannah's song ([2:1-10](../../passages/1-samuel-2.wlc.md#v1-10)) speaks of God's "anointed" (Hebrew *mashiach*, v. 10). Samuel serves as prophet, priest, and judge, offices fulfilled together in Christ.
 
 **Key verses.** [2:30](../../passages/1-samuel-2.wlc.md#v30); [3:10](../../passages/1-samuel-3.wlc.md#v10); [8:7](../../passages/1-samuel-8.wlc.md#v7); [15:22](../../passages/1-samuel-15.wlc.md#v22); [16:7](../../passages/1-samuel-16.wlc.md#v7); [17:47](../../passages/1-samuel-17.wlc.md#v47).
 
-**Baptist note.** Samuel's warning that human kings would take and take ([8:11-18](../../passages/1-samuel-8.wlc.md#v11)) supports the Baptist wariness of mixing church and state, and the conviction that Christ alone rules His church. Hannah's prayer is a model of private, heartfelt prayer without human intermediaries.
+**Baptist note.** Samuel's warning that human kings would take and take ([8:11-18](../../passages/1-samuel-8.wlc.md#v11-18)) supports the Baptist wariness of mixing church and state, and the conviction that Christ alone rules His church. Hannah's prayer is a model of private, heartfelt prayer without human intermediaries.
 
 ### Appendix: 1 Samuel in the New Testament
 
-- **[1 Sam 2:1-10](../../passages/1-samuel-2.wlc.md#v1)** echoed in Mary's Magnificat, [Luke 1:46-55](../../passages/luke-1.kjv.md#v46)
+- **[1 Sam 2:1-10](../../passages/1-samuel-2.wlc.md#v1-10)** echoed in Mary's Magnificat, [Luke 1:46-55](../../passages/luke-1.kjv.md#v46-55)
 - **[1 Sam 2:26](../../passages/1-samuel-2.wlc.md#v26)** echoed in [Luke 2:52](../../passages/luke-2.kjv.md#v52)
 - **[1 Sam 13:14](../../passages/1-samuel-13.wlc.md#v14)** in [Acts 13:22](../../passages/acts-13.kjv.md#v22)
 - **[1 Sam 16:7](../../passages/1-samuel-16.wlc.md#v7)** echoed in [Luke 16:15](../../passages/luke-16.kjv.md#v15); [Acts 1:24](../../passages/acts-1.kjv.md#v24)
-- **[1 Sam 21:1-6](../../passages/1-samuel-21.wlc.md#v1)** in [Matt 12:3-4](../../passages/matthew-12.kjv.md#v3); [Mark 2:25-26](../../passages/mark-2.kjv.md#v25); [Luke 6:3-4](../../passages/luke-6.kjv.md#v3)
+- **[1 Sam 21:1-6](../../passages/1-samuel-21.wlc.md#v1-6)** in [Matt 12:3-4](../../passages/matthew-12.kjv.md#v3-4); [Mark 2:25-26](../../passages/mark-2.kjv.md#v25-26); [Luke 6:3-4](../../passages/luke-6.kjv.md#v3-4)
 - **Samuel** named in [Acts 3:24](../../passages/acts-3.kjv.md#v24); [13:20](../../passages/acts-13.kjv.md#v20); [Heb 11:32](../../passages/hebrews-11.kjv.md#v32)
 - **[1 Sam 8](../../passages/1-samuel-8.wlc.md); [10](../../passages/1-samuel-10.wlc.md)** (the people ask for a king) in [Acts 13:21](../../passages/acts-13.kjv.md#v21)
 
@@ -210,7 +210,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 ## 2 Samuel
 
-**Author and date.** Anonymous; see 1 Samuel. Events c. 1010–970 BC (David's reign: 7½ years in Hebron, 33 in Jerusalem, [5:4-5](../../passages/2-samuel-5.wlc.md#v4)). Written after 930 BC from earlier sources, possibly including the court records and prophetic writings of Nathan and Gad.
+**Author and date.** Anonymous; see 1 Samuel. Events c. 1010–970 BC (David's reign: 7½ years in Hebron, 33 in Jerusalem, [5:4-5](../../passages/2-samuel-5.wlc.md#v4-5)). Written after 930 BC from earlier sources, possibly including the court records and prophetic writings of Nathan and Gad.
 
 **Background.** Saul is dead. David is crowned over Judah, then all Israel, takes Jerusalem (c. 1004 BC), and brings the Ark there. Israel is at its political height. The book then shows the cost of the king's failure.
 
@@ -223,21 +223,21 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Key themes.**
 
-- The Davidic covenant: an eternal house, throne, and kingdom ([7:12-16](../../passages/2-samuel-7.wlc.md#v12))
-- God's holiness and mercy: David's sin is forgiven ([12:13](../../passages/2-samuel-12.wlc.md#v13)) but not without consequences ([12:10-14](../../passages/2-samuel-12.wlc.md#v10))
+- The Davidic covenant: an eternal house, throne, and kingdom ([7:12-16](../../passages/2-samuel-7.wlc.md#v12-16))
+- God's holiness and mercy: David's sin is forgiven ([12:13](../../passages/2-samuel-12.wlc.md#v13)) but not without consequences ([12:10-14](../../passages/2-samuel-12.wlc.md#v10-14))
 - God's presence (the Ark)
-- Repentance (Nathan's parable, [12:1-15](../../passages/2-samuel-12.wlc.md#v1))
+- Repentance (Nathan's parable, [12:1-15](../../passages/2-samuel-12.wlc.md#v1-15))
 - The flawed king pointing beyond himself
 
-**Christ in 2 Samuel.** The Davidic covenant is the backbone of messianic hope: a Son of David whose kingdom has no end ([Luke 1:32-33](../../passages/luke-1.kjv.md#v32); [Acts 13:22-23](../../passages/acts-13.kjv.md#v22)). David's failures show that no mere human king can fulfill the promise; Jesus is the sinless Son of David who reigns forever.
+**Christ in 2 Samuel.** The Davidic covenant is the backbone of messianic hope: a Son of David whose kingdom has no end ([Luke 1:32-33](../../passages/luke-1.kjv.md#v32-33); [Acts 13:22-23](../../passages/acts-13.kjv.md#v22-23)). David's failures show that no mere human king can fulfill the promise; Jesus is the sinless Son of David who reigns forever.
 
-**Key verses.** [7:12-16](../../passages/2-samuel-7.wlc.md#v12); [12:7](../../passages/2-samuel-12.wlc.md#v7), [13](../../passages/2-samuel-12.wlc.md#v13); [22:2-3](../../passages/2-samuel-22.wlc.md#v2).
+**Key verses.** [7:12-16](../../passages/2-samuel-7.wlc.md#v12-16); [12:7](../../passages/2-samuel-12.wlc.md#v7), [13](../../passages/2-samuel-12.wlc.md#v13); [22:2-3](../../passages/2-samuel-22.wlc.md#v2-3).
 
-**Baptist note.** Baptists generally see the Davidic promises as fulfilled in Christ's present reign ([Acts 2:30-36](../../passages/acts-2.kjv.md#v30)) and final kingdom, while holding a range of views on Israel's future. [Psalm 51](../../passages/psalms-51.chinese-trad.md), tied to this story, shows repentance as the way back to God, not a ritual or sacrament.
+**Baptist note.** Baptists generally see the Davidic promises as fulfilled in Christ's present reign ([Acts 2:30-36](../../passages/acts-2.kjv.md#v30-36)) and final kingdom, while holding a range of views on Israel's future. [Psalm 51](../../passages/psalms-51.chinese-trad.md), tied to this story, shows repentance as the way back to God, not a ritual or sacrament.
 
 ### Appendix: 2 Samuel in the New Testament
 
-- **[2 Sam 7:12-16](../../passages/2-samuel-7.wlc.md#v12)** in [Luke 1:32-33](../../passages/luke-1.kjv.md#v32); [Acts 2:30](../../passages/acts-2.kjv.md#v30); [13:22-23](../../passages/acts-13.kjv.md#v22)
+- **[2 Sam 7:12-16](../../passages/2-samuel-7.wlc.md#v12-16)** in [Luke 1:32-33](../../passages/luke-1.kjv.md#v32-33); [Acts 2:30](../../passages/acts-2.kjv.md#v30); [13:22-23](../../passages/acts-13.kjv.md#v22-23)
 - **[2 Sam 7:14](../../passages/2-samuel-7.wlc.md#v14)** in [2 Cor 6:18](../../passages/2-corinthians-6.kjv.md#v18); [Heb 1:5](../../passages/hebrews-1.kjv.md#v5)
 - **[2 Sam 22:50](../../passages/2-samuel-22.wlc.md#v50)** (= [Ps 18:49](../../passages/psalms-18.chinese-trad.md#v49)) in [Rom 15:9](../../passages/romans-15.kjv.md#v9)
 - **[2 Sam 11](../../passages/2-samuel-11.wlc.md)** (Bathsheba, "the wife of Uriah") in [Matt 1:6](../../passages/matthew-1.kjv.md#v6)
@@ -261,7 +261,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Author and date.** Anonymous; Jewish tradition says Jeremiah. Events c. 971–853 BC. The final form comes from the exile, after 561 BC (the last events of 2 Kings, 25:27-30), compiled from sources such as "the Book of the Acts of Solomon" ([11:41](../../passages/1-kings-11.wlc.md#v41)) and "the Book of the Chronicles of the Kings of Israel/Judah" ([14:19](../../passages/1-kings-14.wlc.md#v19), [29](../../passages/1-kings-14.wlc.md#v29)).
 
-**Background.** The book opens with Solomon's accession and ends with the reign of Ahab's son Ahaziah. Solomon builds the temple (c. 966–959 BC), but his foreign wives lead his heart away ([11:1-8](../../passages/1-kings-11.wlc.md#v1)). After his death in c. 931/930 BC, the kingdom splits: Rehoboam in the south (Judah) and Jeroboam in the north (Israel).
+**Background.** The book opens with Solomon's accession and ends with the reign of Ahab's son Ahaziah. Solomon builds the temple (c. 966–959 BC), but his foreign wives lead his heart away ([11:1-8](../../passages/1-kings-11.wlc.md#v1-8)). After his death in c. 931/930 BC, the kingdom splits: Rehoboam in the south (Judah) and Jeroboam in the north (Israel).
 
 **Outline.**
 
@@ -271,13 +271,13 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Key themes.**
 
-- The temple and God's presence ([8:10-13](../../passages/1-kings-8.wlc.md#v10))
+- The temple and God's presence ([8:10-13](../../passages/1-kings-8.wlc.md#v10-13))
 - Wisdom and its limits: Solomon starts well, ends badly
 - Idolatry and its consequences
 - Prophets as God's voice to kings (Elijah)
 - Covenant faithfulness measured against David ([11:4](../../passages/1-kings-11.wlc.md#v4); [15:3](../../passages/1-kings-15.wlc.md#v3))
 
-**Christ in 1 Kings.** Jesus is "greater than Solomon" ([Matt 12:42](../../passages/matthew-12.kjv.md#v42)): greater in wisdom, a truer temple ([John 2:19-21](../../passages/john-2.chinese-trad.md#v19)), and a king whose heart never turns away. Elijah's ministry prefigures John the Baptist ([Luke 1:17](../../passages/luke-1.kjv.md#v17); [Mal 4:5-6](../../passages/malachi-4.wlc.md#v5)).
+**Christ in 1 Kings.** Jesus is "greater than Solomon" ([Matt 12:42](../../passages/matthew-12.kjv.md#v42)): greater in wisdom, a truer temple ([John 2:19-21](../../passages/john-2.chinese-trad.md#v19-21)), and a king whose heart never turns away. Elijah's ministry prefigures John the Baptist ([Luke 1:17](../../passages/luke-1.kjv.md#v17); [Mal 4:5-6](../../passages/malachi-4.wlc.md#v5-6)).
 
 **Key verses.** [3:9](../../passages/1-kings-3.wlc.md#v9); [8:27](../../passages/1-kings-8.wlc.md#v27); [11:4](../../passages/1-kings-11.wlc.md#v4); [18:21](../../passages/1-kings-18.wlc.md#v21), [39](../../passages/1-kings-18.wlc.md#v39); [19:12](../../passages/1-kings-19.wlc.md#v12).
 
@@ -285,12 +285,12 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 ### Appendix: 1 Kings in the New Testament
 
-- **[1 Kgs 8:27](../../passages/1-kings-8.wlc.md#v27); [6–8](../../passages/1-kings-6.wlc.md)** in [Acts 7:47-50](../../passages/acts-7.kjv.md#v47)
-- **[1 Kgs 10:1-13](../../passages/1-kings-10.wlc.md#v1) (Queen of Sheba)** in [Matt 12:42](../../passages/matthew-12.kjv.md#v42); [Luke 11:31](../../passages/luke-11.kjv.md#v31)
+- **[1 Kgs 8:27](../../passages/1-kings-8.wlc.md#v27); [6–8](../../passages/1-kings-6.wlc.md)** in [Acts 7:47-50](../../passages/acts-7.kjv.md#v47-50)
+- **[1 Kgs 10:1-13](../../passages/1-kings-10.wlc.md#v1-13) (Queen of Sheba)** in [Matt 12:42](../../passages/matthew-12.kjv.md#v42); [Luke 11:31](../../passages/luke-11.kjv.md#v31)
 - **Solomon's glory** in [Matt 6:29](../../passages/matthew-6.kjv.md#v29); [Luke 12:27](../../passages/luke-12.kjv.md#v27)
-- **[1 Kgs 17:1](../../passages/1-kings-17.wlc.md#v1); [18:1](../../passages/1-kings-18.wlc.md#v1)** in [Luke 4:25](../../passages/luke-4.kjv.md#v25); [Jas 5:17-18](../../passages/james-5.kjv.md#v17)
+- **[1 Kgs 17:1](../../passages/1-kings-17.wlc.md#v1); [18:1](../../passages/1-kings-18.wlc.md#v1)** in [Luke 4:25](../../passages/luke-4.kjv.md#v25); [Jas 5:17-18](../../passages/james-5.kjv.md#v17-18)
 - **[1 Kgs 17:9](../../passages/1-kings-17.wlc.md#v9)** in [Luke 4:26](../../passages/luke-4.kjv.md#v26)
-- **[1 Kgs 19:10](../../passages/1-kings-19.wlc.md#v10), [14](../../passages/1-kings-19.wlc.md#v14), [18](../../passages/1-kings-19.wlc.md#v18)** in [Rom 11:2-4](../../passages/romans-11.kjv.md#v2)
+- **[1 Kgs 19:10](../../passages/1-kings-19.wlc.md#v10), [14](../../passages/1-kings-19.wlc.md#v14), [18](../../passages/1-kings-19.wlc.md#v18)** in [Rom 11:2-4](../../passages/romans-11.kjv.md#v2-4)
 - **[1 Kgs 16–21](../../passages/1-kings-16.wlc.md) (Jezebel)** in [Rev 2:20](../../passages/revelation-2.kjv.md#v20)
 
 ### Appendix: 1 Kings among the Early Church Fathers
@@ -307,7 +307,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 ## 2 Kings
 
-**Author and date.** Anonymous; see 1 Kings. Events c. 853–560 BC. Final composition after 561 BC, since the book closes with Jehoiachin's release from prison in Babylon ([25:27-30](../../passages/2-kings-25.wlc.md#v27)).
+**Author and date.** Anonymous; see 1 Kings. Events c. 853–560 BC. Final composition after 561 BC, since the book closes with Jehoiachin's release from prison in Babylon ([25:27-30](../../passages/2-kings-25.wlc.md#v27-30)).
 
 **Background.** The northern kingdom (Israel) falls to Assyria in 722/721 BC after two centuries of idolatry; the southern kingdom (Judah) survives longer, with intermittent reform, but is conquered by Babylon, with Jerusalem and the temple destroyed in 586 BC. The ministries of Elisha, Isaiah, and others fall in this period.
 
@@ -319,25 +319,25 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Key themes.**
 
-- Prophetic word fulfilled: God's warnings through the prophets come true ([17:13-18](../../passages/2-kings-17.wlc.md#v13))
+- Prophetic word fulfilled: God's warnings through the prophets come true ([17:13-18](../../passages/2-kings-17.wlc.md#v13-18))
 - Judgment is deserved and patient: exile follows centuries of warning
 - The faithful remnant and reforming kings (Hezekiah, Josiah)
 - God's power over nations (the Assyrian army destroyed, [19:35](../../passages/2-kings-19.wlc.md#v35))
-- Hope in the Davidic line: "a lamp for David" ([8:19](../../passages/2-kings-8.wlc.md#v19)), and Jehoiachin released ([25:27-30](../../passages/2-kings-25.wlc.md#v27))
+- Hope in the Davidic line: "a lamp for David" ([8:19](../../passages/2-kings-8.wlc.md#v19)), and Jehoiachin released ([25:27-30](../../passages/2-kings-25.wlc.md#v27-30))
 
-**Christ in 2 Kings.** Elisha's miracles (feeding a hundred, [4:42-44](../../passages/2-kings-4.wlc.md#v42); raising a boy, [4:32-37](../../passages/2-kings-4.wlc.md#v32); cleansing Naaman, ch. 5) anticipate Christ's ministry. The surviving Davidic line, ending in Jehoiachin's release, keeps the promise of a coming King alive.
+**Christ in 2 Kings.** Elisha's miracles (feeding a hundred, [4:42-44](../../passages/2-kings-4.wlc.md#v42-44); raising a boy, [4:32-37](../../passages/2-kings-4.wlc.md#v32-37); cleansing Naaman, ch. 5) anticipate Christ's ministry. The surviving Davidic line, ending in Jehoiachin's release, keeps the promise of a coming King alive.
 
-**Key verses.** [2:11-12](../../passages/2-kings-2.wlc.md#v11); [5:15](../../passages/2-kings-5.wlc.md#v15); [6:16-17](../../passages/2-kings-6.wlc.md#v16); [17:7-8](../../passages/2-kings-17.wlc.md#v7); [19:19](../../passages/2-kings-19.wlc.md#v19); [22:11-13](../../passages/2-kings-22.wlc.md#v11).
+**Key verses.** [2:11-12](../../passages/2-kings-2.wlc.md#v11-12); [5:15](../../passages/2-kings-5.wlc.md#v15); [6:16-17](../../passages/2-kings-6.wlc.md#v16-17); [17:7-8](../../passages/2-kings-17.wlc.md#v7-8); [19:19](../../passages/2-kings-19.wlc.md#v19); [22:11-13](../../passages/2-kings-22.wlc.md#v11-13).
 
-**Baptist note.** Josiah's discovery of the Book of the Law ([22:8-13](../../passages/2-kings-22.wlc.md#v8)) shows reform begins with the Word of God read and obeyed, a pattern Baptists emphasize against reliance on tradition. The northern kingdom's "state religion" under Jeroboam is a warning against shaping worship to political convenience.
+**Baptist note.** Josiah's discovery of the Book of the Law ([22:8-13](../../passages/2-kings-22.wlc.md#v8-13)) shows reform begins with the Word of God read and obeyed, a pattern Baptists emphasize against reliance on tradition. The northern kingdom's "state religion" under Jeroboam is a warning against shaping worship to political convenience.
 
 ### Appendix: 2 Kings in the New Testament
 
-- **[2 Kgs 5:1-14](../../passages/2-kings-5.wlc.md#v1) (Naaman)** in [Luke 4:27](../../passages/luke-4.kjv.md#v27)
-- **[2 Kgs 1:10-12](../../passages/2-kings-1.wlc.md#v10) (fire from heaven)** in [Luke 9:54](../../passages/luke-9.kjv.md#v54)
-- **Elijah and Elisha** in [Luke 4:25-27](../../passages/luke-4.kjv.md#v25); [Jas 5:17-18](../../passages/james-5.kjv.md#v17); [Mal 4:5](../../passages/malachi-4.wlc.md#v5) fulfilled in John the Baptist, [Matt 11:14](../../passages/matthew-11.kjv.md#v14); [17:10-13](../../passages/matthew-17.kjv.md#v10)
+- **[2 Kgs 5:1-14](../../passages/2-kings-5.wlc.md#v1-14) (Naaman)** in [Luke 4:27](../../passages/luke-4.kjv.md#v27)
+- **[2 Kgs 1:10-12](../../passages/2-kings-1.wlc.md#v10-12) (fire from heaven)** in [Luke 9:54](../../passages/luke-9.kjv.md#v54)
+- **Elijah and Elisha** in [Luke 4:25-27](../../passages/luke-4.kjv.md#v25-27); [Jas 5:17-18](../../passages/james-5.kjv.md#v17-18); [Mal 4:5](../../passages/malachi-4.wlc.md#v5) fulfilled in John the Baptist, [Matt 11:14](../../passages/matthew-11.kjv.md#v14); [17:10-13](../../passages/matthew-17.kjv.md#v10-13)
 - **[2 Kgs 2:11](../../passages/2-kings-2.wlc.md#v11) (Elijah taken up)** and the Transfiguration, [Matt 17:3](../../passages/matthew-17.kjv.md#v3)
-- **[2 Kgs 4:42-44](../../passages/2-kings-4.wlc.md#v42)** is commonly compared with the feeding of the multitude, [Matt 14:17-21](../../passages/matthew-14.kjv.md#v17); [John 6:9](../../passages/john-6.chinese-trad.md#v9)
+- **[2 Kgs 4:42-44](../../passages/2-kings-4.wlc.md#v42-44)** is commonly compared with the feeding of the multitude, [Matt 14:17-21](../../passages/matthew-14.kjv.md#v17-21); [John 6:9](../../passages/john-6.chinese-trad.md#v9)
 - **[2 Kgs 9](../../passages/2-kings-9.wlc.md)** (Jezebel) in [Rev 2:20](../../passages/revelation-2.kjv.md#v20)
 - **[2 Kgs 17](../../passages/2-kings-17.wlc.md)** (the resettlement of Samaria) is the background to [John 4:9](../../passages/john-4.chinese-trad.md#v9)
 
@@ -356,7 +356,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Name.** The Hebrew title is *Divrei HaYamim* ("the events of the days"). The Septuagint called it *Paralipomena* ("things left out"), which gave the Latin name still found in older Bibles. The books were originally one scroll.
 
-**Author and date.** Anonymous; Jewish tradition credits Ezra (with Nehemiah finishing). Written after the exile, c. 450–400 BC (the genealogy in [3:17-24](../../passages/1-chronicles-3.wlc.md#v17) extends past Zerubbabel, and [2 Chron 36:22-23](../../passages/2-chronicles-36.wlc.md#v22) mentions Cyrus's decree). It covers Adam through David's death (c. 970 BC).
+**Author and date.** Anonymous; Jewish tradition credits Ezra (with Nehemiah finishing). Written after the exile, c. 450–400 BC (the genealogy in [3:17-24](../../passages/1-chronicles-3.wlc.md#v17-24) extends past Zerubbabel, and [2 Chron 36:22-23](../../passages/2-chronicles-36.wlc.md#v22-23) mentions Cyrus's decree). It covers Adam through David's death (c. 970 BC).
 
 **Background.** The first readers are the returned exiles, a small, struggling community in Judah with no king and a modest temple. Chronicles retells Israel's story to remind them who they are: heirs of the Abrahamic and Davidic promises, centered on temple worship and the line of David.
 
@@ -373,21 +373,21 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 - Continuity: the exile did not cancel God's promises
 - True worship: temple, priests, Levites, and music
-- The Davidic covenant ([17:11-14](../../passages/1-chronicles-17.wlc.md#v11))
+- The Davidic covenant ([17:11-14](../../passages/1-chronicles-17.wlc.md#v11-14))
 - Seeking the LORD ([28:9](../../passages/1-chronicles-28.wlc.md#v9))
-- Generosity and prayer ([29:10-20](../../passages/1-chronicles-29.wlc.md#v10))
+- Generosity and prayer ([29:10-20](../../passages/1-chronicles-29.wlc.md#v10-20))
 
-**Christ in 1 Chronicles.** The genealogies lead to David and the promised Son whose throne is forever ([17:12-14](../../passages/1-chronicles-17.wlc.md#v12)). Matthew and Luke build their genealogies of Jesus on these lists. David's preparation for a temple he would not build shows the pattern of one generation preparing for the greater work that follows.
+**Christ in 1 Chronicles.** The genealogies lead to David and the promised Son whose throne is forever ([17:12-14](../../passages/1-chronicles-17.wlc.md#v12-14)). Matthew and Luke build their genealogies of Jesus on these lists. David's preparation for a temple he would not build shows the pattern of one generation preparing for the greater work that follows.
 
-**Key verses.** [16:8-11](../../passages/1-chronicles-16.wlc.md#v8); [17:11-14](../../passages/1-chronicles-17.wlc.md#v11); [28:9](../../passages/1-chronicles-28.wlc.md#v9); [29:11-13](../../passages/1-chronicles-29.wlc.md#v11).
+**Key verses.** [16:8-11](../../passages/1-chronicles-16.wlc.md#v8-11); [17:11-14](../../passages/1-chronicles-17.wlc.md#v11-14); [28:9](../../passages/1-chronicles-28.wlc.md#v9); [29:11-13](../../passages/1-chronicles-29.wlc.md#v11-13).
 
-**Baptist note.** The Chronicler's omission of David's sins with Bathsheba and of Absalom's revolt reflects his purpose (encouraging hope), not a denial of those events, which Samuel records in full. For Baptists, the temple foreshadows the church, the people in whom God dwells ([1 Cor 3:16](../../passages/1-corinthians-3.kjv.md#v16); [Eph 2:19-22](../../passages/ephesians-2.kjv.md#v19)), where worship is centered on Christ the one Mediator.
+**Baptist note.** The Chronicler's omission of David's sins with Bathsheba and of Absalom's revolt reflects his purpose (encouraging hope), not a denial of those events, which Samuel records in full. For Baptists, the temple foreshadows the church, the people in whom God dwells ([1 Cor 3:16](../../passages/1-corinthians-3.kjv.md#v16); [Eph 2:19-22](../../passages/ephesians-2.kjv.md#v19-22)), where worship is centered on Christ the one Mediator.
 
 ### Appendix: 1 Chronicles in the New Testament
 
-- **[1 Chron 1–3](../../passages/1-chronicles-1.wlc.md)** genealogies underlie [Matt 1:1-17](../../passages/matthew-1.kjv.md#v1) and [Luke 3:23-38](../../passages/luke-3.kjv.md#v23)
+- **[1 Chron 1–3](../../passages/1-chronicles-1.wlc.md)** genealogies underlie [Matt 1:1-17](../../passages/matthew-1.kjv.md#v1-17) and [Luke 3:23-38](../../passages/luke-3.kjv.md#v23-38)
 - **[1 Chron 17:13](../../passages/1-chronicles-17.wlc.md#v13)** (parallel to [2 Sam 7:14](../../passages/2-samuel-7.wlc.md#v14)) in [Heb 1:5](../../passages/hebrews-1.kjv.md#v5)
-- **[1 Chron 16:34](../../passages/1-chronicles-16.wlc.md#v34), [41](../../passages/1-chronicles-16.wlc.md#v41); [29:10-13](../../passages/1-chronicles-29.wlc.md#v10)** are echoed in New Testament doxologies (compare [Matt 6:13](../../passages/matthew-6.kjv.md#v13) in some manuscripts; [Rev 5:12-13](../../passages/revelation-5.kjv.md#v12))
+- **[1 Chron 16:34](../../passages/1-chronicles-16.wlc.md#v34), [41](../../passages/1-chronicles-16.wlc.md#v41); [29:10-13](../../passages/1-chronicles-29.wlc.md#v10-13)** are echoed in New Testament doxologies (compare [Matt 6:13](../../passages/matthew-6.kjv.md#v13) in some manuscripts; [Rev 5:12-13](../../passages/revelation-5.kjv.md#v12-13))
 - Chronicles is seldom quoted directly in the New Testament; its influence is largely through the genealogies and the Davidic promise.
 
 ### Appendix: 1 Chronicles among the Early Church Fathers
@@ -411,29 +411,29 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 1. Solomon and the temple (1–9): wisdom, building, dedication prayer (6), God's reply (7)
 2. The kings of Judah (10–36): Rehoboam to Zedekiah, with long accounts of Asa, Jehoshaphat, Joash, Hezekiah, and Josiah
-3. Exile and the decree of Cyrus ([36:15-23](../../passages/2-chronicles-36.wlc.md#v15))
+3. Exile and the decree of Cyrus ([36:15-23](../../passages/2-chronicles-36.wlc.md#v15-23))
 
 **Key themes.**
 
 - The temple as the center of worship
 - Repentance and restoration: "If my people who are called by my name humble themselves..." ([7:14](../../passages/2-chronicles-7.wlc.md#v14))
 - Seeking God brings blessing; forsaking Him brings discipline ([15:2](../../passages/2-chronicles-15.wlc.md#v2))
-- Prophetic warnings ignored ([36:15-16](../../passages/2-chronicles-36.wlc.md#v15))
+- Prophetic warnings ignored ([36:15-16](../../passages/2-chronicles-36.wlc.md#v15-16))
 - Hope after exile: the closing call to "go up" ([36:23](../../passages/2-chronicles-36.wlc.md#v23))
 
-**Christ in 2 Chronicles.** The temple and the wise king point to Christ, the true temple ([John 2:19-21](../../passages/john-2.chinese-trad.md#v19)) and the greater Solomon. In the Hebrew Bible, Chronicles is the last book, so Jesus' phrase "from the blood of Abel to the blood of Zechariah" ([Matt 23:35](../../passages/matthew-23.kjv.md#v35)) spans the Bible from beginning to end, and Zechariah's murder is recorded in [2 Chron 24:20-22](../../passages/2-chronicles-24.wlc.md#v20). The book ends with an open door and the hope of return and restoration.
+**Christ in 2 Chronicles.** The temple and the wise king point to Christ, the true temple ([John 2:19-21](../../passages/john-2.chinese-trad.md#v19-21)) and the greater Solomon. In the Hebrew Bible, Chronicles is the last book, so Jesus' phrase "from the blood of Abel to the blood of Zechariah" ([Matt 23:35](../../passages/matthew-23.kjv.md#v35)) spans the Bible from beginning to end, and Zechariah's murder is recorded in [2 Chron 24:20-22](../../passages/2-chronicles-24.wlc.md#v20-22). The book ends with an open door and the hope of return and restoration.
 
-**Key verses.** [7:14](../../passages/2-chronicles-7.wlc.md#v14); [16:9](../../passages/2-chronicles-16.wlc.md#v9); [20:15](../../passages/2-chronicles-20.wlc.md#v15), [17](../../passages/2-chronicles-20.wlc.md#v17); [34:31-33](../../passages/2-chronicles-34.wlc.md#v31).
+**Key verses.** [7:14](../../passages/2-chronicles-7.wlc.md#v14); [16:9](../../passages/2-chronicles-16.wlc.md#v9); [20:15](../../passages/2-chronicles-20.wlc.md#v15), [17](../../passages/2-chronicles-20.wlc.md#v17); [34:31-33](../../passages/2-chronicles-34.wlc.md#v31-33).
 
 **Baptist note.** [2 Chron 7:14](../../passages/2-chronicles-7.wlc.md#v14) is often applied directly to modern nations. Many Evangelical scholars caution that the promise was given to Israel under the Mosaic covenant concerning the temple and land; the principle that God hears humble repentance is true for all, but the promise of national healing is not made to any modern country. Baptists also see in the Chronicler's emphasis on Spirit-led worship a pattern for congregational, Scripture-centered worship.
 
 ### Appendix: 2 Chronicles in the New Testament
 
-- **[2 Chron 24:20-22](../../passages/2-chronicles-24.wlc.md#v20)** in [Matt 23:35](../../passages/matthew-23.kjv.md#v35); [Luke 11:51](../../passages/luke-11.kjv.md#v51)
+- **[2 Chron 24:20-22](../../passages/2-chronicles-24.wlc.md#v20-22)** in [Matt 23:35](../../passages/matthew-23.kjv.md#v35); [Luke 11:51](../../passages/luke-11.kjv.md#v51)
 - **[2 Chron 19:7](../../passages/2-chronicles-19.wlc.md#v7)** (God shows no partiality), echoed in [Acts 10:34](../../passages/acts-10.kjv.md#v34); [Rom 2:11](../../passages/romans-2.kjv.md#v11); [Eph 6:9](../../passages/ephesians-6.kjv.md#v9); [Col 3:25](../../passages/colossians-3.kjv.md#v25)
 - **[2 Chron 20:7](../../passages/2-chronicles-20.wlc.md#v7)** (Abraham, God's friend), echoed in [Jas 2:23](../../passages/james-2.kjv.md#v23)
-- **[2 Chron 9:1-12](../../passages/2-chronicles-9.wlc.md#v1) (Queen of Sheba)** is the parallel of [1 Kgs 10](../../passages/1-kings-10.wlc.md), used in [Matt 12:42](../../passages/matthew-12.kjv.md#v42); [Luke 11:31](../../passages/luke-11.kjv.md#v31)
-- **[2 Chron 36:15-16](../../passages/2-chronicles-36.wlc.md#v15)** (messengers mocked and rejected) compare [Matt 21:33-41](../../passages/matthew-21.kjv.md#v33); [23:34-37](../../passages/matthew-23.kjv.md#v34)
+- **[2 Chron 9:1-12](../../passages/2-chronicles-9.wlc.md#v1-12) (Queen of Sheba)** is the parallel of [1 Kgs 10](../../passages/1-kings-10.wlc.md), used in [Matt 12:42](../../passages/matthew-12.kjv.md#v42); [Luke 11:31](../../passages/luke-11.kjv.md#v31)
+- **[2 Chron 36:15-16](../../passages/2-chronicles-36.wlc.md#v15-16)** (messengers mocked and rejected) compare [Matt 21:33-41](../../passages/matthew-21.kjv.md#v33-41); [23:34-37](../../passages/matthew-23.kjv.md#v34-37)
 
 ### Appendix: 2 Chronicles among the Early Church Fathers
 
@@ -449,9 +449,9 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Name.** After Ezra the priest and scribe. In the Hebrew canon, Ezra and Nehemiah form one book.
 
-**Author and date.** Anonymous; Jewish tradition and many Evangelicals say Ezra, who writes in the first person in chapters 7–9 and is described in [7:6](../../passages/ezra-7.wlc.md#v6), [10](../../passages/ezra-7.wlc.md#v10). The book covers 538–c. 457 BC and was written c. 440–420 BC. It contains Aramaic sections ([4:8–6:18](../../passages/ezra-4.wlc.md#v8); [7:12-26](../../passages/ezra-7.wlc.md#v12)) quoting Persian correspondence.
+**Author and date.** Anonymous; Jewish tradition and many Evangelicals say Ezra, who writes in the first person in chapters 7–9 and is described in [7:6](../../passages/ezra-7.wlc.md#v6), [10](../../passages/ezra-7.wlc.md#v10). The book covers 538–c. 457 BC and was written c. 440–420 BC. It contains Aramaic sections ([4:8–6:18](../../passages/ezra-4.wlc.md#v8-24); [7:12-26](../../passages/ezra-7.wlc.md#v12-26)) quoting Persian correspondence.
 
-**Background.** In 538 BC, Cyrus of Persia decrees that Jewish exiles may return to rebuild the temple ([1:1-4](../../passages/ezra-1.wlc.md#v1)), fulfilling Jeremiah's prediction of seventy years ([Jer 25:11-12](../../passages/jeremiah-25.wlc.md#v11); [29:10](../../passages/jeremiah-29.wlc.md#v10)). A first group under Zerubbabel returns and lays the temple foundation; opposition halts work until Haggai and Zechariah encourage the people, and the temple is finished in 516/515 BC. About sixty years later, Ezra arrives in 458/457 BC, in the seventh year of Artaxerxes I.
+**Background.** In 538 BC, Cyrus of Persia decrees that Jewish exiles may return to rebuild the temple ([1:1-4](../../passages/ezra-1.wlc.md#v1-4)), fulfilling Jeremiah's prediction of seventy years ([Jer 25:11-12](../../passages/jeremiah-25.wlc.md#v11-12); [29:10](../../passages/jeremiah-29.wlc.md#v10)). A first group under Zerubbabel returns and lays the temple foundation; opposition halts work until Haggai and Zechariah encourage the people, and the temple is finished in 516/515 BC. About sixty years later, Ezra arrives in 458/457 BC, in the seventh year of Artaxerxes I.
 
 **Outline.**
 
@@ -464,18 +464,18 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - Restoration of worship
 - The centrality of the Word: "Ezra had set his heart to study the Law of the LORD, and to do it and to teach" ([7:10](../../passages/ezra-7.wlc.md#v10))
 - Holiness and separation
-- Prayer and fasting ([8:21-23](../../passages/ezra-8.wlc.md#v21); [9:5-15](../../passages/ezra-9.wlc.md#v5))
+- Prayer and fasting ([8:21-23](../../passages/ezra-8.wlc.md#v21-23); [9:5-15](../../passages/ezra-9.wlc.md#v5-15))
 
-**Christ in Ezra.** Zerubbabel, a descendant of David, is in the line of the Messiah ([Matt 1:12-13](../../passages/matthew-1.kjv.md#v12)). The rebuilt temple and the return from exile foreshadow the greater restoration in Christ. Ezra, the teacher of the Law, prepares the way for the scribes and ultimately for the Teacher who fulfills the Law.
+**Christ in Ezra.** Zerubbabel, a descendant of David, is in the line of the Messiah ([Matt 1:12-13](../../passages/matthew-1.kjv.md#v12-13)). The rebuilt temple and the return from exile foreshadow the greater restoration in Christ. Ezra, the teacher of the Law, prepares the way for the scribes and ultimately for the Teacher who fulfills the Law.
 
-**Key verses.** [1:1](../../passages/ezra-1.wlc.md#v1); [3:11](../../passages/ezra-3.wlc.md#v11); [6:21-22](../../passages/ezra-6.wlc.md#v21); [7:10](../../passages/ezra-7.wlc.md#v10); [9:15](../../passages/ezra-9.wlc.md#v15).
+**Key verses.** [1:1](../../passages/ezra-1.wlc.md#v1); [3:11](../../passages/ezra-3.wlc.md#v11); [6:21-22](../../passages/ezra-6.wlc.md#v21-22); [7:10](../../passages/ezra-7.wlc.md#v10); [9:15](../../passages/ezra-9.wlc.md#v15).
 
-**Baptist note.** Ezra's devotion to *study, do, and teach* the Word ([7:10](../../passages/ezra-7.wlc.md#v10)) is a model for pastors and teachers. The marriage crisis (chs. 9–10) is a covenant issue ([Deut 7:3-4](../../passages/deuteronomy-7.wlc.md#v3); [1 Kgs 11:1-4](../../passages/1-kings-11.wlc.md#v1)), not racial: Ruth the Moabite was welcomed into Israel by faith. Baptists apply the principle, not the specific remedy, in the New Testament command not to be "unequally yoked" with unbelievers ([2 Cor 6:14](../../passages/2-corinthians-6.kjv.md#v14)).
+**Baptist note.** Ezra's devotion to *study, do, and teach* the Word ([7:10](../../passages/ezra-7.wlc.md#v10)) is a model for pastors and teachers. The marriage crisis (chs. 9–10) is a covenant issue ([Deut 7:3-4](../../passages/deuteronomy-7.wlc.md#v3-4); [1 Kgs 11:1-4](../../passages/1-kings-11.wlc.md#v1-4)), not racial: Ruth the Moabite was welcomed into Israel by faith. Baptists apply the principle, not the specific remedy, in the New Testament command not to be "unequally yoked" with unbelievers ([2 Cor 6:14](../../passages/2-corinthians-6.kjv.md#v14)).
 
 ### Appendix: Ezra in the New Testament
 
 - Ezra is not directly quoted in the New Testament.
-- **Zerubbabel** appears in the genealogies, [Matt 1:12-13](../../passages/matthew-1.kjv.md#v12); [Luke 3:27](../../passages/luke-3.kjv.md#v27).
+- **Zerubbabel** appears in the genealogies, [Matt 1:12-13](../../passages/matthew-1.kjv.md#v12-13); [Luke 3:27](../../passages/luke-3.kjv.md#v27).
 - The return from exile under Cyrus ([Ezra 1](../../passages/ezra-1.wlc.md)) fulfills prophecies ([Isa 44:28](../../passages/isaiah-44.wlc.md#v28); [45:1](../../passages/isaiah-45.wlc.md#v1); [Jer 29:10](../../passages/jeremiah-29.wlc.md#v10)) that the New Testament writers see as foreshadowing a greater restoration.
 
 ### Appendix: Ezra among the Early Church Fathers
@@ -493,7 +493,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Name.** After Nehemiah, cupbearer to King Artaxerxes I, and later governor of Judah.
 
-**Author and date.** Nehemiah's memoirs (first-person sections, [1:1–7:5](../../passages/nehemiah-1.wlc.md#v1); [12:31–13:31](../../passages/nehemiah-12.wlc.md#v31)) form the core, brought together with other records in the combined Ezra–Nehemiah. Events: 445–c. 430 BC (Artaxerxes' twentieth year, 445 BC; second term of governorship after 432 BC, [13:6](../../passages/nehemiah-13.wlc.md#v6)). Written c. 430–400 BC.
+**Author and date.** Nehemiah's memoirs (first-person sections, [1:1–7:5](../../passages/nehemiah-1.wlc.md#v1-11); [12:31–13:31](../../passages/nehemiah-12.wlc.md#v31-47)) form the core, brought together with other records in the combined Ezra–Nehemiah. Events: 445–c. 430 BC (Artaxerxes' twentieth year, 445 BC; second term of governorship after 432 BC, [13:6](../../passages/nehemiah-13.wlc.md#v6)). Written c. 430–400 BC.
 
 **Background.** Jerusalem's walls remain in ruins about 140 years after the destruction. Nehemiah hears about it in Susa, prays, and asks the king for permission to rebuild. Local rulers (Sanballat, Tobiah, Geshem) oppose him, but the walls are finished in fifty-two days ([6:15](../../passages/nehemiah-6.wlc.md#v15)).
 
@@ -505,24 +505,24 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Key themes.**
 
-- Prayer-driven leadership ([1:4-11](../../passages/nehemiah-1.wlc.md#v4); [2:4](../../passages/nehemiah-2.wlc.md#v4); [4:9](../../passages/nehemiah-4.wlc.md#v9))
+- Prayer-driven leadership ([1:4-11](../../passages/nehemiah-1.wlc.md#v4-11); [2:4](../../passages/nehemiah-2.wlc.md#v4); [4:9](../../passages/nehemiah-4.wlc.md#v9))
 - Perseverance under opposition: "I am doing a great work and cannot come down" ([6:3](../../passages/nehemiah-6.wlc.md#v3))
-- The Word of God read and explained ([8:1-8](../../passages/nehemiah-8.wlc.md#v1))
+- The Word of God read and explained ([8:1-8](../../passages/nehemiah-8.wlc.md#v1-8))
 - Joy: "the joy of the LORD is your strength" ([8:10](../../passages/nehemiah-8.wlc.md#v10))
 - Reform is never finished: the same sins return (ch. 13)
 
-**Christ in Nehemiah.** Nehemiah leaves a place of privilege to serve a broken city and intercedes for his people's sins as his own ([1:6-7](../../passages/nehemiah-1.wlc.md#v6)), pointing to the greater Intercessor. His wall-building is a picture of the church's work, and the heavenly city is built by Christ.
+**Christ in Nehemiah.** Nehemiah leaves a place of privilege to serve a broken city and intercedes for his people's sins as his own ([1:6-7](../../passages/nehemiah-1.wlc.md#v6-7)), pointing to the greater Intercessor. His wall-building is a picture of the church's work, and the heavenly city is built by Christ.
 
-**Key verses.** [1:4-6](../../passages/nehemiah-1.wlc.md#v4); [2:17-18](../../passages/nehemiah-2.wlc.md#v17); [6:15-16](../../passages/nehemiah-6.wlc.md#v15); [8:8-10](../../passages/nehemiah-8.wlc.md#v8); [9:6](../../passages/nehemiah-9.wlc.md#v6).
+**Key verses.** [1:4-6](../../passages/nehemiah-1.wlc.md#v4-6); [2:17-18](../../passages/nehemiah-2.wlc.md#v17-18); [6:15-16](../../passages/nehemiah-6.wlc.md#v15-16); [8:8-10](../../passages/nehemiah-8.wlc.md#v8-10); [9:6](../../passages/nehemiah-9.wlc.md#v6).
 
-**Baptist note.** [Nehemiah 8](../../passages/nehemiah-8.wlc.md) is a model of expository preaching: the Law was read "clearly," with "the sense" given so the people understood (v. 8), and the response was repentance followed by joy. The recurring failure in chapter 13 shows that external reform must be matched by changed hearts, which only the new covenant provides ([Jer 31:31-34](../../passages/jeremiah-31.wlc.md#v31); [Heb 8:6-13](../../passages/hebrews-8.kjv.md#v6)).
+**Baptist note.** [Nehemiah 8](../../passages/nehemiah-8.wlc.md) is a model of expository preaching: the Law was read "clearly," with "the sense" given so the people understood (v. 8), and the response was repentance followed by joy. The recurring failure in chapter 13 shows that external reform must be matched by changed hearts, which only the new covenant provides ([Jer 31:31-34](../../passages/jeremiah-31.wlc.md#v31-34); [Heb 8:6-13](../../passages/hebrews-8.kjv.md#v6-13)).
 
 ### Appendix: Nehemiah in the New Testament
 
 - **[Neh 9:15](../../passages/nehemiah-9.wlc.md#v15)** (bread from heaven) is echoed in [John 6:31](../../passages/john-6.chinese-trad.md#v31)
 - **[Neh 9:29](../../passages/nehemiah-9.wlc.md#v29)** ("by which a man shall live") is related to [Lev 18:5](../../passages/leviticus-18.wlc.md#v5), used in [Rom 10:5](../../passages/romans-10.kjv.md#v5); [Gal 3:12](../../passages/galatians-3.kjv.md#v12)
-- **[Neh 9:6-31](../../passages/nehemiah-9.wlc.md#v6)** (Israel's history retold) is a pattern for Stephen's speech, [Acts 7](../../passages/acts-7.kjv.md)
-- **[Neh 8:1-8](../../passages/nehemiah-8.wlc.md#v1)** (public reading and explanation of the Law) is a precedent for synagogue practice, [Luke 4:16-21](../../passages/luke-4.kjv.md#v16); [Acts 13:15](../../passages/acts-13.kjv.md#v15)
+- **[Neh 9:6-31](../../passages/nehemiah-9.wlc.md#v6-31)** (Israel's history retold) is a pattern for Stephen's speech, [Acts 7](../../passages/acts-7.kjv.md)
+- **[Neh 8:1-8](../../passages/nehemiah-8.wlc.md#v1-8)** (public reading and explanation of the Law) is a precedent for synagogue practice, [Luke 4:16-21](../../passages/luke-4.kjv.md#v16-21); [Acts 13:15](../../passages/acts-13.kjv.md#v15)
 - Nehemiah is not directly quoted by name in the New Testament.
 
 ### Appendix: Nehemiah among the Early Church Fathers
@@ -557,13 +557,13 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - Courage for such a time: "Who knows whether you have not come to the kingdom for such a time as this?" ([4:14](../../passages/esther-4.wlc.md#v14))
 - Reversal: the oppressor falls in his own trap ([7:10](../../passages/esther-7.wlc.md#v10))
 - God's preservation of His people and promises ([Gen 12:3](../../passages/genesis-12.wlc.md#v3))
-- The feast of Purim ([9:20-32](../../passages/esther-9.wlc.md#v20))
+- The feast of Purim ([9:20-32](../../passages/esther-9.wlc.md#v20-32))
 
-**Christ in Esther.** The preservation of the Jews preserves the line from which the Messiah would come ([Gen 49:10](../../passages/genesis-49.wlc.md#v10); [Matt 1](../../passages/matthew-1.kjv.md)). Esther's risk of her life to approach the king on behalf of her people ([4:16](../../passages/esther-4.wlc.md#v16)) is a faint picture of Christ, who gave His life and now intercedes for His people with open access to the throne ([Heb 4:14-16](../../passages/hebrews-4.kjv.md#v14); [7:25](../../passages/hebrews-7.kjv.md#v25)).
+**Christ in Esther.** The preservation of the Jews preserves the line from which the Messiah would come ([Gen 49:10](../../passages/genesis-49.wlc.md#v10); [Matt 1](../../passages/matthew-1.kjv.md)). Esther's risk of her life to approach the king on behalf of her people ([4:16](../../passages/esther-4.wlc.md#v16)) is a faint picture of Christ, who gave His life and now intercedes for His people with open access to the throne ([Heb 4:14-16](../../passages/hebrews-4.kjv.md#v14-16); [7:25](../../passages/hebrews-7.kjv.md#v25)).
 
-**Key verses.** [4:14](../../passages/esther-4.wlc.md#v14); [4:16](../../passages/esther-4.wlc.md#v16); [7:3-4](../../passages/esther-7.wlc.md#v3); [9:1](../../passages/esther-9.wlc.md#v1).
+**Key verses.** [4:14](../../passages/esther-4.wlc.md#v14); [4:16](../../passages/esther-4.wlc.md#v16); [7:3-4](../../passages/esther-7.wlc.md#v3-4); [9:1](../../passages/esther-9.wlc.md#v1).
 
-**Baptist note.** Esther is a strong example of God's providence in a secular setting, encouraging believers in public life and under hostile governments. The book describes Esther's choices (including her place in a pagan king's harem, [2:8-17](../../passages/esther-2.wlc.md#v8)) without commending everything she did; Evangelicals read the narrative for its theology of providence rather than as a model of every action. Baptists also note that God's silence in the text is not absence.
+**Baptist note.** Esther is a strong example of God's providence in a secular setting, encouraging believers in public life and under hostile governments. The book describes Esther's choices (including her place in a pagan king's harem, [2:8-17](../../passages/esther-2.wlc.md#v8-17)) without commending everything she did; Evangelicals read the narrative for its theology of providence rather than as a model of every action. Baptists also note that God's silence in the text is not absence.
 
 ### Appendix: Esther in the New Testament
 
@@ -588,7 +588,7 @@ The historical books name about two dozen outside writings, and none survives as
 
 | Source | Where cited | What we know | Survives? |
 | --- | --- | --- | --- |
-| Book of Jashar ("the Upright"; possibly "Song") | [Josh 10:12-13](../../passages/joshua-10.wlc.md#v12); [2 Sam 1:18](../../passages/2-samuel-1.wlc.md#v18); the Septuagint credits it for Solomon's words in [1 Kgs 8:12-13](../../passages/1-kings-8.wlc.md#v12) | An old collection of poems celebrating Israel's heroes and victories: Joshua's long day and David's lament for Saul and Jonathan ("the Song of the Bow") | No. Known only from these quotations |
+| Book of Jashar ("the Upright"; possibly "Song") | [Josh 10:12-13](../../passages/joshua-10.wlc.md#v12-13); [2 Sam 1:18](../../passages/2-samuel-1.wlc.md#v18); the Septuagint credits it for Solomon's words in [1 Kgs 8:12-13](../../passages/1-kings-8.wlc.md#v12-13) | An old collection of poems celebrating Israel's heroes and victories: Joshua's long day and David's lament for Saul and Jonathan ("the Song of the Bow") | No. Known only from these quotations |
 | Book of the Acts of Solomon | [1 Kgs 11:41](../../passages/1-kings-11.wlc.md#v41) | Royal record of Solomon's deeds and wisdom | No |
 | Book of the Chronicles of the Kings of Israel | Cited about 17 times, [1 Kgs 14:19](../../passages/1-kings-14.wlc.md#v19) to [2 Kgs 15:31](../../passages/2-kings-15.wlc.md#v31) | Official annals of the northern kings: wars, building projects, and other achievements. Kings sends readers there for details it omits | No |
 | Book of the Chronicles of the Kings of Judah | Cited about 15 times, [1 Kgs 14:29](../../passages/1-kings-14.wlc.md#v29) to [2 Kgs 24:5](../../passages/2-kings-24.wlc.md#v5) | Official annals of the southern kings, the counterpart of the Israel record | No |
@@ -607,7 +607,7 @@ The historical books name about two dozen outside writings, and none survives as
 | Joshua's written survey | [Josh 18:9](../../passages/joshua-18.wlc.md#v9) | Surveyors recorded the land in seven parts "in a book" | Likely preserved in [Josh 13–19](../../passages/joshua-13.wlc.md) |
 | Book of the Chronicles (Levitical registers) | [Neh 12:23](../../passages/nehemiah-12.wlc.md#v23) | Temple records listing the heads of Levitical families | No |
 | Register of the first returnees | [Neh 7:5](../../passages/nehemiah-7.wlc.md#v5) | Genealogy Nehemiah found, a parallel of [Ezra 2](../../passages/ezra-2.wlc.md) | Yes, in [Neh 7](../../passages/nehemiah-7.wlc.md) and [Ezra 2](../../passages/ezra-2.wlc.md) |
-| Persian royal archives and letters | [Ezra 4:7-23](../../passages/ezra-4.wlc.md#v7); [5:6–6:12](../../passages/ezra-5.wlc.md#v6); [7:11-26](../../passages/ezra-7.wlc.md#v11) | Letters between officials and kings, a decree of Cyrus found at Ecbatana (6:2), and Artaxerxes' commission to Ezra, quoted in Aramaic | Quoted within Ezra. Originals lost |
+| Persian royal archives and letters | [Ezra 4:7-23](../../passages/ezra-4.wlc.md#v7-23); [5:6–6:12](../../passages/ezra-5.wlc.md#v6-17); [7:11-26](../../passages/ezra-7.wlc.md#v11-26) | Letters between officials and kings, a decree of Cyrus found at Ecbatana (6:2), and Artaxerxes' commission to Ezra, quoted in Aramaic | Quoted within Ezra. Originals lost |
 | Book of the Chronicles of the Kings of Media and Persia; the king's book of memorable deeds | [Esth 2:23](../../passages/esther-2.wlc.md#v23); [6:1](../../passages/esther-6.wlc.md#v1); [10:2](../../passages/esther-10.wlc.md#v2) | Persian court records of Mordecai's service and Xerxes' reign. The king has them read when he cannot sleep | No |
 
 ### What happened to the "Book of Jashar"
@@ -622,7 +622,7 @@ Because Jashar is the best known lost book, several later works have borrowed it
 
 ### Does citing outside books make them Scripture?
 
-No. Evangelicals distinguish between what the Spirit led the biblical authors to *use* and what He *inspired* them to write. Paul quotes Greek poets ([Acts 17:28](../../passages/acts-17.kjv.md#v28); [Titus 1:12](../../passages/titus-1.kjv.md#v12)), and Jude refers to a prophecy of Enoch ([Jude 14-15](../../passages/jude-1.kjv.md#v14)) that is also found in the non-canonical *1 Enoch*; neither makes those writings canonical. The Chronicler's sources were reliable records that he drew on, but the inspired text is his own. Baptists affirm that the canonical books are sufficient for "all things pertaining to life and godliness" ([2 Pet 1:3](../../passages/2-peter-1.kjv.md#v3); [2 Tim 3:16-17](../../passages/2-timothy-3.kjv.md#v16)), so the loss of the annals does not diminish what we need. Their repeated mention does show that the authors were writing real, checkable history for readers who could consult the records.
+No. Evangelicals distinguish between what the Spirit led the biblical authors to *use* and what He *inspired* them to write. Paul quotes Greek poets ([Acts 17:28](../../passages/acts-17.kjv.md#v28); [Titus 1:12](../../passages/titus-1.kjv.md#v12)), and Jude refers to a prophecy of Enoch ([Jude 14-15](../../passages/jude-1.kjv.md#v14-15)) that is also found in the non-canonical *1 Enoch*; neither makes those writings canonical. The Chronicler's sources were reliable records that he drew on, but the inspired text is his own. Baptists affirm that the canonical books are sufficient for "all things pertaining to life and godliness" ([2 Pet 1:3](../../passages/2-peter-1.kjv.md#v3); [2 Tim 3:16-17](../../passages/2-timothy-3.kjv.md#v16-17)), so the loss of the annals does not diminish what we need. Their repeated mention does show that the authors were writing real, checkable history for readers who could consult the records.
 
 ### External records that corroborate the narratives (not cited by the text)
 
@@ -631,14 +631,14 @@ The Bible does not cite these, but archaeology has recovered them, and they conf
 | Artifact | Approximate date | Biblical connection |
 | --- | --- | --- |
 | Kurkh Monolith (Shalmaneser III) | c. 853 BC | Names Ahab of Israel as an ally at the battle of Qarqar (compare [1 Kgs 16–22](../../passages/1-kings-16.wlc.md)) |
-| Mesha Stele (Moabite Stone) | c. 840 BC | Moab's king Mesha tells of his revolt against Israel ([2 Kgs 3:4-27](../../passages/2-kings-3.wlc.md#v4)) |
+| Mesha Stele (Moabite Stone) | c. 840 BC | Moab's king Mesha tells of his revolt against Israel ([2 Kgs 3:4-27](../../passages/2-kings-3.wlc.md#v4-27)) |
 | Tel Dan Stele | c. 840–800 BC | Aramean king boasts of defeating the "house of David" and the king of Israel, the earliest outside mention of David's dynasty |
 | Black Obelisk (Shalmaneser III) | c. 825 BC | Shows Jehu (or his envoy) paying tribute ([2 Kgs 9–10](../../passages/2-kings-9.wlc.md)) |
 | Siloam Inscription | c. 700 BC | Records the completion of Hezekiah's water tunnel ([2 Kgs 20:20](../../passages/2-kings-20.wlc.md#v20); [2 Chron 32:30](../../passages/2-chronicles-32.wlc.md#v30)) |
 | Taylor Prism (Sennacherib) | c. 690 BC | Sennacherib says he shut Hezekiah up in Jerusalem "like a caged bird" ([2 Kgs 18–19](../../passages/2-kings-18.wlc.md)) |
-| Babylonian Chronicle | c. 597 BC | Records the capture of Jerusalem and the replacement of Jehoiachin ([2 Kgs 24:10-17](../../passages/2-kings-24.wlc.md#v10)) |
-| Babylonian ration tablets | c. 592 BC | List "Yaukin, king of Judah" among the royal household ([2 Kgs 25:27-30](../../passages/2-kings-25.wlc.md#v27)) |
-| Cyrus Cylinder | c. 539 BC | Shows Cyrus's policy of returning exiled peoples and restoring temples ([Ezra 1:1-4](../../passages/ezra-1.wlc.md#v1)) |
+| Babylonian Chronicle | c. 597 BC | Records the capture of Jerusalem and the replacement of Jehoiachin ([2 Kgs 24:10-17](../../passages/2-kings-24.wlc.md#v10-17)) |
+| Babylonian ration tablets | c. 592 BC | List "Yaukin, king of Judah" among the royal household ([2 Kgs 25:27-30](../../passages/2-kings-25.wlc.md#v27-30)) |
+| Cyrus Cylinder | c. 539 BC | Shows Cyrus's policy of returning exiled peoples and restoring temples ([Ezra 1:1-4](../../passages/ezra-1.wlc.md#v1-4)) |
 | Elephantine papyri | c. 407 BC | A letter to Judah's governor mentions Sanballat's sons in Samaria ([Neh 2:10](../../passages/nehemiah-2.wlc.md#v10); [4:1](../../passages/nehemiah-4.wlc.md#v1)) |
 
 Note that no Persian source outside Scripture names Esther or Mordecai; the book's historical background (Xerxes' feast, the palace at Susa, the postal and decree system) fits what is known of the Persian court.

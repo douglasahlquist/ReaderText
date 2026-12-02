@@ -4,7 +4,7 @@
 
 > **Classic** · 和合本 (Chinese Union Version, 1919) · Westminster Leningrad Codex (WLC), without cantillation marks · King James Version (KJV, 1769)
 
-> **Study notes:** [Genesis · Pentateuch (The Law)](../studies/en/pentateuch.md#genesis)
+> Study notes: [Genesis — Pentateuch (The Law)](../studies/en/pentateuch.md#genesis)
 
 ## 第1–5节 | Dì 1–5 jié | Verses 1–5
 

@@ -4,7 +4,7 @@
 
 > **Study** · 和合本 (Chinese Union Version, 1919), simplified and traditional · Westminster Leningrad Codex (WLC), without cantillation marks · World English Bible (WEB)
 
-> **Study notes:** [Genesis · Pentateuch (The Law)](../studies/en/pentateuch.md#genesis)
+> Study notes: [Genesis — Pentateuch (The Law)](../studies/en/pentateuch.md#genesis)
 
 ## 第1–2节 | Dì 1–2 jié | Verses 1–2
 

@@ -1,0 +1,936 @@
+{
+ "kind": "characters",
+ "title": "พยัญชนะ · The 44 consonants",
+ "description": "The consonants in alphabetical order, each with its name word, class and sounds.",
+ "language": "th-TH",
+ "readingLabel": "Romanization",
+ "sources": [
+  "Names, classes and sounds: the standard Thai alphabet (Royal Thai General System)"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "ก",
+   "traditional": [
+    "ก"
+   ],
+   "pinyin": [
+    "k"
+   ],
+   "english": "ko kai · middle class",
+   "meanings": [
+    {
+     "pinyin": "k",
+     "definitions": [
+      "name: ก ไก่ (ko kai) — “chicken”",
+      "class: middle",
+      "“k” at the start of a syllable, “k” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "ข",
+   "traditional": [
+    "ข"
+   ],
+   "pinyin": [
+    "kh"
+   ],
+   "english": "kho khai · high class",
+   "meanings": [
+    {
+     "pinyin": "kh",
+     "definitions": [
+      "name: ข ไข่ (kho khai) — “egg”",
+      "class: high",
+      "“kh” at the start of a syllable, “k” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "ฃ",
+   "traditional": [
+    "ฃ"
+   ],
+   "pinyin": [
+    "kh"
+   ],
+   "english": "kho khuat · high class",
+   "meanings": [
+    {
+     "pinyin": "kh",
+     "definitions": [
+      "name: ฃ ขวด (kho khuat) — “bottle (no longer used)”",
+      "class: high",
+      "“kh” at the start of a syllable, “k” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "ค",
+   "traditional": [
+    "ค"
+   ],
+   "pinyin": [
+    "kh"
+   ],
+   "english": "kho khwai · low class",
+   "meanings": [
+    {
+     "pinyin": "kh",
+     "definitions": [
+      "name: ค ควาย (kho khwai) — “buffalo”",
+      "class: low",
+      "“kh” at the start of a syllable, “k” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "ฅ",
+   "traditional": [
+    "ฅ"
+   ],
+   "pinyin": [
+    "kh"
+   ],
+   "english": "kho khon · low class",
+   "meanings": [
+    {
+     "pinyin": "kh",
+     "definitions": [
+      "name: ฅ คน (kho khon) — “person (no longer used)”",
+      "class: low",
+      "“kh” at the start of a syllable, “k” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "ฆ",
+   "traditional": [
+    "ฆ"
+   ],
+   "pinyin": [
+    "kh"
+   ],
+   "english": "kho rakhang · low class",
+   "meanings": [
+    {
+     "pinyin": "kh",
+     "definitions": [
+      "name: ฆ ระฆัง (kho rakhang) — “bell”",
+      "class: low",
+      "“kh” at the start of a syllable, “k” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "ง",
+   "traditional": [
+    "ง"
+   ],
+   "pinyin": [
+    "ng"
+   ],
+   "english": "ngo ngu · low class",
+   "meanings": [
+    {
+     "pinyin": "ng",
+     "definitions": [
+      "name: ง งู (ngo ngu) — “snake”",
+      "class: low",
+      "“ng” at the start of a syllable, “ng” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "จ",
+   "traditional": [
+    "จ"
+   ],
+   "pinyin": [
+    "ch"
+   ],
+   "english": "cho chan · middle class",
+   "meanings": [
+    {
+     "pinyin": "ch",
+     "definitions": [
+      "name: จ จาน (cho chan) — “plate”",
+      "class: middle",
+      "“ch” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "simplified": "ฉ",
+   "traditional": [
+    "ฉ"
+   ],
+   "pinyin": [
+    "ch"
+   ],
+   "english": "cho ching · high class",
+   "meanings": [
+    {
+     "pinyin": "ch",
+     "definitions": [
+      "name: ฉ ฉิ่ง (cho ching) — “small cymbals”",
+      "class: high",
+      "“ch” at the start of a syllable, not used at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "simplified": "ช",
+   "traditional": [
+    "ช"
+   ],
+   "pinyin": [
+    "ch"
+   ],
+   "english": "cho chang · low class",
+   "meanings": [
+    {
+     "pinyin": "ch",
+     "definitions": [
+      "name: ช ช้าง (cho chang) — “elephant”",
+      "class: low",
+      "“ch” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "simplified": "ซ",
+   "traditional": [
+    "ซ"
+   ],
+   "pinyin": [
+    "s"
+   ],
+   "english": "so so · low class",
+   "meanings": [
+    {
+     "pinyin": "s",
+     "definitions": [
+      "name: ซ โซ่ (so so) — “chain”",
+      "class: low",
+      "“s” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "simplified": "ฌ",
+   "traditional": [
+    "ฌ"
+   ],
+   "pinyin": [
+    "ch"
+   ],
+   "english": "cho choe · low class",
+   "meanings": [
+    {
+     "pinyin": "ch",
+     "definitions": [
+      "name: ฌ เฌอ (cho choe) — “tree”",
+      "class: low",
+      "“ch” at the start of a syllable, not used at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "simplified": "ญ",
+   "traditional": [
+    "ญ"
+   ],
+   "pinyin": [
+    "y"
+   ],
+   "english": "yo ying · low class",
+   "meanings": [
+    {
+     "pinyin": "y",
+     "definitions": [
+      "name: ญ หญิง (yo ying) — “woman”",
+      "class: low",
+      "“y” at the start of a syllable, “n” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "simplified": "ฎ",
+   "traditional": [
+    "ฎ"
+   ],
+   "pinyin": [
+    "d"
+   ],
+   "english": "do chada · middle class",
+   "meanings": [
+    {
+     "pinyin": "d",
+     "definitions": [
+      "name: ฎ ชฎา (do chada) — “dancer's headdress”",
+      "class: middle",
+      "“d” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "simplified": "ฏ",
+   "traditional": [
+    "ฏ"
+   ],
+   "pinyin": [
+    "t"
+   ],
+   "english": "to patak · middle class",
+   "meanings": [
+    {
+     "pinyin": "t",
+     "definitions": [
+      "name: ฏ ปฏัก (to patak) — “goad”",
+      "class: middle",
+      "“t” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "simplified": "ฐ",
+   "traditional": [
+    "ฐ"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "tho than · high class",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: ฐ ฐาน (tho than) — “pedestal”",
+      "class: high",
+      "“th” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "simplified": "ฑ",
+   "traditional": [
+    "ฑ"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "tho montho · low class",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: ฑ มณโฑ (tho montho) — “Montho (a queen in the Ramakien)”",
+      "class: low",
+      "“th” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "simplified": "ฒ",
+   "traditional": [
+    "ฒ"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "tho phu thao · low class",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: ฒ ผู้เฒ่า (tho phu thao) — “old man”",
+      "class: low",
+      "“th” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "simplified": "ณ",
+   "traditional": [
+    "ณ"
+   ],
+   "pinyin": [
+    "n"
+   ],
+   "english": "no nen · low class",
+   "meanings": [
+    {
+     "pinyin": "n",
+     "definitions": [
+      "name: ณ เณร (no nen) — “novice monk”",
+      "class: low",
+      "“n” at the start of a syllable, “n” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "simplified": "ด",
+   "traditional": [
+    "ด"
+   ],
+   "pinyin": [
+    "d"
+   ],
+   "english": "do dek · middle class",
+   "meanings": [
+    {
+     "pinyin": "d",
+     "definitions": [
+      "name: ด เด็ก (do dek) — “child”",
+      "class: middle",
+      "“d” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "simplified": "ต",
+   "traditional": [
+    "ต"
+   ],
+   "pinyin": [
+    "t"
+   ],
+   "english": "to tao · middle class",
+   "meanings": [
+    {
+     "pinyin": "t",
+     "definitions": [
+      "name: ต เต่า (to tao) — “turtle”",
+      "class: middle",
+      "“t” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "simplified": "ถ",
+   "traditional": [
+    "ถ"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "tho thung · high class",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: ถ ถุง (tho thung) — “sack”",
+      "class: high",
+      "“th” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "simplified": "ท",
+   "traditional": [
+    "ท"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "tho thahan · low class",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: ท ทหาร (tho thahan) — “soldier”",
+      "class: low",
+      "“th” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "simplified": "ธ",
+   "traditional": [
+    "ธ"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "tho thong · low class",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: ธ ธง (tho thong) — “flag”",
+      "class: low",
+      "“th” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "simplified": "น",
+   "traditional": [
+    "น"
+   ],
+   "pinyin": [
+    "n"
+   ],
+   "english": "no nu · low class",
+   "meanings": [
+    {
+     "pinyin": "n",
+     "definitions": [
+      "name: น หนู (no nu) — “mouse”",
+      "class: low",
+      "“n” at the start of a syllable, “n” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "simplified": "บ",
+   "traditional": [
+    "บ"
+   ],
+   "pinyin": [
+    "b"
+   ],
+   "english": "bo baimai · middle class",
+   "meanings": [
+    {
+     "pinyin": "b",
+     "definitions": [
+      "name: บ ใบไม้ (bo baimai) — “leaf”",
+      "class: middle",
+      "“b” at the start of a syllable, “p” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "simplified": "ป",
+   "traditional": [
+    "ป"
+   ],
+   "pinyin": [
+    "p"
+   ],
+   "english": "po pla · middle class",
+   "meanings": [
+    {
+     "pinyin": "p",
+     "definitions": [
+      "name: ป ปลา (po pla) — “fish”",
+      "class: middle",
+      "“p” at the start of a syllable, “p” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "simplified": "ผ",
+   "traditional": [
+    "ผ"
+   ],
+   "pinyin": [
+    "ph"
+   ],
+   "english": "pho phueng · high class",
+   "meanings": [
+    {
+     "pinyin": "ph",
+     "definitions": [
+      "name: ผ ผึ้ง (pho phueng) — “bee”",
+      "class: high",
+      "“ph” at the start of a syllable, not used at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "simplified": "ฝ",
+   "traditional": [
+    "ฝ"
+   ],
+   "pinyin": [
+    "f"
+   ],
+   "english": "fo fa · high class",
+   "meanings": [
+    {
+     "pinyin": "f",
+     "definitions": [
+      "name: ฝ ฝา (fo fa) — “lid”",
+      "class: high",
+      "“f” at the start of a syllable, not used at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "simplified": "พ",
+   "traditional": [
+    "พ"
+   ],
+   "pinyin": [
+    "ph"
+   ],
+   "english": "pho phan · low class",
+   "meanings": [
+    {
+     "pinyin": "ph",
+     "definitions": [
+      "name: พ พาน (pho phan) — “offering tray”",
+      "class: low",
+      "“ph” at the start of a syllable, “p” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "simplified": "ฟ",
+   "traditional": [
+    "ฟ"
+   ],
+   "pinyin": [
+    "f"
+   ],
+   "english": "fo fan · low class",
+   "meanings": [
+    {
+     "pinyin": "f",
+     "definitions": [
+      "name: ฟ ฟัน (fo fan) — “teeth”",
+      "class: low",
+      "“f” at the start of a syllable, “p” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "simplified": "ภ",
+   "traditional": [
+    "ภ"
+   ],
+   "pinyin": [
+    "ph"
+   ],
+   "english": "pho samphao · low class",
+   "meanings": [
+    {
+     "pinyin": "ph",
+     "definitions": [
+      "name: ภ สำเภา (pho samphao) — “sailing ship”",
+      "class: low",
+      "“ph” at the start of a syllable, “p” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "simplified": "ม",
+   "traditional": [
+    "ม"
+   ],
+   "pinyin": [
+    "m"
+   ],
+   "english": "mo ma · low class",
+   "meanings": [
+    {
+     "pinyin": "m",
+     "definitions": [
+      "name: ม ม้า (mo ma) — “horse”",
+      "class: low",
+      "“m” at the start of a syllable, “m” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "simplified": "ย",
+   "traditional": [
+    "ย"
+   ],
+   "pinyin": [
+    "y"
+   ],
+   "english": "yo yak · low class",
+   "meanings": [
+    {
+     "pinyin": "y",
+     "definitions": [
+      "name: ย ยักษ์ (yo yak) — “giant”",
+      "class: low",
+      "“y” at the start of a syllable, “i (in vowels)” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "simplified": "ร",
+   "traditional": [
+    "ร"
+   ],
+   "pinyin": [
+    "r"
+   ],
+   "english": "ro ruea · low class",
+   "meanings": [
+    {
+     "pinyin": "r",
+     "definitions": [
+      "name: ร เรือ (ro ruea) — “boat”",
+      "class: low",
+      "“r” at the start of a syllable, “n” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "simplified": "ล",
+   "traditional": [
+    "ล"
+   ],
+   "pinyin": [
+    "l"
+   ],
+   "english": "lo ling · low class",
+   "meanings": [
+    {
+     "pinyin": "l",
+     "definitions": [
+      "name: ล ลิง (lo ling) — “monkey”",
+      "class: low",
+      "“l” at the start of a syllable, “n” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "simplified": "ว",
+   "traditional": [
+    "ว"
+   ],
+   "pinyin": [
+    "w"
+   ],
+   "english": "wo waen · low class",
+   "meanings": [
+    {
+     "pinyin": "w",
+     "definitions": [
+      "name: ว แหวน (wo waen) — “ring”",
+      "class: low",
+      "“w” at the start of a syllable, “o (in vowels)” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "simplified": "ศ",
+   "traditional": [
+    "ศ"
+   ],
+   "pinyin": [
+    "s"
+   ],
+   "english": "so sala · high class",
+   "meanings": [
+    {
+     "pinyin": "s",
+     "definitions": [
+      "name: ศ ศาลา (so sala) — “pavilion”",
+      "class: high",
+      "“s” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "simplified": "ษ",
+   "traditional": [
+    "ษ"
+   ],
+   "pinyin": [
+    "s"
+   ],
+   "english": "so rue-si · high class",
+   "meanings": [
+    {
+     "pinyin": "s",
+     "definitions": [
+      "name: ษ ฤๅษี (so rue-si) — “hermit”",
+      "class: high",
+      "“s” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "simplified": "ส",
+   "traditional": [
+    "ส"
+   ],
+   "pinyin": [
+    "s"
+   ],
+   "english": "so suea · high class",
+   "meanings": [
+    {
+     "pinyin": "s",
+     "definitions": [
+      "name: ส เสือ (so suea) — “tiger”",
+      "class: high",
+      "“s” at the start of a syllable, “t” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "simplified": "ห",
+   "traditional": [
+    "ห"
+   ],
+   "pinyin": [
+    "h"
+   ],
+   "english": "ho hip · high class",
+   "meanings": [
+    {
+     "pinyin": "h",
+     "definitions": [
+      "name: ห หีบ (ho hip) — “chest (box)”",
+      "class: high",
+      "“h” at the start of a syllable, not used at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "simplified": "ฬ",
+   "traditional": [
+    "ฬ"
+   ],
+   "pinyin": [
+    "l"
+   ],
+   "english": "lo chula · low class",
+   "meanings": [
+    {
+     "pinyin": "l",
+     "definitions": [
+      "name: ฬ จุฬา (lo chula) — “star-shaped kite”",
+      "class: low",
+      "“l” at the start of a syllable, “n” at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "simplified": "อ",
+   "traditional": [
+    "อ"
+   ],
+   "pinyin": [
+    "–"
+   ],
+   "english": "o ang · middle class",
+   "meanings": [
+    {
+     "pinyin": "–",
+     "definitions": [
+      "name: อ อ่าง (o ang) — “basin”",
+      "class: middle",
+      "silent at the start: it carries a vowel (อา “a”); also part of the vowel ออ"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "simplified": "ฮ",
+   "traditional": [
+    "ฮ"
+   ],
+   "pinyin": [
+    "h"
+   ],
+   "english": "ho nok huk · low class",
+   "meanings": [
+    {
+     "pinyin": "h",
+     "definitions": [
+      "name: ฮ นกฮูก (ho nok huk) — “owl”",
+      "class: low",
+      "“h” at the start of a syllable, not used at the end"
+     ]
+    }
+   ]
+  }
+ ]
+}

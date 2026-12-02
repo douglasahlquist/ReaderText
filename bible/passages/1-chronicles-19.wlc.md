@@ -4,7 +4,7 @@
 
 > **WLC** · 和合本 (Chinese Union Version, 1919), simplified and traditional · Westminster Leningrad Codex (WLC) · King James Version (KJV, 1769) · 개역한글 (Korean Revised Version, 1961) · Vietnamese (1934) · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · Martin (1744) · Luther (1912)
 
-> **Study notes:** [1 Chronicles · Historical Books](../studies/en/historical-books.md#1-chronicles)
+> Study notes: [1 Chronicles — Historical Books](../studies/en/historical-books.md#1-chronicles)
 
 ## 第1–3节 | Dì 1–3 jié | Verses 1–3
 

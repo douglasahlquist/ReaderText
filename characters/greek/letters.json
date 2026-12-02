@@ -1,0 +1,567 @@
+{
+ "kind": "characters",
+ "title": "Τὰ γράμματα · The 24 letters",
+ "description": "The Greek letters, lowercase first; tap Capital for the capital (and ς, sigma at the end of a word).",
+ "language": "el-GR",
+ "readingLabel": "Transliteration",
+ "sources": [
+  "Names, sounds and number values: the Greek alphabet as taught for the New Testament (Erasmian)",
+  "Stroke shapes: drawn for this library"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "simplified": "α",
+   "traditional": [
+    "Α"
+   ],
+   "pinyin": [
+    "a"
+   ],
+   "english": "alpha · a",
+   "meanings": [
+    {
+     "pinyin": "a",
+     "definitions": [
+      "name: alpha",
+      "capital: Α",
+      "sound: a as in father",
+      "number: 1",
+      "example: ἀγάπη agapē — love"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "simplified": "β",
+   "traditional": [
+    "Β"
+   ],
+   "pinyin": [
+    "b"
+   ],
+   "english": "beta · b",
+   "meanings": [
+    {
+     "pinyin": "b",
+     "definitions": [
+      "name: beta",
+      "capital: Β",
+      "sound: b",
+      "number: 2",
+      "example: βασιλεία basileia — kingdom"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "simplified": "γ",
+   "traditional": [
+    "Γ"
+   ],
+   "pinyin": [
+    "g"
+   ],
+   "english": "gamma · g",
+   "meanings": [
+    {
+     "pinyin": "g",
+     "definitions": [
+      "name: gamma",
+      "capital: Γ",
+      "sound: g as in go; ng before γ, κ, ξ, χ",
+      "number: 3",
+      "example: γραφή graphē — scripture"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "simplified": "δ",
+   "traditional": [
+    "Δ"
+   ],
+   "pinyin": [
+    "d"
+   ],
+   "english": "delta · d",
+   "meanings": [
+    {
+     "pinyin": "d",
+     "definitions": [
+      "name: delta",
+      "capital: Δ",
+      "sound: d",
+      "number: 4",
+      "example: δόξα doxa — glory"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "simplified": "ε",
+   "traditional": [
+    "Ε"
+   ],
+   "pinyin": [
+    "e"
+   ],
+   "english": "epsilon · e",
+   "meanings": [
+    {
+     "pinyin": "e",
+     "definitions": [
+      "name: epsilon",
+      "capital: Ε",
+      "sound: short e as in met",
+      "number: 5",
+      "example: εἰρήνη eirēnē — peace"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "simplified": "ζ",
+   "traditional": [
+    "Ζ"
+   ],
+   "pinyin": [
+    "z"
+   ],
+   "english": "zeta · z",
+   "meanings": [
+    {
+     "pinyin": "z",
+     "definitions": [
+      "name: zeta",
+      "capital: Ζ",
+      "sound: dz, or z",
+      "number: 7",
+      "example: ζωή zōē — life"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "simplified": "η",
+   "traditional": [
+    "Η"
+   ],
+   "pinyin": [
+    "ē"
+   ],
+   "english": "eta · ē",
+   "meanings": [
+    {
+     "pinyin": "ē",
+     "definitions": [
+      "name: eta",
+      "capital: Η",
+      "sound: long e as in obey",
+      "number: 8",
+      "example: ἡμέρα hēmera — day"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "simplified": "θ",
+   "traditional": [
+    "Θ"
+   ],
+   "pinyin": [
+    "th"
+   ],
+   "english": "theta · th",
+   "meanings": [
+    {
+     "pinyin": "th",
+     "definitions": [
+      "name: theta",
+      "capital: Θ",
+      "sound: th as in thin",
+      "number: 9",
+      "example: θεός theos — God"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "simplified": "ι",
+   "traditional": [
+    "Ι"
+   ],
+   "pinyin": [
+    "i"
+   ],
+   "english": "iota · i",
+   "meanings": [
+    {
+     "pinyin": "i",
+     "definitions": [
+      "name: iota",
+      "capital: Ι",
+      "sound: i as in machine (short or long)",
+      "number: 10",
+      "example: Ἰησοῦς Iēsous — Jesus"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "simplified": "κ",
+   "traditional": [
+    "Κ"
+   ],
+   "pinyin": [
+    "k"
+   ],
+   "english": "kappa · k",
+   "meanings": [
+    {
+     "pinyin": "k",
+     "definitions": [
+      "name: kappa",
+      "capital: Κ",
+      "sound: k",
+      "number: 20",
+      "example: κύριος kyrios — Lord"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "simplified": "λ",
+   "traditional": [
+    "Λ"
+   ],
+   "pinyin": [
+    "l"
+   ],
+   "english": "lambda · l",
+   "meanings": [
+    {
+     "pinyin": "l",
+     "definitions": [
+      "name: lambda",
+      "capital: Λ",
+      "sound: l",
+      "number: 30",
+      "example: λόγος logos — word"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "simplified": "μ",
+   "traditional": [
+    "Μ"
+   ],
+   "pinyin": [
+    "m"
+   ],
+   "english": "mu · m",
+   "meanings": [
+    {
+     "pinyin": "m",
+     "definitions": [
+      "name: mu",
+      "capital: Μ",
+      "sound: m",
+      "number: 40",
+      "example: μαθητής mathētēs — disciple"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "simplified": "ν",
+   "traditional": [
+    "Ν"
+   ],
+   "pinyin": [
+    "n"
+   ],
+   "english": "nu · n",
+   "meanings": [
+    {
+     "pinyin": "n",
+     "definitions": [
+      "name: nu",
+      "capital: Ν",
+      "sound: n",
+      "number: 50",
+      "example: νόμος nomos — law"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "simplified": "ξ",
+   "traditional": [
+    "Ξ"
+   ],
+   "pinyin": [
+    "x"
+   ],
+   "english": "xi · x",
+   "meanings": [
+    {
+     "pinyin": "x",
+     "definitions": [
+      "name: xi",
+      "capital: Ξ",
+      "sound: ks as in box",
+      "number: 60",
+      "example: ξύλον xylon — wood; tree"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "simplified": "ο",
+   "traditional": [
+    "Ο"
+   ],
+   "pinyin": [
+    "o"
+   ],
+   "english": "omicron · o",
+   "meanings": [
+    {
+     "pinyin": "o",
+     "definitions": [
+      "name: omicron",
+      "capital: Ο",
+      "sound: short o as in not",
+      "number: 70",
+      "example: οὐρανός ouranos — heaven"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "simplified": "π",
+   "traditional": [
+    "Π"
+   ],
+   "pinyin": [
+    "p"
+   ],
+   "english": "pi · p",
+   "meanings": [
+    {
+     "pinyin": "p",
+     "definitions": [
+      "name: pi",
+      "capital: Π",
+      "sound: p",
+      "number: 80",
+      "example: πίστις pistis — faith"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "simplified": "ρ",
+   "traditional": [
+    "Ρ"
+   ],
+   "pinyin": [
+    "r"
+   ],
+   "english": "rho · r",
+   "meanings": [
+    {
+     "pinyin": "r",
+     "definitions": [
+      "name: rho",
+      "capital: Ρ",
+      "sound: r (rh at the start of a word)",
+      "number: 100",
+      "example: ῥῆμα rhēma — word; saying"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "simplified": "σ",
+   "traditional": [
+    "Σ",
+    "ς"
+   ],
+   "pinyin": [
+    "s"
+   ],
+   "english": "sigma · s",
+   "meanings": [
+    {
+     "pinyin": "s",
+     "definitions": [
+      "name: sigma",
+      "capital: Σ",
+      "final form: ς, at the end of a word",
+      "sound: s; written ς at the end of a word",
+      "number: 200",
+      "example: σωτηρία sōtēria — salvation"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "simplified": "τ",
+   "traditional": [
+    "Τ"
+   ],
+   "pinyin": [
+    "t"
+   ],
+   "english": "tau · t",
+   "meanings": [
+    {
+     "pinyin": "t",
+     "definitions": [
+      "name: tau",
+      "capital: Τ",
+      "sound: t",
+      "number: 300",
+      "example: τέκνον teknon — child"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "simplified": "υ",
+   "traditional": [
+    "Υ"
+   ],
+   "pinyin": [
+    "y / u"
+   ],
+   "english": "upsilon · y / u",
+   "meanings": [
+    {
+     "pinyin": "y / u",
+     "definitions": [
+      "name: upsilon",
+      "capital: Υ",
+      "sound: u as in French tu; u in the pairs αυ, ευ, ου",
+      "number: 400",
+      "example: υἱός huios — son"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "simplified": "φ",
+   "traditional": [
+    "Φ"
+   ],
+   "pinyin": [
+    "ph"
+   ],
+   "english": "phi · ph",
+   "meanings": [
+    {
+     "pinyin": "ph",
+     "definitions": [
+      "name: phi",
+      "capital: Φ",
+      "sound: f",
+      "number: 500",
+      "example: φῶς phōs — light"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "simplified": "χ",
+   "traditional": [
+    "Χ"
+   ],
+   "pinyin": [
+    "ch"
+   ],
+   "english": "chi · ch",
+   "meanings": [
+    {
+     "pinyin": "ch",
+     "definitions": [
+      "name: chi",
+      "capital: Χ",
+      "sound: ch as in German Bach",
+      "number: 600",
+      "example: χάρις charis — grace"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "simplified": "ψ",
+   "traditional": [
+    "Ψ"
+   ],
+   "pinyin": [
+    "ps"
+   ],
+   "english": "psi · ps",
+   "meanings": [
+    {
+     "pinyin": "ps",
+     "definitions": [
+      "name: psi",
+      "capital: Ψ",
+      "sound: ps as in lips",
+      "number: 700",
+      "example: ψυχή psychē — soul; life"
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "simplified": "ω",
+   "traditional": [
+    "Ω"
+   ],
+   "pinyin": [
+    "ō"
+   ],
+   "english": "omega · ō",
+   "meanings": [
+    {
+     "pinyin": "ō",
+     "definitions": [
+      "name: omega",
+      "capital: Ω",
+      "sound: long o as in tone",
+      "number: 800",
+      "example: ὥρα hōra — hour"
+     ]
+    }
+   ]
+  }
+ ]
+}

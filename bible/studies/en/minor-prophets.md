@@ -10,7 +10,7 @@ The twelve "Minor" Prophets are **Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahu
 
 **How to read them.** The prophets are covenant messengers, calling Israel back to the Mosaic covenant ([Deut 27–30](../../passages/deuteronomy-27.wlc.md)), warning of judgment, and promising restoration through the coming Messiah. Their phrase "the Day of the LORD" describes God's decisive intervention in history and at the end of the age. Many prophecies have a near and a far fulfillment.
 
-**Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture's full truthfulness and Christ's personal, visible return. Baptists read the prophets Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27); [1 Pet 1:10-12](../../passages/1-peter-1.kjv.md#v10)), and hold a range of views on the millennium and the future of Israel (dispensational and historic premillennial, and amillennial); the notes mark where those views diverge.
+**Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture's full truthfulness and Christ's personal, visible return. Baptists read the prophets Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27); [1 Pet 1:10-12](../../passages/1-peter-1.kjv.md#v10-12)), and hold a range of views on the millennium and the future of Israel (dispensational and historic premillennial, and amillennial); the notes mark where those views diverge.
 
 **What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and four appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical works and sources that the text mentions or that relate to it, and what survives), and **Church Fathers** (early Christian use).
 
@@ -40,25 +40,25 @@ The twelve "Minor" Prophets are **Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahu
 - Covenant love (*hesed*): God's steadfast love versus Israel's fickle love ([6:4](../../passages/hosea-6.wlc.md#v4), [6](../../passages/hosea-6.wlc.md#v6))
 - Idolatry as spiritual adultery
 - God's anguished love: "How can I give you up, O Ephraim?" ([11:8](../../passages/hosea-11.wlc.md#v8))
-- Judgment that leads to restoration ([2:14-23](../../passages/hosea-2.wlc.md#v14); [14:4-7](../../passages/hosea-14.wlc.md#v4))
+- Judgment that leads to restoration ([2:14-23](../../passages/hosea-2.wlc.md#v14-23); [14:4-7](../../passages/hosea-14.wlc.md#v4-7))
 
-**Christ in Hosea.** Matthew applies "Out of Egypt I called my son" ([11:1](../../passages/hosea-11.wlc.md#v1)) to Jesus ([Matt 2:15](../../passages/matthew-2.kjv.md#v15)). Gomer bought back at a price ([3:1-3](../../passages/hosea-3.wlc.md#v1)) is a picture of redemption, and the restored "not my people" who become "children of the living God" ([1:10](../../passages/hosea-1.wlc.md#v10)) point to the gospel.
+**Christ in Hosea.** Matthew applies "Out of Egypt I called my son" ([11:1](../../passages/hosea-11.wlc.md#v1)) to Jesus ([Matt 2:15](../../passages/matthew-2.kjv.md#v15)). Gomer bought back at a price ([3:1-3](../../passages/hosea-3.wlc.md#v1-3)) is a picture of redemption, and the restored "not my people" who become "children of the living God" ([1:10](../../passages/hosea-1.wlc.md#v10)) point to the gospel.
 
-**Key verses.** [2:19-20](../../passages/hosea-2.wlc.md#v19); [3:1](../../passages/hosea-3.wlc.md#v1); [6:6](../../passages/hosea-6.wlc.md#v6); [11:1](../../passages/hosea-11.wlc.md#v1), [8](../../passages/hosea-11.wlc.md#v8); [14:4](../../passages/hosea-14.wlc.md#v4).
+**Key verses.** [2:19-20](../../passages/hosea-2.wlc.md#v19-20); [3:1](../../passages/hosea-3.wlc.md#v1); [6:6](../../passages/hosea-6.wlc.md#v6); [11:1](../../passages/hosea-11.wlc.md#v1), [8](../../passages/hosea-11.wlc.md#v8); [14:4](../../passages/hosea-14.wlc.md#v4).
 
-**Baptist note.** Hosea illustrates that God's love is faithful toward people who have been unfaithful, and that true repentance involves the heart, not mere sacrifice ([6:6](../../passages/hosea-6.wlc.md#v6); [Matt 9:13](../../passages/matthew-9.kjv.md#v13)). Baptists note that God's people are those whom He calls by grace ([Rom 9:25-26](../../passages/romans-9.kjv.md#v25)), and not by birth.
+**Baptist note.** Hosea illustrates that God's love is faithful toward people who have been unfaithful, and that true repentance involves the heart, not mere sacrifice ([6:6](../../passages/hosea-6.wlc.md#v6); [Matt 9:13](../../passages/matthew-9.kjv.md#v13)). Baptists note that God's people are those whom He calls by grace ([Rom 9:25-26](../../passages/romans-9.kjv.md#v25-26)), and not by birth.
 
 ### Looking Back: Earlier Scripture in Hosea
 
-- **Exodus and the wilderness** ([2:14-15](../../passages/hosea-2.wlc.md#v14); [11:1](../../passages/hosea-11.wlc.md#v1); [12:9](../../passages/hosea-12.wlc.md#v9), [13](../../passages/hosea-12.wlc.md#v13); [13:4-5](../../passages/hosea-13.wlc.md#v4)) frame Israel's history.
-- **Jacob** ([12:2-4](../../passages/hosea-12.wlc.md#v2)) recalls [Gen 25–32](../../passages/genesis-25.wlc.md).
+- **Exodus and the wilderness** ([2:14-15](../../passages/hosea-2.wlc.md#v14-15); [11:1](../../passages/hosea-11.wlc.md#v1); [12:9](../../passages/hosea-12.wlc.md#v9), [13](../../passages/hosea-12.wlc.md#v13); [13:4-5](../../passages/hosea-13.wlc.md#v4-5)) frame Israel's history.
+- **Jacob** ([12:2-4](../../passages/hosea-12.wlc.md#v2-4)) recalls [Gen 25–32](../../passages/genesis-25.wlc.md).
 - **Admah and Zeboiim** ([11:8](../../passages/hosea-11.wlc.md#v8)) recall the overthrow with Sodom ([Deut 29:23](../../passages/deuteronomy-29.wlc.md#v23)).
 - **Baal-peor** ([9:10](../../passages/hosea-9.wlc.md#v10)) recalls [Num 25](../../passages/numbers-25.wlc.md); **Gibeah** ([9:9](../../passages/hosea-9.wlc.md#v9); [10:9](../../passages/hosea-10.wlc.md#v9)) recalls [Judg 19–21](../../passages/judges-19.wlc.md); **the Valley of Achor** ([2:15](../../passages/hosea-2.wlc.md#v15)) recalls [Josh 7](../../passages/joshua-7.wlc.md).
 - **The covenant curses** ([Deut 28](../../passages/deuteronomy-28.wlc.md)) lie behind the judgments.
 
 ### Looking Forward: Hosea in the New Testament
 
-- **[Hos 1:10](../../passages/hosea-1.wlc.md#v10); [2:23](../../passages/hosea-2.wlc.md#v23)** in [Rom 9:25-26](../../passages/romans-9.kjv.md#v25); [1 Pet 2:10](../../passages/1-peter-2.kjv.md#v10)
+- **[Hos 1:10](../../passages/hosea-1.wlc.md#v10); [2:23](../../passages/hosea-2.wlc.md#v23)** in [Rom 9:25-26](../../passages/romans-9.kjv.md#v25-26); [1 Pet 2:10](../../passages/1-peter-2.kjv.md#v10)
 - **[Hos 6:6](../../passages/hosea-6.wlc.md#v6)** in [Matt 9:13](../../passages/matthew-9.kjv.md#v13); [12:7](../../passages/matthew-12.kjv.md#v7)
 - **[Hos 10:8](../../passages/hosea-10.wlc.md#v8)** in [Luke 23:30](../../passages/luke-23.kjv.md#v30); [Rev 6:16](../../passages/revelation-6.kjv.md#v16)
 - **[Hos 11:1](../../passages/hosea-11.wlc.md#v1)** in [Matt 2:15](../../passages/matthew-2.kjv.md#v15)
@@ -88,15 +88,15 @@ Hosea names no outside book. Related writings:
 
 **Name.** Hebrew *Yoel*, "the LORD is God."
 
-**Author and date.** Joel son of Pethuel ([1:1](../../passages/joel-1.wlc.md#v1)). The book does not name a king, so dating is uncertain, and Evangelicals are divided. An early date (c. 835–796 BC, in the minority of Joash) fits the absence of a king, the priestly leadership, and Joel's place early in the Twelve. A late date (c. 500–400 BC, after the return) fits the mention of the exile and the temple's functioning ([1:9](../../passages/joel-1.wlc.md#v9); [3:1-2](../../passages/joel-3.wlc.md#v1), [6](../../passages/joel-3.wlc.md#v6)) and the Greek slave trade ([3:6](../../passages/joel-3.wlc.md#v6)).
+**Author and date.** Joel son of Pethuel ([1:1](../../passages/joel-1.wlc.md#v1)). The book does not name a king, so dating is uncertain, and Evangelicals are divided. An early date (c. 835–796 BC, in the minority of Joash) fits the absence of a king, the priestly leadership, and Joel's place early in the Twelve. A late date (c. 500–400 BC, after the return) fits the mention of the exile and the temple's functioning ([1:9](../../passages/joel-1.wlc.md#v9); [3:1-2](../../passages/joel-3.wlc.md#v1-2), [6](../../passages/joel-3.wlc.md#v6)) and the Greek slave trade ([3:6](../../passages/joel-3.wlc.md#v6)).
 
-**Background.** A devastating locust plague and drought strike Judah ([1:2-12](../../passages/joel-1.wlc.md#v2)). Joel uses it as a picture of the coming Day of the LORD and calls the people to repent.
+**Background.** A devastating locust plague and drought strike Judah ([1:2-12](../../passages/joel-1.wlc.md#v2-12)). Joel uses it as a picture of the coming Day of the LORD and calls the people to repent.
 
 **Outline.**
 
 1. The locust plague and the call to mourn (1)
-2. The Day of the LORD and the call to return ([2:1-17](../../passages/joel-2.wlc.md#v1)), the LORD's response and promise ([2:18-27](../../passages/joel-2.wlc.md#v18))
-3. The outpouring of the Spirit ([2:28-32](../../passages/joel-2.wlc.md#v28))
+2. The Day of the LORD and the call to return ([2:1-17](../../passages/joel-2.wlc.md#v1-17)), the LORD's response and promise ([2:18-27](../../passages/joel-2.wlc.md#v18-27))
+3. The outpouring of the Spirit ([2:28-32](../../passages/joel-2.wlc.md#v28-32))
 4. The judgment of the nations and the blessing of Judah (3)
 
 **Key themes.**
@@ -104,28 +104,28 @@ Hosea names no outside book. Related writings:
 - The Day of the LORD
 - Genuine repentance: "Rend your hearts and not your garments" ([2:13](../../passages/joel-2.wlc.md#v13))
 - God's compassion and restoration ([2:25](../../passages/joel-2.wlc.md#v25))
-- The outpouring of the Spirit on all flesh ([2:28-29](../../passages/joel-2.wlc.md#v28))
+- The outpouring of the Spirit on all flesh ([2:28-29](../../passages/joel-2.wlc.md#v28-29))
 
-**Christ in Joel.** Peter quotes [Joel 2:28-32](../../passages/joel-2.wlc.md#v28) on the day of Pentecost, announcing the Spirit given through the risen Christ ([Acts 2:16-21](../../passages/acts-2.kjv.md#v16)), and Paul uses [Joel 2:32](../../passages/joel-2.wlc.md#v32) for salvation for everyone who calls on the name of the Lord ([Rom 10:13](../../passages/romans-10.kjv.md#v13)).
+**Christ in Joel.** Peter quotes [Joel 2:28-32](../../passages/joel-2.wlc.md#v28-32) on the day of Pentecost, announcing the Spirit given through the risen Christ ([Acts 2:16-21](../../passages/acts-2.kjv.md#v16-21)), and Paul uses [Joel 2:32](../../passages/joel-2.wlc.md#v32) for salvation for everyone who calls on the name of the Lord ([Rom 10:13](../../passages/romans-10.kjv.md#v13)).
 
-**Key verses.** [2:12-13](../../passages/joel-2.wlc.md#v12), [25](../../passages/joel-2.wlc.md#v25), [28-32](../../passages/joel-2.wlc.md#v28); [3:14](../../passages/joel-3.wlc.md#v14).
+**Key verses.** [2:12-13](../../passages/joel-2.wlc.md#v12-13), [25](../../passages/joel-2.wlc.md#v25), [28-32](../../passages/joel-2.wlc.md#v28-32); [3:14](../../passages/joel-3.wlc.md#v14).
 
-**Baptist note.** Baptists affirm that Pentecost began the fulfillment of [Joel 2:28-32](../../passages/joel-2.wlc.md#v28) ([Acts 2:16-17](../../passages/acts-2.kjv.md#v16)), and differ on whether it is fully realized or awaits a final fulfillment. The call for sincere repentance of the heart agrees with the Baptist emphasis on regeneration and a believer's own response to God.
+**Baptist note.** Baptists affirm that Pentecost began the fulfillment of [Joel 2:28-32](../../passages/joel-2.wlc.md#v28-32) ([Acts 2:16-17](../../passages/acts-2.kjv.md#v16-17)), and differ on whether it is fully realized or awaits a final fulfillment. The call for sincere repentance of the heart agrees with the Baptist emphasis on regeneration and a believer's own response to God.
 
 ### Looking Back: Earlier Scripture in Joel
 
-- **The plagues of Egypt.** The locusts ([1:4](../../passages/joel-1.wlc.md#v4); [2:2-11](../../passages/joel-2.wlc.md#v2)) recall [Exod 10:1-20](../../passages/exodus-10.wlc.md#v1).
-- **Sinai.** Darkness and trembling ([2:1-2](../../passages/joel-2.wlc.md#v1)) recall [Exod 19–20](../../passages/exodus-19.wlc.md).
-- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6).** [Joel 2:13](../../passages/joel-2.wlc.md#v13) quotes the LORD's self-description.
-- **The covenant curses.** Locusts and drought appear in [Deut 28:38-42](../../passages/deuteronomy-28.wlc.md#v38).
+- **The plagues of Egypt.** The locusts ([1:4](../../passages/joel-1.wlc.md#v4); [2:2-11](../../passages/joel-2.wlc.md#v2-11)) recall [Exod 10:1-20](../../passages/exodus-10.wlc.md#v1-20).
+- **Sinai.** Darkness and trembling ([2:1-2](../../passages/joel-2.wlc.md#v1-2)) recall [Exod 19–20](../../passages/exodus-19.wlc.md).
+- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6-7).** [Joel 2:13](../../passages/joel-2.wlc.md#v13) quotes the LORD's self-description.
+- **The covenant curses.** Locusts and drought appear in [Deut 28:38-42](../../passages/deuteronomy-28.wlc.md#v38-42).
 - **Eden.** The land before and after the invasion ([2:3](../../passages/joel-2.wlc.md#v3)).
 - **Jehoshaphat's valley** ([3:2](../../passages/joel-3.wlc.md#v2), [12](../../passages/joel-3.wlc.md#v12)) recalls the victory of [2 Chron 20](../../passages/2-chronicles-20.wlc.md).
 
 ### Looking Forward: Joel in the New Testament
 
-- **[Joel 2:28-32](../../passages/joel-2.wlc.md#v28)** in [Acts 2:17-21](../../passages/acts-2.kjv.md#v17); **[Joel 2:32](../../passages/joel-2.wlc.md#v32)** in [Rom 10:13](../../passages/romans-10.kjv.md#v13)
+- **[Joel 2:28-32](../../passages/joel-2.wlc.md#v28-32)** in [Acts 2:17-21](../../passages/acts-2.kjv.md#v17-21); **[Joel 2:32](../../passages/joel-2.wlc.md#v32)** in [Rom 10:13](../../passages/romans-10.kjv.md#v13)
 - **[Joel 2:10](../../passages/joel-2.wlc.md#v10), [31](../../passages/joel-2.wlc.md#v31); [3:15](../../passages/joel-3.wlc.md#v15)** echoed in [Matt 24:29](../../passages/matthew-24.kjv.md#v29); [Mark 13:24](../../passages/mark-13.kjv.md#v24); [Rev 6:12](../../passages/revelation-6.kjv.md#v12); [8:12](../../passages/revelation-8.kjv.md#v12)
-- **[Joel 1:6](../../passages/joel-1.wlc.md#v6); [2:4-5](../../passages/joel-2.wlc.md#v4)** echoed in [Rev 9:7-9](../../passages/revelation-9.kjv.md#v7) (the locust army)
+- **[Joel 1:6](../../passages/joel-1.wlc.md#v6); [2:4-5](../../passages/joel-2.wlc.md#v4-5)** echoed in [Rev 9:7-9](../../passages/revelation-9.kjv.md#v7-9) (the locust army)
 - **[Joel 3:13](../../passages/joel-3.wlc.md#v13)** in [Rev 14:15](../../passages/revelation-14.kjv.md#v15), [18](../../passages/revelation-14.kjv.md#v18) (the sickle and the harvest)
 - **[Joel 3:18](../../passages/joel-3.wlc.md#v18)** echoed in [Rev 22:1](../../passages/revelation-22.kjv.md#v1)
 
@@ -139,7 +139,7 @@ Joel names no outside book. Related writings:
 
 ### Church Fathers on Joel
 
-- Peter's use of Joel ([Acts 2](../../passages/acts-2.kjv.md)) set the pattern: the fathers read [Joel 2:28-32](../../passages/joel-2.wlc.md#v28) as the outpouring of the Spirit at Pentecost.
+- Peter's use of Joel ([Acts 2](../../passages/acts-2.kjv.md)) set the pattern: the fathers read [Joel 2:28-32](../../passages/joel-2.wlc.md#v28-32) as the outpouring of the Spirit at Pentecost.
 - **Jerome** (*Commentary on Joel*), **Theodore of Mopsuestia**, **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Ephrem the Syrian** wrote on it.
 - **Cyril of Jerusalem** and other writers cite Joel in their teaching on the Holy Spirit.
 
@@ -153,26 +153,26 @@ Joel names no outside book. Related writings:
 
 **Author and date.** Amos, a shepherd and sycamore-fig farmer from Tekoa in Judah ([1:1](../../passages/amos-1.wlc.md#v1); [7:14](../../passages/amos-7.wlc.md#v14)), who prophesied to the northern kingdom c. 760–750 BC, "two years before the earthquake" ([1:1](../../passages/amos-1.wlc.md#v1)), during the reigns of Uzziah and Jeroboam II. Archaeologists have identified a major earthquake layer at sites such as Hazor and Gezer, dated c. 760 BC.
 
-**Background.** The north is at the height of its prosperity and military success, but the wealthy oppress the poor and religious practice at Bethel is hollow. Amos is ordered to leave Bethel by the priest Amaziah ([7:10-17](../../passages/amos-7.wlc.md#v10)).
+**Background.** The north is at the height of its prosperity and military success, but the wealthy oppress the poor and religious practice at Bethel is hollow. Amos is ordered to leave Bethel by the priest Amaziah ([7:10-17](../../passages/amos-7.wlc.md#v10-17)).
 
 **Outline.**
 
 1. Oracles against the nations and Israel (1–2)
 2. Three sermons against Israel (3–6)
 3. Five visions of judgment (7–9:10)
-4. Promise of restoration ([9:11-15](../../passages/amos-9.wlc.md#v11))
+4. Promise of restoration ([9:11-15](../../passages/amos-9.wlc.md#v11-15))
 
 **Key themes.**
 
 - Justice and righteousness: "Let justice roll down like waters" ([5:24](../../passages/amos-5.wlc.md#v24))
-- Worship without obedience is rejected ([5:21-24](../../passages/amos-5.wlc.md#v21))
+- Worship without obedience is rejected ([5:21-24](../../passages/amos-5.wlc.md#v21-24))
 - Privilege brings responsibility ([3:2](../../passages/amos-3.wlc.md#v2))
 - The coming Day of the LORD
 - The restored booth of David ([9:11](../../passages/amos-9.wlc.md#v11))
 
-**Christ in Amos.** James quotes [Amos 9:11-12](../../passages/amos-9.wlc.md#v11) at the Jerusalem Council to show that the Gentiles are included in the restored house of David ([Acts 15:15-17](../../passages/acts-15.kjv.md#v15)). The promise of a "booth of David" restored points to the Messiah's reign.
+**Christ in Amos.** James quotes [Amos 9:11-12](../../passages/amos-9.wlc.md#v11-12) at the Jerusalem Council to show that the Gentiles are included in the restored house of David ([Acts 15:15-17](../../passages/acts-15.kjv.md#v15-17)). The promise of a "booth of David" restored points to the Messiah's reign.
 
-**Key verses.** [3:3](../../passages/amos-3.wlc.md#v3); [4:12](../../passages/amos-4.wlc.md#v12); [5:21-24](../../passages/amos-5.wlc.md#v21); [7:14-15](../../passages/amos-7.wlc.md#v14); [9:11-12](../../passages/amos-9.wlc.md#v11).
+**Key verses.** [3:3](../../passages/amos-3.wlc.md#v3); [4:12](../../passages/amos-4.wlc.md#v12); [5:21-24](../../passages/amos-5.wlc.md#v21-24); [7:14-15](../../passages/amos-7.wlc.md#v14-15); [9:11-12](../../passages/amos-9.wlc.md#v11-12).
 
 **Baptist note.** Amos warns against a faith that is active in worship but indifferent to justice, which Baptists link with [James 1:27](../../passages/james-1.kjv.md#v27) and [2:14-17](../../passages/amos-2.wlc.md#v14). Salvation by grace comes first, but a changed life shows concern for the poor.
 
@@ -180,13 +180,13 @@ Joel names no outside book. Related writings:
 
 - **The Exodus** ([2:10](../../passages/amos-2.wlc.md#v10); [3:1](../../passages/amos-3.wlc.md#v1); [9:7](../../passages/amos-9.wlc.md#v7)) is the basis of Israel's responsibility.
 - **Sodom and Gomorrah** ([4:11](../../passages/amos-4.wlc.md#v11)) recall [Gen 19](../../passages/genesis-19.wlc.md).
-- **The Law.** Amos rebukes Judah for rejecting "the law of the LORD" ([2:4](../../passages/amos-2.wlc.md#v4)), and condemns practices forbidden in [Exod 22:26-27](../../passages/exodus-22.wlc.md#v26); [Lev 25](../../passages/leviticus-25.wlc.md); [Deut 24:12-15](../../passages/deuteronomy-24.wlc.md#v12).
-- **The covenant curses** ([4:6-11](../../passages/amos-4.wlc.md#v6)) correspond to [Lev 26](../../passages/leviticus-26.wlc.md) and [Deut 28](../../passages/deuteronomy-28.wlc.md).
+- **The Law.** Amos rebukes Judah for rejecting "the law of the LORD" ([2:4](../../passages/amos-2.wlc.md#v4)), and condemns practices forbidden in [Exod 22:26-27](../../passages/exodus-22.wlc.md#v26-27); [Lev 25](../../passages/leviticus-25.wlc.md); [Deut 24:12-15](../../passages/deuteronomy-24.wlc.md#v12-15).
+- **The covenant curses** ([4:6-11](../../passages/amos-4.wlc.md#v6-11)) correspond to [Lev 26](../../passages/leviticus-26.wlc.md) and [Deut 28](../../passages/deuteronomy-28.wlc.md).
 
 ### Looking Forward: Amos in the New Testament
 
-- **[Amos 5:25-27](../../passages/amos-5.wlc.md#v25)** in [Acts 7:42-43](../../passages/acts-7.kjv.md#v42)
-- **[Amos 9:11-12](../../passages/amos-9.wlc.md#v11)** in [Acts 15:16-17](../../passages/acts-15.kjv.md#v16)
+- **[Amos 5:25-27](../../passages/amos-5.wlc.md#v25-27)** in [Acts 7:42-43](../../passages/acts-7.kjv.md#v42-43)
+- **[Amos 9:11-12](../../passages/amos-9.wlc.md#v11-12)** in [Acts 15:16-17](../../passages/acts-15.kjv.md#v16-17)
 - **[Amos 8:9](../../passages/amos-8.wlc.md#v9)** echoed in [Matt 27:45](../../passages/matthew-27.kjv.md#v45)
 - **[Amos 3:7](../../passages/amos-3.wlc.md#v7)** echoed in [Rev 10:7](../../passages/revelation-10.kjv.md#v7)
 
@@ -194,7 +194,7 @@ Joel names no outside book. Related writings:
 
 Amos names no outside book. Related writings and evidence:
 
-- **Samaria ostraca** (c. 780 BC) record shipments of wine and oil to the capital, matching the wealth of [Amos 6:4-6](../../passages/amos-6.wlc.md#v4); **ivory plaques** from Samaria match "houses of ivory" ([3:15](../../passages/amos-3.wlc.md#v15)) and "beds of ivory" ([6:4](../../passages/amos-6.wlc.md#v4)).
+- **Samaria ostraca** (c. 780 BC) record shipments of wine and oil to the capital, matching the wealth of [Amos 6:4-6](../../passages/amos-6.wlc.md#v4-6); **ivory plaques** from Samaria match "houses of ivory" ([3:15](../../passages/amos-3.wlc.md#v15)) and "beds of ivory" ([6:4](../../passages/amos-6.wlc.md#v4)).
 - **Kuntillet Ajrud inscriptions** (c. 800 BC) refer to "Yahweh of Samaria and his Asherah," showing the mixed worship that prophets condemned.
 - **Assyrian records** (Adad-nirari III and Tiglath-pileser III) confirm the political setting.
 - **Qumran** fragments and the Targum of Amos survive.
@@ -214,9 +214,9 @@ Amos names no outside book. Related writings and evidence:
 
 **Name.** Hebrew *Ovadyah*, "servant of the LORD."
 
-**Author and date.** Obadiah, of whom nothing else is known (twelve men share the name in the Old Testament). At 21 verses, it is the shortest Old Testament book. The date depends on which event vv. 11-14 describe. One view: the raid on Jerusalem during Jehoram of Judah's reign, c. 848–841 BC ([2 Kgs 8:20-22](../../passages/2-kings-8.wlc.md#v20); [2 Chron 21:16-17](../../passages/2-chronicles-21.wlc.md#v16)). The other: the Babylonian destruction of Jerusalem in 586 BC ([Ps 137:7](../../passages/psalms-137.chinese-trad.md#v7); [Lam 4:21-22](../../passages/lamentations-4.wlc.md#v21)). Evangelicals are divided.
+**Author and date.** Obadiah, of whom nothing else is known (twelve men share the name in the Old Testament). At 21 verses, it is the shortest Old Testament book. The date depends on which event vv. 11-14 describe. One view: the raid on Jerusalem during Jehoram of Judah's reign, c. 848–841 BC ([2 Kgs 8:20-22](../../passages/2-kings-8.wlc.md#v20-22); [2 Chron 21:16-17](../../passages/2-chronicles-21.wlc.md#v16-17)). The other: the Babylonian destruction of Jerusalem in 586 BC ([Ps 137:7](../../passages/psalms-137.chinese-trad.md#v7); [Lam 4:21-22](../../passages/lamentations-4.wlc.md#v21-22)). Evangelicals are divided.
 
-**Background.** Edom, descended from Esau ([Gen 36](../../passages/genesis-36.wlc.md)), lived in the rocky highlands south-east of the Dead Sea, with its stronghold at Sela (Petra). Edom had refused Israel passage ([Num 20:14-21](../../passages/numbers-20.wlc.md#v14)) and gloated when Jerusalem fell.
+**Background.** Edom, descended from Esau ([Gen 36](../../passages/genesis-36.wlc.md)), lived in the rocky highlands south-east of the Dead Sea, with its stronghold at Sela (Petra). Edom had refused Israel passage ([Num 20:14-21](../../passages/numbers-20.wlc.md#v14-21)) and gloated when Jerusalem fell.
 
 **Outline.**
 
@@ -239,16 +239,16 @@ Amos names no outside book. Related writings and evidence:
 
 ### Looking Back: Earlier Scripture in Obadiah
 
-- **Jacob and Esau** ([Gen 25:23-34](../../passages/genesis-25.wlc.md#v23); [27](../../passages/genesis-27.wlc.md); [32–33](../../passages/genesis-32.wlc.md); [36](../../passages/genesis-36.wlc.md)) provide the family history behind vv. 10, 12.
-- **Edom's refusal of passage** ([Num 20:14-21](../../passages/numbers-20.wlc.md#v14)) and **[Deut 23:7](../../passages/deuteronomy-23.wlc.md#v7)** ("You shall not abhor an Edomite, for he is your brother") show the broken kinship.
-- **[Jeremiah 49:7-22](../../passages/jeremiah-49.wlc.md#v7)** closely parallels [Obad 1-9](../../passages/obadiah-1.wlc.md#v1).
+- **Jacob and Esau** ([Gen 25:23-34](../../passages/genesis-25.wlc.md#v23-34); [27](../../passages/genesis-27.wlc.md); [32–33](../../passages/genesis-32.wlc.md); [36](../../passages/genesis-36.wlc.md)) provide the family history behind vv. 10, 12.
+- **Edom's refusal of passage** ([Num 20:14-21](../../passages/numbers-20.wlc.md#v14-21)) and **[Deut 23:7](../../passages/deuteronomy-23.wlc.md#v7)** ("You shall not abhor an Edomite, for he is your brother") show the broken kinship.
+- **[Jeremiah 49:7-22](../../passages/jeremiah-49.wlc.md#v7-22)** closely parallels [Obad 1-9](../../passages/obadiah-1.wlc.md#v1-9).
 - **[Joel 2:32](../../passages/joel-2.wlc.md#v32)** and **3:3, 17** parallel [Obad 11](../../passages/obadiah-1.wlc.md#v11), [17](../../passages/obadiah-1.wlc.md#v17).
 
 ### Looking Forward: Obadiah in the New Testament
 
 Obadiah is not quoted in the New Testament. Related references:
 
-- **Esau and Edom** appear in [Rom 9:13](../../passages/romans-9.kjv.md#v13) and [Heb 12:16-17](../../passages/hebrews-12.kjv.md#v16).
+- **Esau and Edom** appear in [Rom 9:13](../../passages/romans-9.kjv.md#v13) and [Heb 12:16-17](../../passages/hebrews-12.kjv.md#v16-17).
 - **Herod the Great**, an Idumean (Edomite descendant), rules Judea when Jesus is born ([Matt 2:1](../../passages/matthew-2.kjv.md#v1)).
 - **[Obad 21](../../passages/obadiah-1.wlc.md#v21)** is echoed in the theme of the kingdom of God ([Rev 11:15](../../passages/revelation-11.kjv.md#v15)).
 
@@ -278,7 +278,7 @@ Obadiah names no outside book. Related evidence:
 
 **Background.** Nineveh, on the Tigris, was the capital of the Assyrian empire, which later destroyed Samaria (722 BC). Assyria in the mid-eighth century was in a weak period with plagues (765 BC) and an eclipse (763 BC) recorded in Assyrian chronicles, which would make the people open to a prophet's warning. Jonah is the only prophet who is sent to a foreign capital and the only one who resents the success of his message.
 
-**Historicity.** Evangelicals read Jonah as historical narrative, not parable: Jonah is a historical figure ([2 Kgs 14:25](../../passages/2-kings-14.wlc.md#v25)), and Jesus speaks of the sign of Jonah and the repentance of the Ninevites as real events ([Matt 12:39-41](../../passages/matthew-12.kjv.md#v39); [Luke 11:29-32](../../passages/luke-11.kjv.md#v29)).
+**Historicity.** Evangelicals read Jonah as historical narrative, not parable: Jonah is a historical figure ([2 Kgs 14:25](../../passages/2-kings-14.wlc.md#v25)), and Jesus speaks of the sign of Jonah and the repentance of the Ninevites as real events ([Matt 12:39-41](../../passages/matthew-12.kjv.md#v39-41); [Luke 11:29-32](../../passages/luke-11.kjv.md#v29-32)).
 
 **Outline.**
 
@@ -303,17 +303,17 @@ Obadiah names no outside book. Related evidence:
 
 ### Looking Back: Earlier Scripture in Jonah
 
-- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6).** Jonah quotes the LORD's self-description of being gracious and compassionate ([4:2](../../passages/jonah-4.wlc.md#v2)).
-- **[Genesis 10](../../passages/genesis-10.wlc.md).** Nineveh and Calah were founded by Nimrod ([Gen 10:11-12](../../passages/genesis-10.wlc.md#v11)).
+- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6-7).** Jonah quotes the LORD's self-description of being gracious and compassionate ([4:2](../../passages/jonah-4.wlc.md#v2)).
+- **[Genesis 10](../../passages/genesis-10.wlc.md).** Nineveh and Calah were founded by Nimrod ([Gen 10:11-12](../../passages/genesis-10.wlc.md#v11-12)).
 - **Sodom.** The message "overthrown" ([3:4](../../passages/jonah-3.wlc.md#v4)) uses the same Hebrew verb as the destruction of Sodom ([Gen 19:25](../../passages/genesis-19.wlc.md#v25)).
-- **[Jeremiah 18:7-8](../../passages/jeremiah-18.wlc.md#v7).** The principle that God relents when a nation repents.
-- **Psalms.** Jonah's prayer ([2:2-9](../../passages/jonah-2.wlc.md#v2)) draws on language familiar from [Pss 18](../../passages/psalms-18.chinese-trad.md), [30](../../passages/psalms-30.chinese-trad.md), [69](../../passages/psalms-69.chinese-trad.md), and others.
+- **[Jeremiah 18:7-8](../../passages/jeremiah-18.wlc.md#v7-8).** The principle that God relents when a nation repents.
+- **Psalms.** Jonah's prayer ([2:2-9](../../passages/jonah-2.wlc.md#v2-9)) draws on language familiar from [Pss 18](../../passages/psalms-18.chinese-trad.md), [30](../../passages/psalms-30.chinese-trad.md), [69](../../passages/psalms-69.chinese-trad.md), and others.
 
 ### Looking Forward: Jonah in the New Testament
 
 - **[Jonah 1:17](../../passages/jonah-1.wlc.md#v17)** in [Matt 12:40](../../passages/matthew-12.kjv.md#v40); [16:4](../../passages/matthew-16.kjv.md#v4); [Luke 11:30](../../passages/luke-11.kjv.md#v30)
 - **[Jonah 3:5](../../passages/jonah-3.wlc.md#v5)** in [Matt 12:41](../../passages/matthew-12.kjv.md#v41); [Luke 11:32](../../passages/luke-11.kjv.md#v32)
-- **[Jonah 1:4-6](../../passages/jonah-1.wlc.md#v4)** and the storm are compared with Jesus calming the storm ([Mark 4:35-41](../../passages/mark-4.kjv.md#v35)), where Jesus is asleep in the boat.
+- **[Jonah 1:4-6](../../passages/jonah-1.wlc.md#v4-6)** and the storm are compared with Jesus calming the storm ([Mark 4:35-41](../../passages/mark-4.kjv.md#v35-41)), where Jesus is asleep in the boat.
 
 ### Outside Writings Related to Jonah
 
@@ -352,16 +352,16 @@ Jonah names no outside book. Related writings:
 
 **Key themes.**
 
-- Justice for the poor and the corruption of the powerful ([2:1-2](../../passages/micah-2.wlc.md#v1); [3:1-3](../../passages/micah-3.wlc.md#v1))
-- False prophets ([3:5-7](../../passages/micah-3.wlc.md#v5))
-- The mountain of the LORD and peace among nations ([4:1-5](../../passages/micah-4.wlc.md#v1))
+- Justice for the poor and the corruption of the powerful ([2:1-2](../../passages/micah-2.wlc.md#v1-2); [3:1-3](../../passages/micah-3.wlc.md#v1-3))
+- False prophets ([3:5-7](../../passages/micah-3.wlc.md#v5-7))
+- The mountain of the LORD and peace among nations ([4:1-5](../../passages/micah-4.wlc.md#v1-5))
 - The ruler from Bethlehem ([5:2](../../passages/micah-5.wlc.md#v2))
 - What God requires: "to do justice, and to love kindness, and to walk humbly with your God" ([6:8](../../passages/micah-6.wlc.md#v8))
-- God's pardon ([7:18-20](../../passages/micah-7.wlc.md#v18))
+- God's pardon ([7:18-20](../../passages/micah-7.wlc.md#v18-20))
 
-**Christ in Micah.** A ruler will come from Bethlehem Ephrathah, whose "coming forth is from of old, from ancient days" ([5:2](../../passages/micah-5.wlc.md#v2)), a prophecy the chief priests and scribes cite to Herod ([Matt 2:5-6](../../passages/matthew-2.kjv.md#v5)). He will shepherd His flock and be "great to the ends of the earth" ([5:4](../../passages/micah-5.wlc.md#v4)).
+**Christ in Micah.** A ruler will come from Bethlehem Ephrathah, whose "coming forth is from of old, from ancient days" ([5:2](../../passages/micah-5.wlc.md#v2)), a prophecy the chief priests and scribes cite to Herod ([Matt 2:5-6](../../passages/matthew-2.kjv.md#v5-6)). He will shepherd His flock and be "great to the ends of the earth" ([5:4](../../passages/micah-5.wlc.md#v4)).
 
-**Key verses.** [4:1-3](../../passages/micah-4.wlc.md#v1); [5:2](../../passages/micah-5.wlc.md#v2); [6:8](../../passages/micah-6.wlc.md#v8); [7:18-19](../../passages/micah-7.wlc.md#v18).
+**Key verses.** [4:1-3](../../passages/micah-4.wlc.md#v1-3); [5:2](../../passages/micah-5.wlc.md#v2); [6:8](../../passages/micah-6.wlc.md#v8); [7:18-19](../../passages/micah-7.wlc.md#v18-19).
 
 **Baptist note.** [Micah 6:8](../../passages/micah-6.wlc.md#v8) is not a substitute for the gospel; it describes the life of those who are redeemed. Baptists emphasize that the God who "pardons iniquity" ([7:18](../../passages/micah-7.wlc.md#v18)) does so through the Bethlehem ruler who is also the sacrifice for sin.
 
@@ -369,22 +369,22 @@ Jonah names no outside book. Related writings:
 
 - **The Exodus** ([6:4](../../passages/micah-6.wlc.md#v4)) and **Balak and Balaam** ([6:5](../../passages/micah-6.wlc.md#v5); [Num 22–24](../../passages/numbers-22.wlc.md)) recall Israel's history; **Gilgal** ([6:5](../../passages/micah-6.wlc.md#v5)) recalls [Josh 4–5](../../passages/joshua-4.wlc.md).
 - **Abraham and Jacob** ([7:20](../../passages/micah-7.wlc.md#v20)) recall the patriarchal covenants.
-- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6)** is echoed in [7:18-19](../../passages/micah-7.wlc.md#v18).
-- **[Isaiah 2:2-4](../../passages/isaiah-2.wlc.md#v2)** nearly matches [Mic 4:1-3](../../passages/micah-4.wlc.md#v1), a shared vision of the nations coming to Zion.
-- **The Law.** The charge about measures and weights ([6:10-11](../../passages/micah-6.wlc.md#v10)) echoes [Lev 19:35-36](../../passages/leviticus-19.wlc.md#v35) and [Deut 25:13-16](../../passages/deuteronomy-25.wlc.md#v13).
+- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6-7)** is echoed in [7:18-19](../../passages/micah-7.wlc.md#v18-19).
+- **[Isaiah 2:2-4](../../passages/isaiah-2.wlc.md#v2-4)** nearly matches [Mic 4:1-3](../../passages/micah-4.wlc.md#v1-3), a shared vision of the nations coming to Zion.
+- **The Law.** The charge about measures and weights ([6:10-11](../../passages/micah-6.wlc.md#v10-11)) echoes [Lev 19:35-36](../../passages/leviticus-19.wlc.md#v35-36) and [Deut 25:13-16](../../passages/deuteronomy-25.wlc.md#v13-16).
 
 ### Looking Forward: Micah in the New Testament
 
 - **[Mic 5:2](../../passages/micah-5.wlc.md#v2)** in [Matt 2:6](../../passages/matthew-2.kjv.md#v6); [John 7:42](../../passages/john-7.chinese-trad.md#v42)
-- **[Mic 7:6](../../passages/micah-7.wlc.md#v6)** in [Matt 10:35-36](../../passages/matthew-10.kjv.md#v35); [Luke 12:53](../../passages/luke-12.kjv.md#v53)
-- **[Mic 7:20](../../passages/micah-7.wlc.md#v20)** echoed in [Luke 1:55](../../passages/luke-1.kjv.md#v55), [72-73](../../passages/luke-1.kjv.md#v72)
+- **[Mic 7:6](../../passages/micah-7.wlc.md#v6)** in [Matt 10:35-36](../../passages/matthew-10.kjv.md#v35-36); [Luke 12:53](../../passages/luke-12.kjv.md#v53)
+- **[Mic 7:20](../../passages/micah-7.wlc.md#v20)** echoed in [Luke 1:55](../../passages/luke-1.kjv.md#v55), [72-73](../../passages/luke-1.kjv.md#v72-73)
 - **[Mic 6:8](../../passages/micah-6.wlc.md#v8)** echoed in [Matt 23:23](../../passages/matthew-23.kjv.md#v23) (justice, mercy, and faithfulness)
 
 ### Outside Writings Related to Micah
 
 Micah names no outside book. Related evidence:
 
-- **[Jeremiah 26:17-19](../../passages/jeremiah-26.wlc.md#v17)** cites [Mic 3:12](../../passages/micah-3.wlc.md#v12) as a precedent for Jeremiah's temple sermon, an early biblical quotation of one prophet by another.
+- **[Jeremiah 26:17-19](../../passages/jeremiah-26.wlc.md#v17-19)** cites [Mic 3:12](../../passages/micah-3.wlc.md#v12) as a precedent for Jeremiah's temple sermon, an early biblical quotation of one prophet by another.
 - **Lachish reliefs** from Sennacherib's palace in Nineveh (c. 700 BC) depict the capture of Lachish ([Mic 1:13](../../passages/micah-1.wlc.md#v13)), and the **Taylor Prism** records his campaign. Moresheth-gath ([1:14](../../passages/micah-1.wlc.md#v14)) was near Lachish.
 - **Qumran** has a Micah fragment (4QXII-g and others) and a commentary (1QpMic) that survives only in small pieces.
 
@@ -421,16 +421,16 @@ Micah names no outside book. Related evidence:
 
 **Christ in Nahum.** The herald on the mountains "who brings good news, who publishes peace" ([1:15](../../passages/nahum-1.wlc.md#v15)) points to the gospel, which Paul applies to the preaching of the good news of Christ ([Rom 10:15](../../passages/romans-10.kjv.md#v15), citing [Isa 52:7](../../passages/isaiah-52.wlc.md#v7)).
 
-**Key verses.** [1:2-3](../../passages/nahum-1.wlc.md#v2), [7](../../passages/nahum-1.wlc.md#v7), [15](../../passages/nahum-1.wlc.md#v15).
+**Key verses.** [1:2-3](../../passages/nahum-1.wlc.md#v2-3), [7](../../passages/nahum-1.wlc.md#v7), [15](../../passages/nahum-1.wlc.md#v15).
 
-**Baptist note.** Nahum shows that God's patience ([1:3](../../passages/nahum-1.wlc.md#v3)) is real but not unlimited, and that He judges oppressors. Baptists read the book in light of the cross, where God's justice and mercy meet ([Rom 3:25-26](../../passages/romans-3.kjv.md#v25)), and apply it as a warning against national pride and a comfort to the persecuted.
+**Baptist note.** Nahum shows that God's patience ([1:3](../../passages/nahum-1.wlc.md#v3)) is real but not unlimited, and that He judges oppressors. Baptists read the book in light of the cross, where God's justice and mercy meet ([Rom 3:25-26](../../passages/romans-3.kjv.md#v25-26)), and apply it as a warning against national pride and a comfort to the persecuted.
 
 ### Looking Back: Earlier Scripture in Nahum
 
 - **Jonah.** Nineveh repented under Jonah and was spared; in Nahum's day the city has returned to violence.
-- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6).** [Nahum 1:3](../../passages/nahum-1.wlc.md#v3) quotes the LORD's slowness to anger, but stresses that He will not leave the guilty unpunished.
-- **Sinai.** The theophany ([1:3-6](../../passages/nahum-1.wlc.md#v3)) recalls [Exod 19](../../passages/exodus-19.wlc.md).
-- **[Isaiah 10:5-19](../../passages/isaiah-10.wlc.md#v5).** Assyria as the rod of God's anger, which is then judged.
+- **[Exodus 34:6-7](../../passages/exodus-34.wlc.md#v6-7).** [Nahum 1:3](../../passages/nahum-1.wlc.md#v3) quotes the LORD's slowness to anger, but stresses that He will not leave the guilty unpunished.
+- **Sinai.** The theophany ([1:3-6](../../passages/nahum-1.wlc.md#v3-6)) recalls [Exod 19](../../passages/exodus-19.wlc.md).
+- **[Isaiah 10:5-19](../../passages/isaiah-10.wlc.md#v5-19).** Assyria as the rod of God's anger, which is then judged.
 - **[Isaiah 52:7](../../passages/isaiah-52.wlc.md#v7).** [Nah 1:15](../../passages/nahum-1.wlc.md#v15) and [Isa 52:7](../../passages/isaiah-52.wlc.md#v7) share the image of the herald.
 
 ### Looking Forward: Nahum in the New Testament
@@ -439,7 +439,7 @@ Nahum is not directly quoted in the New Testament. Echoes include:
 
 - **[Nah 1:15](../../passages/nahum-1.wlc.md#v15)** and [Rom 10:15](../../passages/romans-10.kjv.md#v15) (via [Isa 52:7](../../passages/isaiah-52.wlc.md#v7)); [Eph 6:15](../../passages/ephesians-6.kjv.md#v15)
 - **[Nah 1:6](../../passages/nahum-1.wlc.md#v6)** echoed in [Rev 6:17](../../passages/revelation-6.kjv.md#v17) (who can stand before His wrath?)
-- **[Nah 3:4-5](../../passages/nahum-3.wlc.md#v4)** echoed in the picture of the prostitute Babylon in [Rev 17–18](../../passages/revelation-17.kjv.md)
+- **[Nah 3:4-5](../../passages/nahum-3.wlc.md#v4-5)** echoed in the picture of the prostitute Babylon in [Rev 17–18](../../passages/revelation-17.kjv.md)
 
 ### Outside Writings Related to Nahum
 
@@ -466,12 +466,12 @@ Nahum names no outside book. Related writings:
 
 **Author and date.** Habakkuk ([1:1](../../passages/habakkuk-1.wlc.md#v1)), a prophet of Judah about whom little is known. The book falls early in the Babylonian rise, c. 609–598 BC, in the reign of Jehoiakim, since the Chaldeans are about to be raised up ([1:6](../../passages/habakkuk-1.wlc.md#v6)) and the temple still stands ([2:20](../../passages/habakkuk-2.wlc.md#v20); [3:19](../../passages/habakkuk-3.wlc.md#v19)).
 
-**Background.** Habakkuk sees violence and injustice in Judah ([1:2-4](../../passages/habakkuk-1.wlc.md#v2)) and asks God why He does nothing. God answers that He is raising up the Babylonians ([1:5-11](../../passages/habakkuk-1.wlc.md#v5)), which troubles the prophet more: how can God use a nation more wicked than Judah?
+**Background.** Habakkuk sees violence and injustice in Judah ([1:2-4](../../passages/habakkuk-1.wlc.md#v2-4)) and asks God why He does nothing. God answers that He is raising up the Babylonians ([1:5-11](../../passages/habakkuk-1.wlc.md#v5-11)), which troubles the prophet more: how can God use a nation more wicked than Judah?
 
 **Outline.**
 
-1. First complaint and God's answer ([1:1-11](../../passages/habakkuk-1.wlc.md#v1))
-2. Second complaint and God's answer: "the righteous shall live by his faith" ([1:12–2:5](../../passages/habakkuk-1.wlc.md#v12)), then five woes against the oppressor ([2:6-20](../../passages/habakkuk-2.wlc.md#v6))
+1. First complaint and God's answer ([1:1-11](../../passages/habakkuk-1.wlc.md#v1-11))
+2. Second complaint and God's answer: "the righteous shall live by his faith" ([1:12–2:5](../../passages/habakkuk-1.wlc.md#v12-17)), then five woes against the oppressor ([2:6-20](../../passages/habakkuk-2.wlc.md#v6-20))
 3. Habakkuk's prayer, a psalm of God's coming and of trust (3)
 
 **Key themes.**
@@ -479,25 +479,25 @@ Nahum names no outside book. Related writings:
 - Honest questions to God ("How long?" [1:2](../../passages/habakkuk-1.wlc.md#v2))
 - God's justice and His ways beyond human understanding
 - Faith in the face of delay: "the righteous shall live by his faith" ([2:4](../../passages/habakkuk-2.wlc.md#v4))
-- Joy in God despite loss ([3:17-19](../../passages/habakkuk-3.wlc.md#v17))
+- Joy in God despite loss ([3:17-19](../../passages/habakkuk-3.wlc.md#v17-19))
 
-**Christ in Habakkuk.** [Hab 2:4](../../passages/habakkuk-2.wlc.md#v4) is the key statement for Paul: justification is by faith ([Rom 1:17](../../passages/romans-1.kjv.md#v17); [Gal 3:11](../../passages/galatians-3.kjv.md#v11)), and Hebrews applies it to waiting for the coming One ([Heb 10:37-38](../../passages/hebrews-10.kjv.md#v37)). The prayer in chapter 3 shows God coming in salvation "for the salvation of your anointed" ([3:13](../../passages/habakkuk-3.wlc.md#v13)).
+**Christ in Habakkuk.** [Hab 2:4](../../passages/habakkuk-2.wlc.md#v4) is the key statement for Paul: justification is by faith ([Rom 1:17](../../passages/romans-1.kjv.md#v17); [Gal 3:11](../../passages/galatians-3.kjv.md#v11)), and Hebrews applies it to waiting for the coming One ([Heb 10:37-38](../../passages/hebrews-10.kjv.md#v37-38)). The prayer in chapter 3 shows God coming in salvation "for the salvation of your anointed" ([3:13](../../passages/habakkuk-3.wlc.md#v13)).
 
-**Key verses.** [1:2](../../passages/habakkuk-1.wlc.md#v2); [2:3-4](../../passages/habakkuk-2.wlc.md#v3), [14](../../passages/habakkuk-2.wlc.md#v14), [20](../../passages/habakkuk-2.wlc.md#v20); [3:2](../../passages/habakkuk-3.wlc.md#v2), [17-19](../../passages/habakkuk-3.wlc.md#v17).
+**Key verses.** [1:2](../../passages/habakkuk-1.wlc.md#v2); [2:3-4](../../passages/habakkuk-2.wlc.md#v3-4), [14](../../passages/habakkuk-2.wlc.md#v14), [20](../../passages/habakkuk-2.wlc.md#v20); [3:2](../../passages/habakkuk-3.wlc.md#v2), [17-19](../../passages/habakkuk-3.wlc.md#v17-19).
 
 **Baptist note.** [Habakkuk 2:4](../../passages/habakkuk-2.wlc.md#v4) is the Old Testament anchor for the Reformation and Baptist teaching on justification by faith alone, which Paul draws on in Romans and Galatians. The book also models taking hard questions to God in prayer, and ending in trust.
 
 ### Looking Back: Earlier Scripture in Habakkuk
 
-- **The Exodus and Sinai.** The prayer in chapter 3 recalls the theophany of [Deut 33:2](../../passages/deuteronomy-33.wlc.md#v2) and [Judg 5:4-5](../../passages/judges-5.wlc.md#v4) and the plagues and sea crossing ([3:3-15](../../passages/habakkuk-3.wlc.md#v3)).
-- **Joshua's long day.** The sun and moon standing still ([3:11](../../passages/habakkuk-3.wlc.md#v11)) recall [Josh 10:12-13](../../passages/joshua-10.wlc.md#v12).
+- **The Exodus and Sinai.** The prayer in chapter 3 recalls the theophany of [Deut 33:2](../../passages/deuteronomy-33.wlc.md#v2) and [Judg 5:4-5](../../passages/judges-5.wlc.md#v4-5) and the plagues and sea crossing ([3:3-15](../../passages/habakkuk-3.wlc.md#v3-15)).
+- **Joshua's long day.** The sun and moon standing still ([3:11](../../passages/habakkuk-3.wlc.md#v11)) recall [Josh 10:12-13](../../passages/joshua-10.wlc.md#v12-13).
 - **[Isaiah 11:9](../../passages/isaiah-11.wlc.md#v9).** [Hab 2:14](../../passages/habakkuk-2.wlc.md#v14) echoes the knowledge of the LORD covering the earth.
 - **[Deuteronomy 28](../../passages/deuteronomy-28.wlc.md).** The covenant curses form the background for the coming invasion.
 
 ### Looking Forward: Habakkuk in the New Testament
 
 - **[Hab 1:5](../../passages/habakkuk-1.wlc.md#v5)** in [Acts 13:41](../../passages/acts-13.kjv.md#v41)
-- **[Hab 2:3-4](../../passages/habakkuk-2.wlc.md#v3)** in [Heb 10:37-38](../../passages/hebrews-10.kjv.md#v37)
+- **[Hab 2:3-4](../../passages/habakkuk-2.wlc.md#v3-4)** in [Heb 10:37-38](../../passages/hebrews-10.kjv.md#v37-38)
 - **[Hab 2:4](../../passages/habakkuk-2.wlc.md#v4)** in [Rom 1:17](../../passages/romans-1.kjv.md#v17); [Gal 3:11](../../passages/galatians-3.kjv.md#v11)
 - **[Hab 2:11](../../passages/habakkuk-2.wlc.md#v11)** echoed in [Luke 19:40](../../passages/luke-19.kjv.md#v40) (the stones would cry out)
 
@@ -512,7 +512,7 @@ Habakkuk mentions no outside book (it refers to writing the vision on tablets, [
 
 ### Church Fathers on Habakkuk
 
-- **Irenaeus** (*Against Heresies* 3.20.4) cites [Hab 3:2-3](../../passages/habakkuk-3.wlc.md#v2) for Christ's coming.
+- **Irenaeus** (*Against Heresies* 3.20.4) cites [Hab 3:2-3](../../passages/habakkuk-3.wlc.md#v2-3) for Christ's coming.
 - **Tertullian** (*Against Marcion*) and **Cyprian** draw on Habakkuk. In the Septuagint, [Hab 3:2](../../passages/habakkuk-3.wlc.md#v2) reads that God will be known "between two living creatures," and writers such as **Origen**, **Cyril of Alexandria**, and **Augustine** (*City of God* 18.32) read this as a reference to the two Testaments, or to Christ between two figures.
 - **Jerome** (*Commentary on Habakkuk*, c. 393), **Theodoret of Cyrus**, and **Cyril of Alexandria** wrote commentaries.
 
@@ -524,35 +524,35 @@ Habakkuk mentions no outside book (it refers to writing the vision on tablets, [
 
 **Name.** Hebrew *Tsefanyah*, "the LORD has hidden" (or "treasured").
 
-**Author and date.** Zephaniah son of Cushi, a descendant of Hezekiah ([1:1](../../passages/zephaniah-1.wlc.md#v1)), prophesying in the reign of Josiah (640–609 BC), probably before the reform of 621 BC, c. 640–621 BC. The book condemns Baal worship and astral cults ([1:4-6](../../passages/zephaniah-1.wlc.md#v4)) still present in Jerusalem.
+**Author and date.** Zephaniah son of Cushi, a descendant of Hezekiah ([1:1](../../passages/zephaniah-1.wlc.md#v1)), prophesying in the reign of Josiah (640–609 BC), probably before the reform of 621 BC, c. 640–621 BC. The book condemns Baal worship and astral cults ([1:4-6](../../passages/zephaniah-1.wlc.md#v4-6)) still present in Jerusalem.
 
 **Background.** Judah has endured the long and wicked reign of Manasseh (697–642 BC) and Amon. Assyria's power is fading, and Babylon is not yet dominant. The book's theme is the coming Day of the LORD.
 
 **Outline.**
 
-1. The Day of the LORD on Judah and the whole earth ([1:1–2:3](../../passages/zephaniah-1.wlc.md#v1))
-2. Judgment on the nations: Philistia, Moab, Ammon, Cush, and Assyria ([2:4-15](../../passages/zephaniah-2.wlc.md#v4))
+1. The Day of the LORD on Judah and the whole earth ([1:1–2:3](../../passages/zephaniah-1.wlc.md#v1-18))
+2. Judgment on the nations: Philistia, Moab, Ammon, Cush, and Assyria ([2:4-15](../../passages/zephaniah-2.wlc.md#v4-15))
 3. Judgment and restoration of Jerusalem (3)
 
 **Key themes.**
 
-- The Day of the LORD ([1:14-18](../../passages/zephaniah-1.wlc.md#v14))
+- The Day of the LORD ([1:14-18](../../passages/zephaniah-1.wlc.md#v14-18))
 - Seeking the LORD in humility ([2:3](../../passages/zephaniah-2.wlc.md#v3))
-- The remnant of the humble ([3:12-13](../../passages/zephaniah-3.wlc.md#v12))
+- The remnant of the humble ([3:12-13](../../passages/zephaniah-3.wlc.md#v12-13))
 - God's rejoicing over His people: "He will rejoice over you with gladness; he will quiet you by his love" ([3:17](../../passages/zephaniah-3.wlc.md#v17))
 
-**Christ in Zephaniah.** "The King of Israel, the LORD, is in your midst" ([3:15](../../passages/zephaniah-3.wlc.md#v15)) and the promise that He will gather the outcasts ([3:19-20](../../passages/zephaniah-3.wlc.md#v19)) find their fulfillment in the incarnation and in Christ's gathering of the nations.
+**Christ in Zephaniah.** "The King of Israel, the LORD, is in your midst" ([3:15](../../passages/zephaniah-3.wlc.md#v15)) and the promise that He will gather the outcasts ([3:19-20](../../passages/zephaniah-3.wlc.md#v19-20)) find their fulfillment in the incarnation and in Christ's gathering of the nations.
 
-**Key verses.** [1:14-15](../../passages/zephaniah-1.wlc.md#v14); [2:3](../../passages/zephaniah-2.wlc.md#v3); [3:9](../../passages/zephaniah-3.wlc.md#v9), [17](../../passages/zephaniah-3.wlc.md#v17).
+**Key verses.** [1:14-15](../../passages/zephaniah-1.wlc.md#v14-15); [2:3](../../passages/zephaniah-2.wlc.md#v3); [3:9](../../passages/zephaniah-3.wlc.md#v9), [17](../../passages/zephaniah-3.wlc.md#v17).
 
 **Baptist note.** Zephaniah is a reminder that God's judgment is real, and that He saves a humble remnant. Baptists see in [3:9](../../passages/zephaniah-3.wlc.md#v9) ("a pure speech") a reversal of Babel, which they link with Pentecost ([Acts 2](../../passages/acts-2.kjv.md)) and the gathering of all nations in Christ.
 
 ### Looking Back: Earlier Scripture in Zephaniah
 
-- **The Flood.** The sweeping away of "everything" ([1:2-3](../../passages/zephaniah-1.wlc.md#v2)) recalls [Gen 6–9](../../passages/genesis-6.wlc.md).
+- **The Flood.** The sweeping away of "everything" ([1:2-3](../../passages/zephaniah-1.wlc.md#v2-3)) recalls [Gen 6–9](../../passages/genesis-6.wlc.md).
 - **Sodom and Gomorrah** ([2:9](../../passages/zephaniah-2.wlc.md#v9)) recall [Gen 19](../../passages/genesis-19.wlc.md).
 - **Babel.** "Pure speech" ([3:9](../../passages/zephaniah-3.wlc.md#v9)) reverses [Gen 11](../../passages/genesis-11.wlc.md).
-- **Amos, Joel, and Isaiah.** The Day of the LORD is also described in [Amos 5:18-20](../../passages/amos-5.wlc.md#v18), [Joel 1–2](../../passages/joel-1.wlc.md), and [Isa 13](../../passages/isaiah-13.wlc.md).
+- **Amos, Joel, and Isaiah.** The Day of the LORD is also described in [Amos 5:18-20](../../passages/amos-5.wlc.md#v18-20), [Joel 1–2](../../passages/joel-1.wlc.md), and [Isa 13](../../passages/isaiah-13.wlc.md).
 - **[Deuteronomy 28](../../passages/deuteronomy-28.wlc.md)** supplies the pattern of curses and blessings.
 
 ### Looking Forward: Zephaniah in the New Testament
@@ -569,14 +569,14 @@ Zephaniah is not directly quoted in the New Testament. Echoes include:
 Zephaniah names no outside book. Related evidence:
 
 - **Greek historian Herodotus** (1.103-106) mentions a Scythian invasion of western Asia in this period; some older commentaries linked it to the "day of the LORD" in Zephaniah, though most scholars now doubt that link.
-- **Assyrian and Babylonian records** show the decline of Assyria (the Babylonian Chronicle) described in [2:13-15](../../passages/zephaniah-2.wlc.md#v13).
+- **Assyrian and Babylonian records** show the decline of Assyria (the Babylonian Chronicle) described in [2:13-15](../../passages/zephaniah-2.wlc.md#v13-15).
 - **Qumran** (4QXII-b and other fragments) and the Greek Minor Prophets scroll from Nahal Hever (8HevXII gr), which preserves Zephaniah, survive.
 
 ### Church Fathers on Zephaniah
 
 - **Jerome** (*Commentary on Zephaniah*, c. 392) wrote the principal early commentary and interprets the book Christologically and morally.
 - **Theodore of Mopsuestia**, **Theodoret of Cyrus**, and **Cyril of Alexandria** also wrote on it.
-- The "day of wrath" language ([1:15-16](../../passages/zephaniah-1.wlc.md#v15)) later gave rise to the Latin *Dies irae* hymn in the Middle Ages.
+- The "day of wrath" language ([1:15-16](../../passages/zephaniah-1.wlc.md#v15-16)) later gave rise to the Latin *Dies irae* hymn in the Middle Ages.
 
 ---
 
@@ -592,22 +592,22 @@ Zephaniah names no outside book. Related evidence:
 
 **Outline.**
 
-1. "Consider your ways": the call to build ([1:1-15](../../passages/haggai-1.wlc.md#v1))
-2. The glory of the latter house ([2:1-9](../../passages/haggai-2.wlc.md#v1))
-3. Defilement and blessing ([2:10-19](../../passages/haggai-2.wlc.md#v10))
-4. The promise to Zerubbabel ([2:20-23](../../passages/haggai-2.wlc.md#v20))
+1. "Consider your ways": the call to build ([1:1-15](../../passages/haggai-1.wlc.md#v1-15))
+2. The glory of the latter house ([2:1-9](../../passages/haggai-2.wlc.md#v1-9))
+3. Defilement and blessing ([2:10-19](../../passages/haggai-2.wlc.md#v10-19))
+4. The promise to Zerubbabel ([2:20-23](../../passages/haggai-2.wlc.md#v20-23))
 
 **Key themes.**
 
-- Priorities: God's house before one's own comfort ([1:4-9](../../passages/haggai-1.wlc.md#v4))
+- Priorities: God's house before one's own comfort ([1:4-9](../../passages/haggai-1.wlc.md#v4-9))
 - God's presence: "I am with you" ([1:13](../../passages/haggai-1.wlc.md#v13); [2:4](../../passages/haggai-2.wlc.md#v4))
 - The glory of the latter house ([2:9](../../passages/haggai-2.wlc.md#v9))
-- God's shaking of the nations ([2:6-7](../../passages/haggai-2.wlc.md#v6), [21-22](../../passages/haggai-2.wlc.md#v21))
+- God's shaking of the nations ([2:6-7](../../passages/haggai-2.wlc.md#v6-7), [21-22](../../passages/haggai-2.wlc.md#v21-22))
 - Zerubbabel as God's signet ring ([2:23](../../passages/haggai-2.wlc.md#v23))
 
-**Christ in Haggai.** Zerubbabel, of David's line ([Matt 1:12-13](../../passages/matthew-1.kjv.md#v12)), is the chosen signet of the LORD ([2:23](../../passages/haggai-2.wlc.md#v23)), reversing the rejection of Jehoiachin's signet ([Jer 22:24](../../passages/jeremiah-22.wlc.md#v24)). The "desire of all nations" ([2:7](../../passages/haggai-2.wlc.md#v7)) and the greater glory of the latter house have been read as references to Christ, who comes to the temple, and to a greater temple, the church ([Eph 2:19-22](../../passages/ephesians-2.kjv.md#v19)).
+**Christ in Haggai.** Zerubbabel, of David's line ([Matt 1:12-13](../../passages/matthew-1.kjv.md#v12-13)), is the chosen signet of the LORD ([2:23](../../passages/haggai-2.wlc.md#v23)), reversing the rejection of Jehoiachin's signet ([Jer 22:24](../../passages/jeremiah-22.wlc.md#v24)). The "desire of all nations" ([2:7](../../passages/haggai-2.wlc.md#v7)) and the greater glory of the latter house have been read as references to Christ, who comes to the temple, and to a greater temple, the church ([Eph 2:19-22](../../passages/ephesians-2.kjv.md#v19-22)).
 
-**Key verses.** [1:5-8](../../passages/haggai-1.wlc.md#v5); [2:4-5](../../passages/haggai-2.wlc.md#v4), [9](../../passages/haggai-2.wlc.md#v9), [23](../../passages/haggai-2.wlc.md#v23).
+**Key verses.** [1:5-8](../../passages/haggai-1.wlc.md#v5-8); [2:4-5](../../passages/haggai-2.wlc.md#v4-5), [9](../../passages/haggai-2.wlc.md#v9), [23](../../passages/haggai-2.wlc.md#v23).
 
 **Baptist note.** Haggai calls believers to put God's work first, which applies to the church's mission and giving. Baptists also note that the temple's glory was fulfilled in Christ, and that God's people are now the temple ([1 Cor 3:16](../../passages/1-corinthians-3.kjv.md#v16)).
 
@@ -616,26 +616,26 @@ Zephaniah names no outside book. Related evidence:
 - **The Exodus.** "My Spirit remains in your midst" echoes the covenant made "when you came out of Egypt" ([2:5](../../passages/haggai-2.wlc.md#v5)).
 - **Sinai.** The shaking of heaven and earth ([2:6](../../passages/haggai-2.wlc.md#v6)) recalls [Exod 19:18](../../passages/exodus-19.wlc.md#v18).
 - **Solomon's temple.** The older generation remembered its glory ([2:3](../../passages/haggai-2.wlc.md#v3); [1 Kgs 6–8](../../passages/1-kings-6.wlc.md)).
-- **The covenant curses.** Drought and poor harvests ([1:6](../../passages/haggai-1.wlc.md#v6), [9-11](../../passages/haggai-1.wlc.md#v9); [2:16-17](../../passages/haggai-2.wlc.md#v16)) correspond to [Lev 26](../../passages/leviticus-26.wlc.md) and [Deut 28](../../passages/deuteronomy-28.wlc.md).
+- **The covenant curses.** Drought and poor harvests ([1:6](../../passages/haggai-1.wlc.md#v6), [9-11](../../passages/haggai-1.wlc.md#v9-11); [2:16-17](../../passages/haggai-2.wlc.md#v16-17)) correspond to [Lev 26](../../passages/leviticus-26.wlc.md) and [Deut 28](../../passages/deuteronomy-28.wlc.md).
 - **[Jeremiah 22:24](../../passages/jeremiah-22.wlc.md#v24).** The signet imagery reverses Jeconiah's rejection.
 
 ### Looking Forward: Haggai in the New Testament
 
-- **[Hag 2:6](../../passages/haggai-2.wlc.md#v6)** in [Heb 12:26-27](../../passages/hebrews-12.kjv.md#v26) (the shaking of heaven and earth)
-- **[Hag 2:23](../../passages/haggai-2.wlc.md#v23)** echoed in the genealogy of Jesus through Zerubbabel ([Matt 1:12-13](../../passages/matthew-1.kjv.md#v12); [Luke 3:27](../../passages/luke-3.kjv.md#v27))
+- **[Hag 2:6](../../passages/haggai-2.wlc.md#v6)** in [Heb 12:26-27](../../passages/hebrews-12.kjv.md#v26-27) (the shaking of heaven and earth)
+- **[Hag 2:23](../../passages/haggai-2.wlc.md#v23)** echoed in the genealogy of Jesus through Zerubbabel ([Matt 1:12-13](../../passages/matthew-1.kjv.md#v12-13); [Luke 3:27](../../passages/luke-3.kjv.md#v27))
 
 ### Outside Writings Related to Haggai
 
 Haggai names no outside book. Related evidence:
 
 - **[Ezra 5:1](../../passages/ezra-5.wlc.md#v1) and 6:14** record Haggai's ministry with Zechariah.
-- **The Behistun Inscription** of Darius I (c. 520 BC) describes the revolts that marked his accession, a period that the prophets' references to the shaking of nations ([2:6-7](../../passages/haggai-2.wlc.md#v6), [21-22](../../passages/haggai-2.wlc.md#v21)) may reflect.
+- **The Behistun Inscription** of Darius I (c. 520 BC) describes the revolts that marked his accession, a period that the prophets' references to the shaking of nations ([2:6-7](../../passages/haggai-2.wlc.md#v6-7), [21-22](../../passages/haggai-2.wlc.md#v21-22)) may reflect.
 - **Persian-period archives** from Persepolis and the **Elephantine papyri** show the administration under which Judah operated.
 - **Jewish tradition** (*Tosefta Sotah* 13:2) counts Haggai, Zechariah, and Malachi as the last prophets.
 
 ### Church Fathers on Haggai
 
-- **Augustine** (*City of God* 18.45) quotes [Hag 2:6-9](../../passages/haggai-2.wlc.md#v6) ("the glory of this latter house shall be greater") as a promise fulfilled by Christ's coming to the temple and in the church.
+- **Augustine** (*City of God* 18.45) quotes [Hag 2:6-9](../../passages/haggai-2.wlc.md#v6-9) ("the glory of this latter house shall be greater") as a promise fulfilled by Christ's coming to the temple and in the church.
 - **Jerome** (*Commentary on Haggai*, c. 393), **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** wrote commentaries.
 
 ---
@@ -652,9 +652,9 @@ Haggai names no outside book. Related evidence:
 
 **Outline.**
 
-1. Call to repentance ([1:1-6](../../passages/zechariah-1.wlc.md#v1))
-2. Eight night visions ([1:7–6:8](../../passages/zechariah-1.wlc.md#v7)): the horsemen, the horns and craftsmen, the measuring line, Joshua's cleansing (3), the lampstand and two olive trees (4), the flying scroll, the woman in the basket, the four chariots
-3. The crowning of Joshua ([6:9-15](../../passages/zechariah-6.wlc.md#v9))
+1. Call to repentance ([1:1-6](../../passages/zechariah-1.wlc.md#v1-6))
+2. Eight night visions ([1:7–6:8](../../passages/zechariah-1.wlc.md#v7-21)): the horsemen, the horns and craftsmen, the measuring line, Joshua's cleansing (3), the lampstand and two olive trees (4), the flying scroll, the woman in the basket, the four chariots
+3. The crowning of Joshua ([6:9-15](../../passages/zechariah-6.wlc.md#v9-15))
 4. Questions about fasting and promises (7–8)
 5. Oracles of the coming King and Shepherd (9–11)
 6. Oracles of the pierced one and the final Day of the LORD (12–14)
@@ -668,41 +668,41 @@ Haggai names no outside book. Related evidence:
 - The pierced one and the fountain for cleansing ([12:10](../../passages/zechariah-12.wlc.md#v10); [13:1](../../passages/zechariah-13.wlc.md#v1))
 - The LORD as King over all the earth ([14:9](../../passages/zechariah-14.wlc.md#v9))
 
-**Christ in Zechariah.** Zechariah has more messianic prophecy than any other minor prophet: the Branch who builds the temple ([6:12-13](../../passages/zechariah-6.wlc.md#v12)), the humble king ([9:9](../../passages/zechariah-9.wlc.md#v9)), the shepherd sold for thirty pieces of silver ([11:12-13](../../passages/zechariah-11.wlc.md#v12)), the one "whom they have pierced" ([12:10](../../passages/zechariah-12.wlc.md#v10)), the struck shepherd and scattered sheep ([13:7](../../passages/zechariah-13.wlc.md#v7)), the fountain for sin ([13:1](../../passages/zechariah-13.wlc.md#v1)), and the LORD standing on the Mount of Olives ([14:4](../../passages/zechariah-14.wlc.md#v4)).
+**Christ in Zechariah.** Zechariah has more messianic prophecy than any other minor prophet: the Branch who builds the temple ([6:12-13](../../passages/zechariah-6.wlc.md#v12-13)), the humble king ([9:9](../../passages/zechariah-9.wlc.md#v9)), the shepherd sold for thirty pieces of silver ([11:12-13](../../passages/zechariah-11.wlc.md#v12-13)), the one "whom they have pierced" ([12:10](../../passages/zechariah-12.wlc.md#v10)), the struck shepherd and scattered sheep ([13:7](../../passages/zechariah-13.wlc.md#v7)), the fountain for sin ([13:1](../../passages/zechariah-13.wlc.md#v1)), and the LORD standing on the Mount of Olives ([14:4](../../passages/zechariah-14.wlc.md#v4)).
 
-**Key verses.** [1:3](../../passages/zechariah-1.wlc.md#v3); [3:1-5](../../passages/zechariah-3.wlc.md#v1); [4:6](../../passages/zechariah-4.wlc.md#v6); [9:9](../../passages/zechariah-9.wlc.md#v9); [12:10](../../passages/zechariah-12.wlc.md#v10); [13:1](../../passages/zechariah-13.wlc.md#v1); [14:9](../../passages/zechariah-14.wlc.md#v9).
+**Key verses.** [1:3](../../passages/zechariah-1.wlc.md#v3); [3:1-5](../../passages/zechariah-3.wlc.md#v1-5); [4:6](../../passages/zechariah-4.wlc.md#v6); [9:9](../../passages/zechariah-9.wlc.md#v9); [12:10](../../passages/zechariah-12.wlc.md#v10); [13:1](../../passages/zechariah-13.wlc.md#v1); [14:9](../../passages/zechariah-14.wlc.md#v9).
 
 **Baptist note.** [Zechariah 12:10](../../passages/zechariah-12.wlc.md#v10) and [13:1](../../passages/zechariah-13.wlc.md#v1) link the sight of the pierced one with repentance and cleansing, which Baptists apply to the call to look to Christ in faith. Chapters 12–14 are read differently by premillennialists (a literal return of Christ to the Mount of Olives and a future kingdom) and amillennialists (a symbolic picture of the church age and the new creation).
 
 ### Looking Back: Earlier Scripture in Zechariah
 
-- **Jeremiah.** The seventy years ([1:12](../../passages/zechariah-1.wlc.md#v12); [7:5](../../passages/zechariah-7.wlc.md#v5)) recall [Jer 25:11-12](../../passages/jeremiah-25.wlc.md#v11); [29:10](../../passages/jeremiah-29.wlc.md#v10), and the Branch recalls [Jer 23:5-6](../../passages/jeremiah-23.wlc.md#v5); [33:15](../../passages/jeremiah-33.wlc.md#v15).
+- **Jeremiah.** The seventy years ([1:12](../../passages/zechariah-1.wlc.md#v12); [7:5](../../passages/zechariah-7.wlc.md#v5)) recall [Jer 25:11-12](../../passages/jeremiah-25.wlc.md#v11-12); [29:10](../../passages/jeremiah-29.wlc.md#v10), and the Branch recalls [Jer 23:5-6](../../passages/jeremiah-23.wlc.md#v5-6); [33:15](../../passages/jeremiah-33.wlc.md#v15).
 - **Isaiah.** The Branch ([Isa 4:2](../../passages/isaiah-4.wlc.md#v2); [11:1](../../passages/isaiah-11.wlc.md#v1)), the servant ([Isa 42](../../passages/isaiah-42.wlc.md), [49](../../passages/isaiah-49.wlc.md), [53](../../passages/isaiah-53.wlc.md)), and the shepherd ([Isa 40:11](../../passages/isaiah-40.wlc.md#v11)).
-- **Ezekiel.** The measuring ([2:1-5](../../passages/zechariah-2.wlc.md#v1)) echoes [Ezek 40](../../passages/ezekiel-40.wlc.md); the shepherd image (ch. 11) recalls [Ezek 34](../../passages/ezekiel-34.wlc.md); and the river from Jerusalem ([14:8](../../passages/zechariah-14.wlc.md#v8)) recalls [Ezek 47](../../passages/ezekiel-47.wlc.md).
+- **Ezekiel.** The measuring ([2:1-5](../../passages/zechariah-2.wlc.md#v1-5)) echoes [Ezek 40](../../passages/ezekiel-40.wlc.md); the shepherd image (ch. 11) recalls [Ezek 34](../../passages/ezekiel-34.wlc.md); and the river from Jerusalem ([14:8](../../passages/zechariah-14.wlc.md#v8)) recalls [Ezek 47](../../passages/ezekiel-47.wlc.md).
 - **Joshua the high priest** (ch. 3) recalls [Ezra 3](../../passages/ezra-3.wlc.md) and the priesthood of [Lev 8–16](../../passages/leviticus-8.wlc.md).
-- **The signet and Zerubbabel** ([4:6-10](../../passages/zechariah-4.wlc.md#v6)) build on [Hag 2:23](../../passages/haggai-2.wlc.md#v23).
+- **The signet and Zerubbabel** ([4:6-10](../../passages/zechariah-4.wlc.md#v6-10)) build on [Hag 2:23](../../passages/haggai-2.wlc.md#v23).
 
 ### Looking Forward: Zechariah in the New Testament
 
 - **[Zech 9:9](../../passages/zechariah-9.wlc.md#v9)** in [Matt 21:5](../../passages/matthew-21.kjv.md#v5); [John 12:15](../../passages/john-12.chinese-trad.md#v15)
-- **[Zech 11:12-13](../../passages/zechariah-11.wlc.md#v12)** in [Matt 27:9-10](../../passages/matthew-27.kjv.md#v9) (cited under Jeremiah's name, along with [Jer 18](../../passages/jeremiah-18.wlc.md); [19](../../passages/jeremiah-19.wlc.md); [32](../../passages/jeremiah-32.wlc.md))
+- **[Zech 11:12-13](../../passages/zechariah-11.wlc.md#v12-13)** in [Matt 27:9-10](../../passages/matthew-27.kjv.md#v9-10) (cited under Jeremiah's name, along with [Jer 18](../../passages/jeremiah-18.wlc.md); [19](../../passages/jeremiah-19.wlc.md); [32](../../passages/jeremiah-32.wlc.md))
 - **[Zech 12:10](../../passages/zechariah-12.wlc.md#v10)** in [John 19:37](../../passages/john-19.chinese-trad.md#v37); [Rev 1:7](../../passages/revelation-1.kjv.md#v7)
 - **[Zech 13:7](../../passages/zechariah-13.wlc.md#v7)** in [Matt 26:31](../../passages/matthew-26.kjv.md#v31); [Mark 14:27](../../passages/mark-14.kjv.md#v27)
 - **[Zech 3:2](../../passages/zechariah-3.wlc.md#v2)** in [Jude 9](../../passages/jude-1.kjv.md#v9) ("The Lord rebuke you")
 - **[Zech 8:16](../../passages/zechariah-8.wlc.md#v16)** in [Eph 4:25](../../passages/ephesians-4.kjv.md#v25)
-- **[Zech 14:4](../../passages/zechariah-14.wlc.md#v4)** echoed in [Acts 1:11-12](../../passages/acts-1.kjv.md#v11) (the Mount of Olives)
+- **[Zech 14:4](../../passages/zechariah-14.wlc.md#v4)** echoed in [Acts 1:11-12](../../passages/acts-1.kjv.md#v11-12) (the Mount of Olives)
 - **[Zech 14:5](../../passages/zechariah-14.wlc.md#v5)** echoed in [1 Thess 3:13](../../passages/1-thessalonians-3.kjv.md#v13)
-- **[Zech 1:8-11](../../passages/zechariah-1.wlc.md#v8); [6:1-8](../../passages/zechariah-6.wlc.md#v1)** in [Rev 6:1-8](../../passages/revelation-6.kjv.md#v1) (the four horsemen)
-- **[Zech 4:2-14](../../passages/zechariah-4.wlc.md#v2)** in [Rev 11:4](../../passages/revelation-11.kjv.md#v4) (the two olive trees and the lampstand)
-- **[Zech 2:10](../../passages/zechariah-2.wlc.md#v10)** in [Rev 21:3](../../passages/revelation-21.kjv.md#v3); **[Zech 14:8](../../passages/zechariah-14.wlc.md#v8)** in [Rev 22:1-2](../../passages/revelation-22.kjv.md#v1); **[Zech 14:9](../../passages/zechariah-14.wlc.md#v9)** in [Rev 11:15](../../passages/revelation-11.kjv.md#v15)
+- **[Zech 1:8-11](../../passages/zechariah-1.wlc.md#v8-11); [6:1-8](../../passages/zechariah-6.wlc.md#v1-8)** in [Rev 6:1-8](../../passages/revelation-6.kjv.md#v1-8) (the four horsemen)
+- **[Zech 4:2-14](../../passages/zechariah-4.wlc.md#v2-14)** in [Rev 11:4](../../passages/revelation-11.kjv.md#v4) (the two olive trees and the lampstand)
+- **[Zech 2:10](../../passages/zechariah-2.wlc.md#v10)** in [Rev 21:3](../../passages/revelation-21.kjv.md#v3); **[Zech 14:8](../../passages/zechariah-14.wlc.md#v8)** in [Rev 22:1-2](../../passages/revelation-22.kjv.md#v1-2); **[Zech 14:9](../../passages/zechariah-14.wlc.md#v9)** in [Rev 11:15](../../passages/revelation-11.kjv.md#v15)
 
 ### Outside Writings Related to Zechariah
 
 Zechariah names no outside book, although he refers to the "former prophets" ([1:4](../../passages/zechariah-1.wlc.md#v4); [7:7](../../passages/zechariah-7.wlc.md#v7), [12](../../passages/zechariah-7.wlc.md#v12)). Related evidence:
 
 - **[Matthew 27:9](../../passages/matthew-27.kjv.md#v9)** names Jeremiah, which has led to scholarly discussion of whether Matthew combined Zechariah with passages from Jeremiah.
-- **The *Lives of the Prophets*** (1st century AD) includes a short account of Zechariah, and [Matt 23:35](../../passages/matthew-23.kjv.md#v35) ("Zechariah the son of Barachiah") is sometimes confused with the earlier Zechariah of [2 Chron 24:20-22](../../passages/2-chronicles-24.wlc.md#v20).
-- **Greek history:** the oracle of [9:1-8](../../passages/zechariah-9.wlc.md#v1) (Hadrach, Damascus, Tyre, Gaza) and [9:13](../../passages/zechariah-9.wlc.md#v13) ("Greece") are often linked to Alexander the Great's campaign of 333–332 BC.
+- **The *Lives of the Prophets*** (1st century AD) includes a short account of Zechariah, and [Matt 23:35](../../passages/matthew-23.kjv.md#v35) ("Zechariah the son of Barachiah") is sometimes confused with the earlier Zechariah of [2 Chron 24:20-22](../../passages/2-chronicles-24.wlc.md#v20-22).
+- **Greek history:** the oracle of [9:1-8](../../passages/zechariah-9.wlc.md#v1-8) (Hadrach, Damascus, Tyre, Gaza) and [9:13](../../passages/zechariah-9.wlc.md#v13) ("Greece") are often linked to Alexander the Great's campaign of 333–332 BC.
 - **Persian records** (the Behistun Inscription, the Persepolis archives) describe Darius I's reign in the period of the first visions.
 - **Qumran** and the Nahal Hever Greek scroll preserve Zechariah.
 
@@ -727,59 +727,59 @@ Zechariah names no outside book, although he refers to the "former prophets" ([1
 
 **Outline.**
 
-1. God's love for Israel ([1:1-5](../../passages/malachi-1.wlc.md#v1))
-2. Corrupt priests and offerings ([1:6–2:9](../../passages/malachi-1.wlc.md#v6))
-3. Unfaithfulness in marriage and to the covenant ([2:10-16](../../passages/malachi-2.wlc.md#v10))
+1. God's love for Israel ([1:1-5](../../passages/malachi-1.wlc.md#v1-5))
+2. Corrupt priests and offerings ([1:6–2:9](../../passages/malachi-1.wlc.md#v6-14))
+3. Unfaithfulness in marriage and to the covenant ([2:10-16](../../passages/malachi-2.wlc.md#v10-16))
 4. The messenger and the Day of the LORD ([2:17–3:6](../../passages/malachi-2.wlc.md#v17))
-5. Robbing God in tithes ([3:7-12](../../passages/malachi-3.wlc.md#v7))
-6. The faithful remnant and the coming Day ([3:13–4:6](../../passages/malachi-3.wlc.md#v13))
+5. Robbing God in tithes ([3:7-12](../../passages/malachi-3.wlc.md#v7-12))
+6. The faithful remnant and the coming Day ([3:13–4:6](../../passages/malachi-3.wlc.md#v13-18))
 
 **Key themes.**
 
 - God's electing love: "I have loved you" ([1:2](../../passages/malachi-1.wlc.md#v2))
 - Worship that honors God, and pure offerings among the nations ([1:11](../../passages/malachi-1.wlc.md#v11))
-- Faithfulness in marriage ([2:14-16](../../passages/malachi-2.wlc.md#v14))
-- The messenger who prepares the way ([3:1](../../passages/malachi-3.wlc.md#v1)) and Elijah ([4:5-6](../../passages/malachi-4.wlc.md#v5))
+- Faithfulness in marriage ([2:14-16](../../passages/malachi-2.wlc.md#v14-16))
+- The messenger who prepares the way ([3:1](../../passages/malachi-3.wlc.md#v1)) and Elijah ([4:5-6](../../passages/malachi-4.wlc.md#v5-6))
 - The Sun of Righteousness with healing in its wings ([4:2](../../passages/malachi-4.wlc.md#v2))
 - The book of remembrance for those who fear the LORD ([3:16](../../passages/malachi-3.wlc.md#v16))
 
 **Christ in Malachi.** The "messenger of the covenant" who comes suddenly to His temple ([3:1](../../passages/malachi-3.wlc.md#v1)) is Christ, and the "messenger" who prepares the way is John the Baptist ([Matt 11:10](../../passages/matthew-11.kjv.md#v10); [Luke 1:76](../../passages/luke-1.kjv.md#v76)). The "Sun of Righteousness" ([4:2](../../passages/malachi-4.wlc.md#v2)) is read as Christ, and Zechariah's song uses the image of the rising sun ([Luke 1:78](../../passages/luke-1.kjv.md#v78)).
 
-**Key verses.** [1:2](../../passages/malachi-1.wlc.md#v2); [1:11](../../passages/malachi-1.wlc.md#v11); [2:10](../../passages/malachi-2.wlc.md#v10); [3:1](../../passages/malachi-3.wlc.md#v1); [3:10](../../passages/malachi-3.wlc.md#v10); [4:2](../../passages/malachi-4.wlc.md#v2), [5-6](../../passages/malachi-4.wlc.md#v5).
+**Key verses.** [1:2](../../passages/malachi-1.wlc.md#v2); [1:11](../../passages/malachi-1.wlc.md#v11); [2:10](../../passages/malachi-2.wlc.md#v10); [3:1](../../passages/malachi-3.wlc.md#v1); [3:10](../../passages/malachi-3.wlc.md#v10); [4:2](../../passages/malachi-4.wlc.md#v2), [5-6](../../passages/malachi-4.wlc.md#v5-6).
 
-**Baptist note.** [Malachi 3:8-10](../../passages/malachi-3.wlc.md#v8) (tithes) was addressed to Israel under the Mosaic law. Baptists commonly teach generous, cheerful, regular giving ([2 Cor 9:6-7](../../passages/2-corinthians-9.kjv.md#v6); [1 Cor 16:2](../../passages/1-corinthians-16.kjv.md#v2)), and many churches encourage the tithe as a starting point; they differ on whether the tithe is binding on Christians. [Malachi 1:11](../../passages/malachi-1.wlc.md#v11) ("in every place incense will be offered to my name") is read by Baptists as spiritual worship from the nations ([Rom 12:1](../../passages/romans-12.md#v1); [Heb 13:15](../../passages/hebrews-13.kjv.md#v15)), not a sacrifice offered by priests.
+**Baptist note.** [Malachi 3:8-10](../../passages/malachi-3.wlc.md#v8-10) (tithes) was addressed to Israel under the Mosaic law. Baptists commonly teach generous, cheerful, regular giving ([2 Cor 9:6-7](../../passages/2-corinthians-9.kjv.md#v6-7); [1 Cor 16:2](../../passages/1-corinthians-16.kjv.md#v2)), and many churches encourage the tithe as a starting point; they differ on whether the tithe is binding on Christians. [Malachi 1:11](../../passages/malachi-1.wlc.md#v11) ("in every place incense will be offered to my name") is read by Baptists as spiritual worship from the nations ([Rom 12:1](../../passages/romans-12.md#v1); [Heb 13:15](../../passages/hebrews-13.kjv.md#v15)), not a sacrifice offered by priests.
 
 ### Looking Back: Earlier Scripture in Malachi
 
-- **Jacob and Esau** ([1:2-3](../../passages/malachi-1.wlc.md#v2)) recall [Gen 25:23](../../passages/genesis-25.wlc.md#v23); [27](../../passages/genesis-27.wlc.md).
-- **The covenant with Levi** ([2:4-8](../../passages/malachi-2.wlc.md#v4)) recalls [Num 25:12-13](../../passages/numbers-25.wlc.md#v12) and [Deut 33:8-11](../../passages/deuteronomy-33.wlc.md#v8).
-- **The Law on offerings** ([1:7-14](../../passages/malachi-1.wlc.md#v7)) recalls [Lev 22:17-25](../../passages/leviticus-22.wlc.md#v17) and [Deut 15:21](../../passages/deuteronomy-15.wlc.md#v21) on blemished animals.
-- **The tithe** ([3:8-10](../../passages/malachi-3.wlc.md#v8)) recalls [Lev 27:30-33](../../passages/leviticus-27.wlc.md#v30) and [Deut 14:22-29](../../passages/deuteronomy-14.wlc.md#v22).
-- **Marriage and divorce** ([2:14-16](../../passages/malachi-2.wlc.md#v14)) recall [Gen 2:24](../../passages/genesis-2.wlc.md#v24) and [Deut 24:1-4](../../passages/deuteronomy-24.wlc.md#v1).
-- **Moses and Elijah** ([4:4-5](../../passages/malachi-4.wlc.md#v4)) summarize the Law and the Prophets ([1 Kgs 17–2](../../passages/1-kings-17.wlc.md) Kgs 2).
+- **Jacob and Esau** ([1:2-3](../../passages/malachi-1.wlc.md#v2-3)) recall [Gen 25:23](../../passages/genesis-25.wlc.md#v23); [27](../../passages/genesis-27.wlc.md).
+- **The covenant with Levi** ([2:4-8](../../passages/malachi-2.wlc.md#v4-8)) recalls [Num 25:12-13](../../passages/numbers-25.wlc.md#v12-13) and [Deut 33:8-11](../../passages/deuteronomy-33.wlc.md#v8-11).
+- **The Law on offerings** ([1:7-14](../../passages/malachi-1.wlc.md#v7-14)) recalls [Lev 22:17-25](../../passages/leviticus-22.wlc.md#v17-25) and [Deut 15:21](../../passages/deuteronomy-15.wlc.md#v21) on blemished animals.
+- **The tithe** ([3:8-10](../../passages/malachi-3.wlc.md#v8-10)) recalls [Lev 27:30-33](../../passages/leviticus-27.wlc.md#v30-33) and [Deut 14:22-29](../../passages/deuteronomy-14.wlc.md#v22-29).
+- **Marriage and divorce** ([2:14-16](../../passages/malachi-2.wlc.md#v14-16)) recall [Gen 2:24](../../passages/genesis-2.wlc.md#v24) and [Deut 24:1-4](../../passages/deuteronomy-24.wlc.md#v1-4).
+- **Moses and Elijah** ([4:4-5](../../passages/malachi-4.wlc.md#v4-5)) summarize the Law and the Prophets ([1 Kgs 17–2](../../passages/1-kings-17.wlc.md) Kgs 2).
 
 ### Looking Forward: Malachi in the New Testament
 
-- **[Mal 1:2-3](../../passages/malachi-1.wlc.md#v2)** in [Rom 9:13](../../passages/romans-9.kjv.md#v13)
+- **[Mal 1:2-3](../../passages/malachi-1.wlc.md#v2-3)** in [Rom 9:13](../../passages/romans-9.kjv.md#v13)
 - **[Mal 3:1](../../passages/malachi-3.wlc.md#v1)** in [Matt 11:10](../../passages/matthew-11.kjv.md#v10); [Mark 1:2](../../passages/mark-1.kjv.md#v2); [Luke 1:76](../../passages/luke-1.kjv.md#v76); [7:27](../../passages/luke-7.kjv.md#v27)
-- **[Mal 4:5-6](../../passages/malachi-4.wlc.md#v5)** in [Matt 11:14](../../passages/matthew-11.kjv.md#v14); [17:10-13](../../passages/matthew-17.kjv.md#v10); [Mark 9:11-13](../../passages/mark-9.kjv.md#v11); [Luke 1:17](../../passages/luke-1.kjv.md#v17)
-- **[Mal 2:14-16](../../passages/malachi-2.wlc.md#v14)** echoed in [Matt 19:3-9](../../passages/matthew-19.kjv.md#v3)
+- **[Mal 4:5-6](../../passages/malachi-4.wlc.md#v5-6)** in [Matt 11:14](../../passages/matthew-11.kjv.md#v14); [17:10-13](../../passages/matthew-17.kjv.md#v10-13); [Mark 9:11-13](../../passages/mark-9.kjv.md#v11-13); [Luke 1:17](../../passages/luke-1.kjv.md#v17)
+- **[Mal 2:14-16](../../passages/malachi-2.wlc.md#v14-16)** echoed in [Matt 19:3-9](../../passages/matthew-19.kjv.md#v3-9)
 - **[Mal 4:2](../../passages/malachi-4.wlc.md#v2)** echoed in [Luke 1:78](../../passages/luke-1.kjv.md#v78)
-- **[Mal 3:1-3](../../passages/malachi-3.wlc.md#v1)** and the coming of the Lord to His temple, echoed in [Luke 2:22-38](../../passages/luke-2.kjv.md#v22) and [Matt 21:12-13](../../passages/matthew-21.kjv.md#v12)
+- **[Mal 3:1-3](../../passages/malachi-3.wlc.md#v1-3)** and the coming of the Lord to His temple, echoed in [Luke 2:22-38](../../passages/luke-2.kjv.md#v22-38) and [Matt 21:12-13](../../passages/matthew-21.kjv.md#v12-13)
 
 ### Outside Writings Related to Malachi
 
 Malachi mentions "a book of remembrance" written before the LORD ([3:16](../../passages/malachi-3.wlc.md#v16)) but no outside book. Related writings:
 
 - **Targum Jonathan** (on [Mal 1:1](../../passages/malachi-1.wlc.md#v1)) identifies "Malachi" with Ezra the scribe, and the Talmud (*Megillah* 15a) suggests Mordecai or Ezra.
-- **Ben Sira** (Sirach 48:10) draws on [Mal 4:5-6](../../passages/malachi-4.wlc.md#v5) about Elijah's return, and **1 Maccabees** (4:46; 9:27; 14:41) reflects the sense that prophecy had ceased until a faithful prophet should arise.
+- **Ben Sira** (Sirach 48:10) draws on [Mal 4:5-6](../../passages/malachi-4.wlc.md#v5-6) about Elijah's return, and **1 Maccabees** (4:46; 9:27; 14:41) reflects the sense that prophecy had ceased until a faithful prophet should arise.
 - **Josephus** (*Against Apion* 1.40-41) says the prophets' record ended in the reign of Artaxerxes, consistent with the traditional "400 silent years."
 - **Qumran** (4QXII-a and other fragments) preserves Malachi.
 
 ### Church Fathers on Malachi
 
 - **The Didache** (ch. 14, c. AD 50–120) quotes [Mal 1:11](../../passages/malachi-1.wlc.md#v11), [14](../../passages/malachi-1.wlc.md#v14) for the Christian assembly's thanksgiving offering.
-- **Justin Martyr** (*Dialogue with Trypho* 28, 41, 116–117), **Irenaeus** (*Against Heresies* 4.17-18), **Tertullian** (*Against Marcion* 3.22; 4.1; *Against the Jews* 5), and **Cyprian** read [Mal 1:10-11](../../passages/malachi-1.wlc.md#v10) as a prophecy of Christian worship among the Gentiles, and many in the patristic period read it as the Eucharist. Baptists understand the "pure offering" as the church's praise and obedience.
+- **Justin Martyr** (*Dialogue with Trypho* 28, 41, 116–117), **Irenaeus** (*Against Heresies* 4.17-18), **Tertullian** (*Against Marcion* 3.22; 4.1; *Against the Jews* 5), and **Cyprian** read [Mal 1:10-11](../../passages/malachi-1.wlc.md#v10-11) as a prophecy of Christian worship among the Gentiles, and many in the patristic period read it as the Eucharist. Baptists understand the "pure offering" as the church's praise and obedience.
 - **Eusebius** (*Proof of the Gospel* 1.6) and **Augustine** (*City of God* 18.35) cite it.
 - **Jerome** (*Commentary on Malachi*, c. 406), **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** wrote commentaries.
 
