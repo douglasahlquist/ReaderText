@@ -1,6 +1,6 @@
 ## 圣经 The Bible
 
-### Study Notes
+### 研读笔记 Study Notes
 
 - [Pentateuch (The Law)](studies/en/pentateuch.md)
 - [Historical Books](studies/en/historical-books.md)
