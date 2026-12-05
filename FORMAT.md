@@ -16,6 +16,9 @@
   `### 经文 Passages` › `#### 新约 New Testament` › `##### 罗马书 Romans` › `- [12](passages/romans-12.md)`.
   Settings › Bible passages in the list shows them nested like that, or as *Book and chapter*:
   the innermost heading joined to the entry (罗马书 Romans 12), the levels between left out.
+- A group can hold both entries of its own and `####` headings: the app shows the headings first,
+  then the entries. The Bible's 研读笔记 Study Notes lists the notes, then `#### 书卷 Books of the Bible`
+  (one `#####` heading per language), which appears at the top of the group.
 - Lines inside `<!-- … -->` are ignored, which is handy for entries that aren't ready yet.
 - Folders: `dialogs/beginner/`, `dialogs/intermediate/`, `dialogs/advanced/`, `hsk-2021/hsk1/` …,
   `hsk-2025/`, `bible/`, `idioms/`, `music/hymnal/`, `other_topics/food/` …. Each addable section has its own index file
