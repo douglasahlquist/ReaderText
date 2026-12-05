@@ -3,7 +3,7 @@
 
 # Major Prophets Study Notes: Isaiah–Daniel
 
-*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 ## Introduction to the Major Prophets
 
@@ -13,7 +13,7 @@ The "Major" Prophets are **Isaiah, Jeremiah, Lamentations, Ezekiel, and Daniel**
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture's full truthfulness and Christ's personal, visible return. Baptists read the prophets Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27); [1 Pet 1:10-12](../../passages/1-peter-1.kjv.md#v10-12)), and hold a range of views on the millennium and the future of Israel (dispensational and historic premillennial, and amillennial). The notes below mark where those views diverge.
 
-**What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and four appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical works and sources that the text mentions or that relate to it, and what survives), and **Church Fathers** (early Christian use).
+**What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and five appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical works and sources that the text mentions or that relate to it, and what survives), **Church Fathers** (early Christian use), and **Reformers and Protestant Traditions** (what the Reformers wrote, where the Protestant churches differ, with the Lutheran emphases, and the ways the book foreshadows Jesus).
 
 **A note on accuracy.** Scripture cross-references are standard. The outside-writing and patristic lists name writers, works, and approximate dates; verify chapter-level references and dates against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*, and scholarly editions) before quoting them.
 
@@ -106,6 +106,36 @@ Isaiah itself points to written records only in general terms ([8:1](../../passa
 - Commentaries on Isaiah survive from **Eusebius of Caesarea**, **Jerome** (18 books), **Cyril of Alexandria**, **Theodoret of Cyrus**, **John Chrysostom** (chapters 1–8), and **Didymus the Blind**.
 - **Augustine** (*City of God* 18.29-30) treats Isaiah's messianic prophecies.
 
+### Reformers and Protestant Traditions on Isaiah
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on Isaiah (1527–1530) and called [Isaiah 53](../../passages/isaiah-53.wlc.md) the heart of the gospel in the Old Testament: Christ bearing our sins in our place. He prized [9:6](../../passages/isaiah-9.wlc.md#v6) and [40:1-11](../../passages/isaiah-40.wlc.md#v1-11) as the gospel's comfort after the law's terror.
+- **John Calvin**'s *Commentary on Isaiah* (1551, revised 1559) defends the virgin birth in [7:14](../../passages/isaiah-7.wlc.md#v14) against readings that make *almah* only "a young woman," and reads chapters 40–66 as comfort for the exiles fulfilled in Christ and his church. He held that "Lucifer" in [14:12](../../passages/isaiah-14.wlc.md#v12) is the king of Babylon, not Satan.
+- **Handel's *Messiah*** (1742), written by a Lutheran-born composer to a text from the King James Bible, draws more from Isaiah than any other book ([7:14](../../passages/isaiah-7.wlc.md#v14); [9:2](../../passages/isaiah-9.wlc.md#v2), [6](../../passages/isaiah-9.wlc.md#v6); [40:1-11](../../passages/isaiah-40.wlc.md#v1-11); [53](../../passages/isaiah-53.wlc.md)).
+- **Charles Spurgeon** preached again and again on [45:22](../../passages/isaiah-45.wlc.md#v22) ("Look unto me, and be ye saved"), the text of his own conversion, and on [Isaiah 53](../../passages/isaiah-53.wlc.md).
+
+**Where the Protestant traditions differ**
+
+- **[Isaiah 7:14](../../passages/isaiah-7.wlc.md#v14).** Most Protestant translations say "virgin," following [Matthew 1:23](../../passages/matthew-1.kjv.md#v23). When the Revised Standard Version (1952) put "young woman," many American evangelicals and fundamentalists protested sharply; the debate shaped later evangelical translations.
+- **Healing in the atonement ([53:4-5](../../passages/isaiah-53.wlc.md#v4-5)).** Pentecostal and many charismatic churches teach that physical healing is provided in Christ's atonement and may be claimed by faith ([Matt 8:16-17](../../passages/matthew-8.kjv.md#v16-17)). Lutheran, Reformed and most evangelical churches teach that the atonement secures final healing at the resurrection, while God heals now as he wills ([1 Pet 2:24](../../passages/1-peter-2.kjv.md#v24) speaks of sin).
+- **The coming kingdom ([2:2-4](../../passages/isaiah-2.wlc.md#v2-4); [11:6-9](../../passages/isaiah-11.wlc.md#v6-9); [65:17-25](../../passages/isaiah-65.wlc.md#v17-25)).** Premillennialists, including dispensationalists, expect these to be fulfilled in Christ's thousand-year reign on earth; amillennial Lutheran and Reformed readers see them fulfilled in Christ's present reign and the new creation; postmillennialists (many Puritans and 19th-century evangelicals) expected the gospel to bring a long age of peace before Christ returns.
+- **Lutheran emphases.** [Isaiah 55:10-11](../../passages/isaiah-55.wlc.md#v10-11), "my word shall not return to me empty," is a pillar of the Lutheran teaching that God's Word itself works faith and carries the Spirit, the heart of their doctrine of the means of grace. [Isaiah 6:5-7](../../passages/isaiah-6.wlc.md#v5-7), the coal touching the prophet's lips, is used in Lutheran and Anglican liturgy as a picture of forgiveness given by God's own means.
+
+**Foreshadowings of Jesus**
+
+- **Immanuel, born of a virgin** ([7:14](../../passages/isaiah-7.wlc.md#v14); [Matt 1:22-23](../../passages/matthew-1.kjv.md#v22-23)).
+- **A great light in Galilee of the nations** ([9:1-2](../../passages/isaiah-9.wlc.md#v1-2); [Matt 4:13-16](../../passages/matthew-4.kjv.md#v13-16)), and the child whose names are Wonderful Counselor, Mighty God ([9:6-7](../../passages/isaiah-9.wlc.md#v6-7); [Luke 1:32-33](../../passages/luke-1.kjv.md#v32-33)).
+- **The shoot from the stump of Jesse** on whom the Spirit rests ([11:1-2](../../passages/isaiah-11.wlc.md#v1-2), [10](../../passages/isaiah-11.wlc.md#v10); [Rom 15:12](../../passages/romans-15.kjv.md#v12); [Luke 3:22](../../passages/luke-3.kjv.md#v22)).
+- **The voice in the wilderness** preparing the LORD's way ([40:3](../../passages/isaiah-40.wlc.md#v3); [Mark 1:2-3](../../passages/mark-1.kjv.md#v2-3)).
+- **The Servant** who will not break a bruised reed ([42:1-4](../../passages/isaiah-42.wlc.md#v1-4); [Matt 12:17-21](../../passages/matthew-12.kjv.md#v17-21)), a light to the nations ([49:6](../../passages/isaiah-49.wlc.md#v6); [Luke 2:32](../../passages/luke-2.kjv.md#v32); [Acts 13:47](../../passages/acts-13.kjv.md#v47)).
+- **The back given to those who strike** and the face not hidden from spitting ([50:6](../../passages/isaiah-50.wlc.md#v6); [Matt 26:67](../../passages/matthew-26.kjv.md#v67); [27:30](../../passages/matthew-27.kjv.md#v30)).
+- **The Suffering Servant** pierced for our transgressions, silent before his accusers, buried with the rich, and seeing his offspring after death ([52:13–53:12](../../passages/isaiah-52.wlc.md#v13-15); [Acts 8:32-35](../../passages/acts-8.kjv.md#v32-35); [1 Pet 2:22-25](../../passages/1-peter-2.kjv.md#v22-25)).
+- **"The Spirit of the Lord GOD is upon me"** ([61:1-2](../../passages/isaiah-61.wlc.md#v1-2)), read by Jesus in Nazareth: "Today this Scripture has been fulfilled" ([Luke 4:16-21](../../passages/luke-4.kjv.md#v16-21)).
+- **The precious cornerstone** laid in Zion ([28:16](../../passages/isaiah-28.wlc.md#v16); [1 Pet 2:6](../../passages/1-peter-2.kjv.md#v6)).
+
+**Works to explore.** Luther, *Lectures on Isaiah* (Luther's Works, vols. 16–17); Calvin, *Commentary on Isaiah*; Handel's *Messiah* libretto; Spurgeon's sermons on [Isaiah 53](../../passages/isaiah-53.wlc.md).
+
 ---
 
 <a id="jeremiah"></a>
@@ -182,6 +212,32 @@ Jeremiah mentions the scrolls he and Baruch wrote ([25:13](../../passages/jeremi
 - **Jerome** (*Commentary on Jeremiah*, through chapter 32) and **Theodoret of Cyrus** also wrote commentaries.
 - **Augustine** (*The Harmony of the Gospels* 3.7) addresses why [Matt 27:9](../../passages/matthew-27.kjv.md#v9) names Jeremiah.
 
+### Reformers and Protestant Traditions on Jeremiah
+
+**The Reformers and their heirs**
+
+- **John Calvin** lectured on Jeremiah and Lamentations (published 1563). He saw in Jeremiah a faithful preacher who spoke God's word to a hostile people for decades, a pattern for ministers in hard times.
+- **Martin Luther** and Calvin both read "The LORD is our righteousness" ([23:6](../../passages/jeremiah-23.wlc.md#v6); [33:16](../../passages/jeremiah-33.wlc.md#v16)) as Christ's own righteousness given to sinners, the righteousness by which believers are justified ([1 Cor 1:30](../../passages/1-corinthians-1.kjv.md#v30); [2 Cor 5:21](../../passages/2-corinthians-5.kjv.md#v21)).
+- **"The heart is deceitful above all things"** ([17:9](../../passages/jeremiah-17.wlc.md#v9)) became a standard proof text in Protestant teaching on human sinfulness.
+- **Matthew Henry** stresses the new covenant ([31:31-34](../../passages/jeremiah-31.wlc.md#v31-34)) as the sum of the gospel.
+
+**Where the Protestant traditions differ**
+
+- **Who belongs to the new covenant ([31:31-34](../../passages/jeremiah-31.wlc.md#v31-34)).** Baptists read "they shall all know me" as showing that the new covenant people are believers only, hence believer's baptism and a regenerate church membership. Presbyterians, Lutherans, Anglicans and Methodists include believers' children, noting that the promise is "to you and to your children" ([Acts 2:39](../../passages/acts-2.kjv.md#v39)). Dispensationalists hold that the new covenant was made with Israel and will be fulfilled to the nation in the future, while the church shares its spiritual blessings now.
+- **Human inability ([13:23](../../passages/jeremiah-13.wlc.md#v23); [17:9](../../passages/jeremiah-17.wlc.md#v9)).** Lutheran and Reformed churches read these as showing that sinners cannot turn themselves; Wesleyan and Arminian churches agree, but teach that God's prevenient grace enables every hearer to respond.
+- **Lutheran emphases.** "Is not my word like fire, and like a hammer that breaks the rock?" ([23:29](../../passages/jeremiah-23.wlc.md#v29)) sums up the law's work; "I will forgive their iniquity, and I will remember their sin no more" ([31:34](../../passages/jeremiah-31.wlc.md#v34)) is the gospel spoken in absolution. Lutherans hold the two together.
+
+**Foreshadowings of Jesus**
+
+- **The righteous Branch** raised up for David, named "The LORD is our righteousness" ([23:5-6](../../passages/jeremiah-23.wlc.md#v5-6); [33:15-16](../../passages/jeremiah-33.wlc.md#v15-16)).
+- **The new covenant** written on the heart, with sins forgiven ([31:31-34](../../passages/jeremiah-31.wlc.md#v31-34)), which Jesus made in his blood ([Luke 22:20](../../passages/luke-22.kjv.md#v20); [Heb 8:6-13](../../passages/hebrews-8.kjv.md#v6-13)).
+- **Rachel weeping for her children** ([31:15](../../passages/jeremiah-31.wlc.md#v15)), recalled at Herod's killing of Bethlehem's infants ([Matt 2:17-18](../../passages/matthew-2.kjv.md#v17-18)).
+- **"Like a gentle lamb led to the slaughter"** ([11:19](../../passages/jeremiah-11.wlc.md#v19)), the prophet plotted against by his own ([Isa 53:7](../../passages/isaiah-53.wlc.md#v7)).
+- **The rejected prophet who weeps over Jerusalem** ([9:1](../../passages/jeremiah-9.wlc.md#v1); [13:17](../../passages/jeremiah-13.wlc.md#v17)), as Jesus did ([Luke 19:41-44](../../passages/luke-19.kjv.md#v41-44)).
+- **The temple made a den of robbers** ([7:11](../../passages/jeremiah-7.wlc.md#v11)), the words Jesus used in cleansing it ([Matt 21:13](../../passages/matthew-21.kjv.md#v13)).
+
+**Works to explore.** Calvin, *Commentaries on Jeremiah and Lamentations*; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="lamentations"></a>
@@ -248,6 +304,28 @@ The book names no outside source. Related writings:
 - **Origen** lists Lamentations together with Jeremiah and the Letter of Jeremiah (Eusebius, *Church History* 6.25), as do lists by **Athanasius** and **Cyril of Jerusalem**.
 - **Jerome** wrote on the acrostic form in his prefaces, and Lamentations was read in the church during Holy Week in the Latin tradition.
 - Patristic comments on the book are mostly brief and often applied to the church, the soul, or Christ.
+
+### Reformers and Protestant Traditions on Lamentations
+
+**The Reformers and their heirs**
+
+- **John Calvin** included Lamentations in his lectures on Jeremiah (1563), reading it as God's people mourning judgment they deserved, yet hoping in his mercy.
+- **"His mercies are new every morning; great is your faithfulness"** ([3:22-23](../../passages/lamentations-3.wlc.md#v22-23)) gave the words to the hymn "Great Is Thy Faithfulness" (Thomas Chisholm, a Methodist, 1923), sung across the Protestant churches.
+- **"Is it nothing to you, all you who pass by?"** ([1:12](../../passages/lamentations-1.wlc.md#v12)) has long been applied to Christ's passion; Handel set it in *Messiah* ("Behold and see if there be any sorrow").
+- **Lutheran and Anglican churches** read from Lamentations in Holy Week, keeping the old Tenebrae services in some places.
+
+**Where the Protestant traditions differ**
+
+The traditions read Lamentations much alike; the differences are of emphasis. Reformed readers stress God's sovereignty even in disaster: "Is it not from the mouth of the Most High that good and bad come?" ([3:37-38](../../passages/lamentations-3.wlc.md#v37-38)). Wesleyan and Arminian readers speak of God permitting judgment while not willingly afflicting ([3:33](../../passages/lamentations-3.wlc.md#v33)). **Lutherans** read the book with the theology of the cross: God hides his mercy under wrath, and faith clings to his promise in the dark ([3:21-26](../../passages/lamentations-3.wlc.md#v21-26)).
+
+**Foreshadowings of Jesus**
+
+- **The sufferer for the people's sin,** "Look and see if there is any sorrow like my sorrow" ([1:12](../../passages/lamentations-1.wlc.md#v12)), fulfilled in the one who bore God's wrath for others ([Isa 53:4-6](../../passages/isaiah-53.wlc.md#v4-6)).
+- **The cheek given to the one who strikes** ([3:30](../../passages/lamentations-3.wlc.md#v30); [Matt 26:67](../../passages/matthew-26.kjv.md#v67); [5:39](../../passages/matthew-5.kjv.md#v39)).
+- **"The LORD's anointed, the breath of our nostrils,"** taken in their pits ([4:20](../../passages/lamentations-4.wlc.md#v20)), originally Zedekiah, read by early and later Christians of Christ.
+- **Mercies that never end** ([3:22-23](../../passages/lamentations-3.wlc.md#v22-23)), made sure in Christ's death and resurrection.
+
+**Works to explore.** Calvin, *Commentaries on Jeremiah and Lamentations*; Matthew Henry, *Commentary*.
 
 ---
 
@@ -327,6 +405,33 @@ Ezekiel names no outside book. Related writings:
 - **Origen** (14 *Homilies on Ezekiel* in Jerome's Latin) is the earliest surviving commentator.
 - **Jerome** (*Commentary on Ezekiel*, 14 books; the preface notes the difficulty of the opening and closing visions), **Theodoret of Cyrus**, and **Gregory the Great** (*Homilies on Ezekiel*, AD 593) are the major later commentators.
 
+### Reformers and Protestant Traditions on Ezekiel
+
+**The Reformers and their heirs**
+
+- **John Calvin** was lecturing on Ezekiel when he died (1564); his lectures on chapters 1–20 were published after his death. He stresses God's holiness and the call to individual repentance (18).
+- **[Ezekiel 36:25-27](../../passages/ezekiel-36.wlc.md#v25-27)** (a new heart, a new spirit, clean water) was a key text for the Reformers on regeneration as God's work, not ours.
+- **[Ezekiel 33:7-9](../../passages/ezekiel-33.wlc.md#v7-9),** the watchman's duty to warn, shaped Protestant views of the pastor's responsibility to preach God's warnings.
+- **Matthew Henry** reads the valley of dry bones (37) as a picture of revival by the Word and the Spirit.
+
+**Where the Protestant traditions differ**
+
+- **Regeneration and free will ([18:31-32](../../passages/ezekiel-18.wlc.md#v31-32); [36:26](../../passages/ezekiel-36.wlc.md#v26)).** Reformed readers hold that God commands a new heart ([18:31](../../passages/ezekiel-18.wlc.md#v31)) and then gives it ([36:26](../../passages/ezekiel-36.wlc.md#v26)), so the new birth is God's work alone (monergism). Wesleyan and Arminian readers stress "turn, and live" ([18:32](../../passages/ezekiel-18.wlc.md#v32)): God genuinely wills all to live and, by grace, enables them to turn.
+- **Clean water and baptism ([36:25](../../passages/ezekiel-36.wlc.md#v25)).** Lutherans and Anglicans read the promise with [Titus 3:5](../../passages/titus-3.kjv.md#v5) of God washing and renewing through baptism. Reformed churches see baptism as the sign and seal of this cleansing; Baptists, as a picture of a cleansing already received by faith.
+- **The temple vision (40–48).** Dispensationalists expect a literal temple in Jerusalem during Christ's millennial reign. Lutheran and Reformed readers see the vision fulfilled in Christ and his church and completed in the new creation, where there is no temple but God and the Lamb ([John 2:19-21](../../passages/john-2.chinese-trad.md#v19-21); [Rev 21:22](../../passages/revelation-21.kjv.md#v22); [22:1-2](../../passages/revelation-22.kjv.md#v1-2)).
+- **Lutheran emphases.** Lutherans read [Ezekiel 18](../../passages/ezekiel-18.wlc.md) as law that leaves no excuse, and [33:11](../../passages/ezekiel-33.wlc.md#v11), "I have no pleasure in the death of the wicked," as the gospel promise behind every absolution.
+
+**Foreshadowings of Jesus**
+
+- **The likeness of a man on the throne,** in fire and rainbow glory ([1:26-28](../../passages/ezekiel-1.wlc.md#v26-28); [Rev 1:13-16](../../passages/revelation-1.kjv.md#v13-16); [4:3](../../passages/revelation-4.kjv.md#v3)).
+- **The tender sprig from the top of the cedar,** planted on a high mountain ([17:22-24](../../passages/ezekiel-17.wlc.md#v22-24); [Matt 13:31-32](../../passages/matthew-13.kjv.md#v31-32)).
+- **"Until he comes, whose right it is"** ([21:27](../../passages/ezekiel-21.wlc.md#v27); [Gen 49:10](../../passages/genesis-49.wlc.md#v10)).
+- **The one shepherd, my servant David,** who will feed the flock ([34:23-24](../../passages/ezekiel-34.wlc.md#v23-24); [37:24](../../passages/ezekiel-37.wlc.md#v24); [John 10:11-16](../../passages/john-10.chinese-trad.md#v11-16)).
+- **The Spirit breathing life into dry bones** ([37:9-14](../../passages/ezekiel-37.wlc.md#v9-14); [John 20:22](../../passages/john-20.chinese-trad.md#v22); [Rom 8:11](../../passages/romans-8.kjv.md#v11)).
+- **The river flowing from the temple,** giving life wherever it goes ([47:1-12](../../passages/ezekiel-47.wlc.md#v1-12); [John 7:37-39](../../passages/john-7.chinese-trad.md#v37-39); [Rev 22:1-2](../../passages/revelation-22.kjv.md#v1-2)).
+
+**Works to explore.** Calvin, *Lectures on [Ezekiel 1–20](../../passages/ezekiel-1.wlc.md)*; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="daniel"></a>
@@ -401,6 +506,32 @@ Daniel mentions "the books" of Jeremiah ([9:2](../../passages/daniel-9.wlc.md#v2
 - **Tertullian** (*Against the Jews* 8), **Clement of Alexandria** (*Stromata* 1.21), **Julius Africanus**, and **Eusebius** (*Proof of the Gospel*, bk. 8) all discuss the seventy weeks.
 - **Porphyry**, a pagan critic (3rd century), argued that Daniel was written in the second century BC; **Jerome** (*Commentary on Daniel*, c. 407) answers him, and also notes which parts exist only in Greek. **Theodoret of Cyrus** and **Polychronius** wrote commentaries.
 - **Augustine** (*City of God* 18.34; 20.23) interprets [Daniel 7](../../passages/daniel-7.wlc.md).
+
+### Reformers and Protestant Traditions on Daniel
+
+**The Reformers and their heirs**
+
+- **Martin Luther**'s preface to Daniel (1530) reads the four kingdoms (2; 7) as Babylon, Persia, Greece and Rome, with Rome continuing to the end, and saw the "little horn" of chapter 7 in the Turkish threat of his day and the antichrist of chapter 11 in the papacy.
+- **John Calvin** lectured on Daniel (1561), reading most of its prophecies as fulfilled before and in Christ's first coming, and Daniel's courage (3; 6) as obedience to God over unjust kings.
+- **The Westminster Confession** (25.6, in its original form) called the Pope "that Antichrist," a common Protestant view drawn from Daniel and [2 Thessalonians 2](../../passages/2-thessalonians-2.kjv.md); many churches have since removed or revised that clause.
+- **[Daniel 12:2-3](../../passages/daniel-12.wlc.md#v2-3)** was a key text for the Reformers on the bodily resurrection and the last judgment.
+
+**Where the Protestant traditions differ**
+
+- **How to read the prophecies.** The Reformers were mostly historicists, reading Daniel as a map of history from the prophet's day to the end. The Millerite movement of the 1840s, from which the Seventh-day Adventists came, used the "2,300 evenings and mornings" ([8:14](../../passages/daniel-8.wlc.md#v14)) to set the date 1844. Dispensationalists are futurists, placing much of Daniel in a coming tribulation; many Reformed and Lutheran scholars see most of it fulfilled in Antiochus IV, Christ's first coming and Rome's destruction of the temple.
+- **The seventy weeks ([9:24-27](../../passages/daniel-9.wlc.md#v24-27)).** Lutheran and Reformed readers usually see all seventy weeks fulfilled in Christ's death and the events that followed. Dispensationalists see a gap between the sixty-ninth and seventieth weeks, the seventieth being a future seven-year tribulation.
+- **Lutheran emphases.** Lutherans read Daniel with the two kingdoms: Daniel serves pagan rulers faithfully in the civil kingdom, but when the king commands what God forbids, "we must obey God rather than men" ([3:16-18](../../passages/daniel-3.wlc.md#v16-18); [6:10](../../passages/daniel-6.wlc.md#v10); [Acts 5:29](../../passages/acts-5.kjv.md#v29)). Daniel's prayer of confession ([9:4-19](../../passages/daniel-9.wlc.md#v4-19)), "not because of our righteousness, but because of your great mercy," is a model of faith that relies on grace alone.
+
+**Foreshadowings of Jesus**
+
+- **The stone cut without hands** that becomes a kingdom filling the earth ([2:34-35](../../passages/daniel-2.wlc.md#v34-35), [44-45](../../passages/daniel-2.wlc.md#v44-45); [Matt 21:42-44](../../passages/matthew-21.kjv.md#v42-44)).
+- **The fourth man in the fire,** "like a son of the gods" ([3:25](../../passages/daniel-3.wlc.md#v25)), with God's servants in their trial ([Isa 43:2](../../passages/isaiah-43.wlc.md#v2)).
+- **Daniel sealed in the den with a stone and found alive at dawn** ([6:17-23](../../passages/daniel-6.wlc.md#v17-23); [Matt 27:66](../../passages/matthew-27.kjv.md#v66); [28:1-6](../../passages/matthew-28.kjv.md#v1-6)).
+- **The Son of Man** coming with the clouds to receive an everlasting kingdom ([7:13-14](../../passages/daniel-7.wlc.md#v13-14)), the title Jesus used of himself before the high priest ([Mark 14:61-62](../../passages/mark-14.kjv.md#v61-62)).
+- **The Anointed One cut off,** "but not for himself" ([9:25-26](../../passages/daniel-9.wlc.md#v25-26), KJV), the Messiah's death.
+- **The resurrection** of the dead to everlasting life or contempt ([12:2](../../passages/daniel-12.wlc.md#v2); [John 5:28-29](../../passages/john-5.chinese-trad.md#v28-29)).
+
+**Works to explore.** Luther's preface to Daniel; Calvin, *Lectures on Daniel*; the Westminster Confession, ch. 25.
 
 ---
 

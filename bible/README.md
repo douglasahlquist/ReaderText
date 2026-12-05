@@ -2,12 +2,12 @@
 
 ### 研读笔记 Study Notes
 
+- [Messianic Prophecies](studies/en/messianic-prophecies.md)
 - [Pentateuch (The Law)](studies/en/pentateuch.md)
 - [Historical Books](studies/en/historical-books.md)
 - [Poetry & Wisdom](studies/en/poetry-wisdom.md)
 - [Minor Prophets](studies/en/minor-prophets.md)
 - [Major Prophets](studies/en/major-prophets.md)
-- [Messianic Prophecies](studies/en/messianic-prophecies.md)
 - [Gospels & Acts](studies/en/gospels-acts.md)
 - [Pauline Letters](studies/en/pauline-letters.md)
 - [General Letters](studies/en/general-letters.md)

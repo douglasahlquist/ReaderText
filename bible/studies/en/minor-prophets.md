@@ -3,7 +3,7 @@
 
 # Minor Prophets Study Notes: Hosea–Malachi
 
-*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 ## Introduction to the Minor Prophets
 
@@ -13,7 +13,7 @@ The twelve "Minor" Prophets are **Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahu
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture's full truthfulness and Christ's personal, visible return. Baptists read the prophets Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27); [1 Pet 1:10-12](../../passages/1-peter-1.kjv.md#v10-12)), and hold a range of views on the millennium and the future of Israel (dispensational and historic premillennial, and amillennial); the notes mark where those views diverge.
 
-**What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and four appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical works and sources that the text mentions or that relate to it, and what survives), and **Church Fathers** (early Christian use).
+**What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and five appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical works and sources that the text mentions or that relate to it, and what survives), **Church Fathers** (early Christian use), and **Reformers and Protestant Traditions** (what the Reformers wrote, where the Protestant churches differ, with the Lutheran emphases, and the ways the book foreshadows Jesus).
 
 **A note on accuracy.** Scripture cross-references are standard. The outside-writing and patristic lists name writers, works, and approximate dates; verify chapter-level references and dates against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*, and scholarly editions) before quoting them.
 
@@ -81,6 +81,29 @@ Hosea names no outside book. Related writings:
 - **Jerome** (*Commentary on Hosea*), **Theodore of Mopsuestia**, **Theodoret of Cyrus**, and **Cyril of Alexandria** wrote commentaries.
 - **Augustine** (*City of God* 18.28) treats Hosea's prophecies of Christ.
 
+### Reformers and Protestant Traditions on Hosea
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on all twelve Minor Prophets (1524–1526), and **John Calvin** published his *Commentaries on the Twelve Minor Prophets* (1559); both read Hosea as God's faithful love for an unfaithful people.
+- **Calvin** held that Hosea's marriage to Gomer (1–3) was a vision or parable, not a literal command to marry a prostitute; Luther and many later Protestants take it as literal.
+- **Matthew Henry** stresses God's tenderness: "How can I give you up?" ([11:8](../../passages/hosea-11.wlc.md#v8)).
+
+**Where the Protestant traditions differ**
+
+- **Election and Israel ([1:10](../../passages/hosea-1.wlc.md#v10); [2:23](../../passages/hosea-2.wlc.md#v23)).** Paul cites these verses of God calling Gentiles his people ([Rom 9:24-26](../../passages/romans-9.kjv.md#v24-26)). Reformed readers use [Romans 9](../../passages/romans-9.kjv.md) for God's sovereign election; Wesleyan and Arminian readers read it of God's call of a people, Jews and Gentiles, by faith. Dispensationalists add a future restoration of national Israel ([3:4-5](../../passages/hosea-3.wlc.md#v4-5)).
+- **Lutheran emphases.** Lutherans hear the whole book as law and gospel: the charges of chapters 4–13, then "I will heal their apostasy; I will love them freely" ([14:4](../../passages/hosea-14.wlc.md#v4)). "I desire steadfast love and not sacrifice" ([6:6](../../passages/hosea-6.wlc.md#v6); [Matt 9:13](../../passages/matthew-9.kjv.md#v13)) warns against trusting outward worship.
+
+**Foreshadowings of Jesus**
+
+- **"Out of Egypt I called my son"** ([11:1](../../passages/hosea-11.wlc.md#v1); [Matt 2:15](../../passages/matthew-2.kjv.md#v15)).
+- **"On the third day he will raise us up"** ([6:2](../../passages/hosea-6.wlc.md#v2); [1 Cor 15:4](../../passages/1-corinthians-15.kjv.md#v4)).
+- **The redeemer who buys back his unfaithful bride** ([3:1-3](../../passages/hosea-3.wlc.md#v1-3); [Eph 5:25-27](../../passages/ephesians-5.kjv.md#v25-27)).
+- **"O death, where are your plagues?"** ([13:14](../../passages/hosea-13.wlc.md#v14); [1 Cor 15:54-57](../../passages/1-corinthians-15.kjv.md#v54-57)).
+- **"David their king"** whom Israel will seek in the latter days ([3:5](../../passages/hosea-3.wlc.md#v5)).
+
+**Works to explore.** Luther, *Lectures on the Minor Prophets* (Luther's Works, vols. 18–20); Calvin, *Commentaries on the Twelve Minor Prophets*.
+
 ---
 
 <a id="joel"></a>
@@ -143,6 +166,28 @@ Joel names no outside book. Related writings:
 - Peter's use of Joel ([Acts 2](../../passages/acts-2.kjv.md)) set the pattern: the fathers read [Joel 2:28-32](../../passages/joel-2.wlc.md#v28-32) as the outpouring of the Spirit at Pentecost.
 - **Jerome** (*Commentary on Joel*), **Theodore of Mopsuestia**, **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Ephrem the Syrian** wrote on it.
 - **Cyril of Jerusalem** and other writers cite Joel in their teaching on the Holy Spirit.
+
+### Reformers and Protestant Traditions on Joel
+
+**The Reformers and their heirs**
+
+- **Luther and Calvin** both read [2:28-32](../../passages/joel-2.wlc.md#v28-32) as fulfilled at Pentecost ([Acts 2:16-21](../../passages/acts-2.kjv.md#v16-21)), the Spirit given to all God's people through the preaching of Christ.
+- **"Rend your hearts and not your garments"** ([2:13](../../passages/joel-2.wlc.md#v13)) was a favorite Reformation text against outward penance without true repentance; it is read on Ash Wednesday in Lutheran and Anglican churches.
+- **"Everyone who calls on the name of the LORD shall be saved"** ([2:32](../../passages/joel-2.wlc.md#v32)), quoted by Paul ([Rom 10:13](../../passages/romans-10.kjv.md#v13)), is a key text for evangelical preaching.
+
+**Where the Protestant traditions differ**
+
+- **The Spirit's gifts today.** Pentecostals read [Joel 2](../../passages/joel-2.wlc.md) as promising an ongoing outpouring with tongues, prophecy and healing; early Pentecostals spoke of the "latter rain" ([2:23](../../passages/joel-2.wlc.md#v23)). Many Reformed and some Baptist churches hold that the sign gifts ceased with the apostles (cessationism). Lutherans teach that the Spirit is given through the Word and sacraments.
+- **Lutheran emphases.** "Return to the LORD your God, for he is gracious and merciful" ([2:13](../../passages/joel-2.wlc.md#v13)) pairs the law's call to repentance with the gospel's promise; Lutherans read [2:28](../../passages/joel-2.wlc.md#v28) as fulfilled whenever the gospel is preached and believed.
+
+**Foreshadowings of Jesus**
+
+- **The Spirit poured out on all flesh** ([2:28-29](../../passages/joel-2.wlc.md#v28-29)), poured out by the exalted Christ ([Acts 2:33](../../passages/acts-2.kjv.md#v33)).
+- **The sun darkened and the moon turned to blood** before the day of the LORD ([2:31](../../passages/joel-2.wlc.md#v31); [Acts 2:20](../../passages/acts-2.kjv.md#v20); [Matt 27:45](../../passages/matthew-27.kjv.md#v45)).
+- **"Whoever calls on the name of the LORD"** ([2:32](../../passages/joel-2.wlc.md#v32)), the name of the Lord Jesus ([Rom 10:9-13](../../passages/romans-10.kjv.md#v9-13)).
+- **The LORD dwelling in Zion,** a refuge for his people ([3:16-17](../../passages/joel-3.wlc.md#v16-17); [Heb 12:22-24](../../passages/hebrews-12.kjv.md#v22-24)).
+
+**Works to explore.** Luther and Calvin on the Minor Prophets.
 
 ---
 
@@ -207,6 +252,28 @@ Amos names no outside book. Related writings and evidence:
 - **Jerome** (*Commentary on Amos*), **Theodoret of Cyrus**, and **Cyril of Alexandria** wrote commentaries.
 - **Augustine** (*City of God* 18.27-28) treats Amos's prophecy of the restored booth of David.
 
+### Reformers and Protestant Traditions on Amos
+
+**The Reformers and their heirs**
+
+- **John Calvin** read Amos as God's word against comfortable religion that ignores injustice, and applied it to the rich and powerful of his own day.
+- **"Let justice roll down like waters"** ([5:24](../../passages/amos-5.wlc.md#v24)) was quoted by the Baptist pastor Martin Luther King Jr. in the civil rights movement.
+- **Matthew Henry** stresses the famine "of hearing the words of the LORD" ([8:11](../../passages/amos-8.wlc.md#v11)) as the worst judgment.
+
+**Where the Protestant traditions differ**
+
+- **The fallen booth of David ([9:11-12](../../passages/amos-9.wlc.md#v11-12)).** James cites this at the Jerusalem council for the Gentiles' inclusion ([Acts 15:15-17](../../passages/acts-15.kjv.md#v15-17)). Reformed and Lutheran readers see it fulfilled in the church of Jews and Gentiles; dispensationalists also expect a future restoration of David's kingdom in Israel.
+- **Social justice and the gospel.** Some Protestant traditions (Methodist, Social Gospel movement, many Black churches) make Amos's call for justice central to the church's mission; others stress that the gospel's first work is reconciliation with God, from which justice flows.
+- **Lutheran emphases.** Lutherans read Amos as the law preached sharply to a religious people ([5:21-23](../../passages/amos-5.wlc.md#v21-23)), and keep justice in the civil kingdom (the duty of rulers and citizens) distinct from the gospel's forgiveness.
+
+**Foreshadowings of Jesus**
+
+- **The sun going down at noon** on the day of the LORD ([8:9](../../passages/amos-8.wlc.md#v9); [Matt 27:45](../../passages/matthew-27.kjv.md#v45)).
+- **The raising up of David's fallen booth,** gathering the nations called by God's name ([9:11-12](../../passages/amos-9.wlc.md#v11-12); [Acts 15:16-17](../../passages/acts-15.kjv.md#v16-17)).
+- **A famine of hearing God's words** ([8:11-12](../../passages/amos-8.wlc.md#v11-12)), ended when the Word became flesh ([John 1:14](../../passages/john-1.md#v14)).
+
+**Works to explore.** Calvin, *Commentaries on the Twelve Minor Prophets*.
+
 ---
 
 <a id="obadiah"></a>
@@ -266,6 +333,24 @@ Obadiah names no outside book. Related evidence:
 - Few early writers commented on Obadiah in detail.
 - **Jerome** (*Commentary on Obadiah*, c. 396) wrote the first full commentary that survives; he reads Edom as a type of the world and the church's enemies.
 - **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** also comment on it.
+
+### Reformers and Protestant Traditions on Obadiah
+
+**The Reformers and their heirs**
+
+- **Luther and Calvin** read Obadiah's judgment on Edom as God defending his people against proud enemies, and its last line, "the kingdom shall be the LORD's" (v. 21), as the reign of Christ.
+- **Calvin** connects Edom's pride (v. 3-4) with every power that exalts itself against God's church.
+
+**Where the Protestant traditions differ**
+
+The differences are mainly over Jacob and Esau. Reformed readers link Edom's fall with God's choice of Jacob over Esau ([Mal 1:2-3](../../passages/malachi-1.wlc.md#v2-3); [Rom 9:13](../../passages/romans-9.kjv.md#v13)) as an example of sovereign election; Wesleyan and Arminian readers read the choice as of nations and their roles, not of individuals' salvation. **Lutherans** read the book as comfort for a persecuted church: its enemies will fall, and God's kingdom will stand.
+
+**Foreshadowings of Jesus**
+
+- **Deliverers going up to Mount Zion** to rule (v. 21; [Heb 12:22-24](../../passages/hebrews-12.kjv.md#v22-24)).
+- **"The kingdom shall be the LORD's"** (v. 21; [Rev 11:15](../../passages/revelation-11.kjv.md#v15)).
+
+**Works to explore.** Luther and Calvin on the Minor Prophets.
 
 ---
 
@@ -333,6 +418,28 @@ Jonah names no outside book. Related writings:
 - **Jerome** (*Commentary on Jonah*, c. 396) records a famous disagreement with Augustine about whether Jonah's plant was a gourd or ivy.
 - **Augustine** (*Letter 102*, on the three days) and **Chrysostom**, **Theodore of Mopsuestia**, **Cyril of Alexandria**, and **Ephrem the Syrian** also wrote on it.
 
+### Reformers and Protestant Traditions on Jonah
+
+**The Reformers and their heirs**
+
+- **Martin Luther** expounded Jonah in German (1526), reading it as a sermon on repentance and grace: God shows mercy to pagan sailors and Nineveh, and to his own disobedient prophet.
+- **John Calvin** stresses God's sovereignty over sea, wind and fish ([1:4](../../passages/jonah-1.wlc.md#v4), [17](../../passages/jonah-1.wlc.md#v17), "the LORD appointed") and Jonah's narrow heart against God's wide mercy ([4:2](../../passages/jonah-4.wlc.md#v2), [11](../../passages/jonah-4.wlc.md#v11)).
+- **The Reformers** took Jonah as history, as Jesus did ([Matt 12:39-41](../../passages/matthew-12.kjv.md#v39-41)); most evangelical Protestants still do.
+
+**Where the Protestant traditions differ**
+
+- **History or parable.** Evangelical Protestants hold that Jonah is history, since Jesus speaks of the men of Nineveh rising at the judgment. Some Protestant scholars, especially in the older mainline churches, read it as a parable or prophetic story.
+- **Lutheran emphases.** Lutherans see in Jonah's prayer from the fish (2) the believer crying from death and hell, and "Salvation belongs to the LORD" ([2:9](../../passages/jonah-2.wlc.md#v9)) as the heart of the gospel: God saves by grace alone, even an unwilling prophet.
+
+**Foreshadowings of Jesus**
+
+- **The sign of Jonah:** three days and three nights in the fish, as the Son of Man in the earth ([1:17](../../passages/jonah-1.wlc.md#v17); [Matt 12:39-41](../../passages/matthew-12.kjv.md#v39-41)).
+- **One thrown into the sea so that the storm stops and the others live** ([1:12-15](../../passages/jonah-1.wlc.md#v12-15); [John 11:50](../../passages/john-11.chinese-trad.md#v50)).
+- **Gentiles repenting at God's word** ([3:5-10](../../passages/jonah-3.wlc.md#v5-10)), and God's compassion for the nations ([4:11](../../passages/jonah-4.wlc.md#v11); [Luke 24:47](../../passages/luke-24.kjv.md#v47)).
+- **"Something greater than Jonah is here"** ([Matt 12:41](../../passages/matthew-12.kjv.md#v41)).
+
+**Works to explore.** Luther, *Lectures on Jonah* (Luther's Works, vol. 19); Calvin on the Minor Prophets.
+
 ---
 
 <a id="micah"></a>
@@ -394,6 +501,29 @@ Micah names no outside book. Related evidence:
 - **Justin Martyr** (*1 Apology* 34; *Dialogue with Trypho* 78), **Irenaeus**, **Tertullian** (*Against Marcion* 3.20; *Against the Jews*), and **Origen** (*Against Celsus* 1.51) use [Mic 5:2](../../passages/micah-5.wlc.md#v2) as proof that Jesus is the Messiah.
 - **Eusebius** (*Proof of the Gospel* 7.2) treats Micah's prophecy.
 - **Jerome** (*Commentary on Micah*), **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** wrote commentaries.
+
+### Reformers and Protestant Traditions on Micah
+
+**The Reformers and their heirs**
+
+- **John Calvin** preached a series of sermons on Micah (1550–1551) as well as lecturing on it; he stresses its attack on corrupt rulers and false prophets.
+- **[Micah 6:8](../../passages/micah-6.wlc.md#v8)** ("do justice, love kindness, walk humbly with your God") is among the most quoted verses in Protestant ethics.
+- **[Micah 7:18-20](../../passages/micah-7.wlc.md#v18-20),** "you will cast all our sins into the depths of the sea," became a beloved text of assurance of forgiveness.
+
+**Where the Protestant traditions differ**
+
+- **Swords into plowshares ([4:1-4](../../passages/micah-4.wlc.md#v1-4)).** Peace churches (Mennonites, Quakers, Brethren) read it as a call to nonviolence now; Lutheran and Reformed churches, as the peace of Christ's kingdom, with lawful government still bearing the sword ([Rom 13:4](../../passages/romans-13.kjv.md#v4)). Premillennialists expect its full fulfilment in Christ's earthly reign.
+- **Lutheran emphases.** Lutherans warn against reading [6:8](../../passages/micah-6.wlc.md#v8) as a way to earn God's favor: it describes the life of those already redeemed ([6:4-5](../../passages/micah-6.wlc.md#v4-5)), and [7:18-20](../../passages/micah-7.wlc.md#v18-20) gives the gospel that makes such a life possible.
+
+**Foreshadowings of Jesus**
+
+- **The ruler from Bethlehem,** whose origins are from of old ([5:2](../../passages/micah-5.wlc.md#v2); [Matt 2:5-6](../../passages/matthew-2.kjv.md#v5-6); [John 7:42](../../passages/john-7.chinese-trad.md#v42)).
+- **The shepherd-king** who will stand and feed his flock in the strength of the LORD, and be their peace ([5:4-5](../../passages/micah-5.wlc.md#v4-5); [John 10:11](../../passages/john-10.chinese-trad.md#v11); [Eph 2:14](../../passages/ephesians-2.kjv.md#v14)).
+- **The judge of Israel struck on the cheek** ([5:1](../../passages/micah-5.wlc.md#v1); [Matt 27:30](../../passages/matthew-27.kjv.md#v30)).
+- **The breaker who goes up before them,** opening the way ([2:13](../../passages/micah-2.wlc.md#v13)).
+- **God casting sins into the depths of the sea** ([7:19](../../passages/micah-7.wlc.md#v19); [Col 2:13-14](../../passages/colossians-2.kjv.md#v13-14)).
+
+**Works to explore.** Calvin, *Sermons on Micah*; Calvin on the Minor Prophets.
 
 ---
 
@@ -457,6 +587,25 @@ Nahum names no outside book. Related writings:
 - **Jerome** (*Commentary on Nahum*, c. 392), **Cyril of Alexandria**, **Theodoret of Cyrus**, and **Theodore of Mopsuestia** wrote the main commentaries.
 - Writers such as Jerome apply Nineveh to the enemies of the church and the herald of [1:15](../../passages/nahum-1.wlc.md#v15) to Christ and the apostles.
 
+### Reformers and Protestant Traditions on Nahum
+
+**The Reformers and their heirs**
+
+- **Calvin** and **Luther** read Nahum as God's sure judgment on cruel empires and comfort for his oppressed people: "The LORD is good, a stronghold in the day of trouble" ([1:7](../../passages/nahum-1.wlc.md#v7)).
+- **Matthew Henry** pairs God's patience ([1:3](../../passages/nahum-1.wlc.md#v3), "slow to anger") with his certain justice.
+
+**Where the Protestant traditions differ**
+
+The traditions read Nahum much alike. **Lutherans** hear the law in God's wrath on Nineveh ([1:2-6](../../passages/nahum-1.wlc.md#v2-6)) and the gospel in the herald of peace ([1:15](../../passages/nahum-1.wlc.md#v15)). Reformed readers stress God's sovereign rule over the nations. Some evangelical preachers apply Nahum to God's judgment on modern nations; others caution that its message was for Assyria and its fulfilment, and points finally to God's judgment on every power opposed to him.
+
+**Foreshadowings of Jesus**
+
+- **The feet of one who brings good news and publishes peace** ([1:15](../../passages/nahum-1.wlc.md#v15); [Isa 52:7](../../passages/isaiah-52.wlc.md#v7); [Rom 10:15](../../passages/romans-10.kjv.md#v15); [Eph 2:17](../../passages/ephesians-2.kjv.md#v17)).
+- **God the stronghold who knows those who take refuge in him** ([1:7](../../passages/nahum-1.wlc.md#v7); [John 10:14](../../passages/john-10.chinese-trad.md#v14)).
+- **The fall of the oppressor,** as Christ disarmed the powers ([Col 2:15](../../passages/colossians-2.kjv.md#v15)).
+
+**Works to explore.** Calvin on the Minor Prophets; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="habakkuk"></a>
@@ -516,6 +665,28 @@ Habakkuk mentions no outside book (it refers to writing the vision on tablets, [
 - **Irenaeus** (*Against Heresies* 3.20.4) cites [Hab 3:2-3](../../passages/habakkuk-3.wlc.md#v2-3) for Christ's coming.
 - **Tertullian** (*Against Marcion*) and **Cyprian** draw on Habakkuk. In the Septuagint, [Hab 3:2](../../passages/habakkuk-3.wlc.md#v2) reads that God will be known "between two living creatures," and writers such as **Origen**, **Cyril of Alexandria**, and **Augustine** (*City of God* 18.32) read this as a reference to the two Testaments, or to Christ between two figures.
 - **Jerome** (*Commentary on Habakkuk*, c. 393), **Theodoret of Cyrus**, and **Cyril of Alexandria** wrote commentaries.
+
+### Reformers and Protestant Traditions on Habakkuk
+
+**The Reformers and their heirs**
+
+- **Martin Luther** found in "the righteous shall live by his faith" ([2:4](../../passages/habakkuk-2.wlc.md#v4)), quoted by Paul ([Rom 1:17](../../passages/romans-1.kjv.md#v17); [Gal 3:11](../../passages/galatians-3.kjv.md#v11)), the key that opened the gospel to him and launched the Reformation's teaching of justification by faith alone.
+- **John Calvin** reads Habakkuk as faith wrestling with God's ways in history and resting in his promise.
+- **[Habakkuk 3:17-19](../../passages/habakkuk-3.wlc.md#v17-19),** rejoicing in God when the fig tree does not blossom, became a much-loved text of Protestant devotion in suffering.
+
+**Where the Protestant traditions differ**
+
+- **Faith or faithfulness ([2:4](../../passages/habakkuk-2.wlc.md#v4)).** The Hebrew *emunah* can mean trust or steadfastness. Lutherans stress trust in God's promise as the way the righteous live and are counted righteous. Reformed readers agree, adding that true faith shows itself in faithfulness. Wesleyan readers stress faith working through love toward holiness.
+- **Lutheran emphases.** For Lutherans, [2:4](../../passages/habakkuk-2.wlc.md#v4) sums up Scripture: God's verdict of righteousness received by faith alone, apart from works ([Rom 3:28](../../passages/romans-3.kjv.md#v28)), the "article on which the church stands or falls."
+
+**Foreshadowings of Jesus**
+
+- **"The righteous shall live by faith"** ([2:4](../../passages/habakkuk-2.wlc.md#v4)), fulfilled in the righteousness of God revealed in the gospel of Christ ([Rom 1:16-17](../../passages/romans-1.kjv.md#v16-17)).
+- **"He who is coming will come and will not delay"** ([2:3](../../passages/habakkuk-2.wlc.md#v3)), read of Christ ([Heb 10:37-38](../../passages/hebrews-10.kjv.md#v37-38)).
+- **God going out "for the salvation of your anointed"** ([3:13](../../passages/habakkuk-3.wlc.md#v13)).
+- **The earth filled with the knowledge of the LORD's glory** ([2:14](../../passages/habakkuk-2.wlc.md#v14); [2 Cor 4:6](../../passages/2-corinthians-4.kjv.md#v6)).
+
+**Works to explore.** Luther's *Preface to the Latin Writings* (1545) on [Romans 1:17](../../passages/romans-1.kjv.md#v17); Calvin on the Minor Prophets.
 
 ---
 
@@ -579,6 +750,26 @@ Zephaniah names no outside book. Related evidence:
 - **Theodore of Mopsuestia**, **Theodoret of Cyrus**, and **Cyril of Alexandria** also wrote on it.
 - The "day of wrath" language ([1:15-16](../../passages/zephaniah-1.wlc.md#v15-16)) later gave rise to the Latin *Dies irae* hymn in the Middle Ages.
 
+### Reformers and Protestant Traditions on Zephaniah
+
+**The Reformers and their heirs**
+
+- **[Zephaniah 1:14-18](../../passages/zephaniah-1.wlc.md#v14-18),** "a day of wrath is that day," gave the medieval hymn *Dies irae* its opening; the Reformers kept the warning while preaching the gospel's way of escape.
+- **Calvin** and **Luther** read [3:9-20](../../passages/zephaniah-3.wlc.md#v9-20) as the gathering of the nations and the joy of the redeemed in Christ.
+- **"He will rejoice over you with gladness… he will exult over you with loud singing"** ([3:17](../../passages/zephaniah-3.wlc.md#v17)) became a much-loved text of assurance in Protestant devotion.
+
+**Where the Protestant traditions differ**
+
+The traditions read Zephaniah much alike. Dispensationalists see the day of the LORD ([1:14-18](../../passages/zephaniah-1.wlc.md#v14-18)) as a future tribulation and the restoration ([3:14-20](../../passages/zephaniah-3.wlc.md#v14-20)) as national Israel's; Lutheran and Reformed readers see both fulfilled in Christ's judgment and salvation, now and at his return. **Lutherans** hear the law's terror in chapter 1 and the gospel's joy in chapter 3.
+
+**Foreshadowings of Jesus**
+
+- **"The King of Israel, the LORD, is in your midst"** ([3:15](../../passages/zephaniah-3.wlc.md#v15); [John 1:49](../../passages/john-1.md#v49); [12:13](../../passages/john-12.chinese-trad.md#v13)).
+- **A pure speech given to the peoples,** that all may call on the LORD's name ([3:9](../../passages/zephaniah-3.wlc.md#v9); [Acts 2:5-11](../../passages/acts-2.kjv.md#v5-11)).
+- **The LORD as mighty Savior who rejoices over his people** ([3:17](../../passages/zephaniah-3.wlc.md#v17); [Luke 15:7](../../passages/luke-15.kjv.md#v7); [Heb 2:12](../../passages/hebrews-2.kjv.md#v12)).
+
+**Works to explore.** Calvin on the Minor Prophets; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="haggai"></a>
@@ -638,6 +829,26 @@ Haggai names no outside book. Related evidence:
 
 - **Augustine** (*City of God* 18.45) quotes [Hag 2:6-9](../../passages/haggai-2.wlc.md#v6-9) ("the glory of this latter house shall be greater") as a promise fulfilled by Christ's coming to the temple and in the church.
 - **Jerome** (*Commentary on Haggai*, c. 393), **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** wrote commentaries.
+
+### Reformers and Protestant Traditions on Haggai
+
+**The Reformers and their heirs**
+
+- **Calvin** reads Haggai as a call to put God's house and worship first ([1:4-9](../../passages/haggai-1.wlc.md#v4-9)), and applies it to rebuilding the church after the corruption of his day.
+- **[Haggai 2:7](../../passages/haggai-2.wlc.md#v7),** rendered in the King James Version "the desire of all nations shall come," was read by many older Protestants of Christ; most modern translations render "the treasures of all nations," and many interpreters read it of the nations' wealth.
+- **Matthew Henry** stresses "Consider your ways" ([1:5](../../passages/haggai-1.wlc.md#v5), [7](../../passages/haggai-1.wlc.md#v7)).
+
+**Where the Protestant traditions differ**
+
+The differences are small. Some evangelicals apply Haggai's call to building church buildings and to giving; Reformed and Lutheran readers stress that God's temple is now his people, built by the Word and Spirit ([1 Pet 2:5](../../passages/1-peter-2.kjv.md#v5)). **Lutherans** read "I am with you, declares the LORD" ([1:13](../../passages/haggai-1.wlc.md#v13); [2:4](../../passages/haggai-2.wlc.md#v4)) as the gospel that gives strength to work, not a reward for it.
+
+**Foreshadowings of Jesus**
+
+- **The latter glory of this house greater than the former** ([2:9](../../passages/haggai-2.wlc.md#v9)), when Christ himself entered the temple ([Mal 3:1](../../passages/malachi-3.wlc.md#v1); [Luke 2:27-32](../../passages/luke-2.kjv.md#v27-32)).
+- **God shaking heaven and earth** ([2:6-7](../../passages/haggai-2.wlc.md#v6-7); [Heb 12:26-28](../../passages/hebrews-12.kjv.md#v26-28)).
+- **Zerubbabel made like a signet ring** ([2:23](../../passages/haggai-2.wlc.md#v23)), the chosen descendant of David in Jesus' line ([Matt 1:12](../../passages/matthew-1.kjv.md#v12)).
+
+**Works to explore.** Calvin on the Minor Prophets; Matthew Henry, *Commentary*.
 
 ---
 
@@ -714,6 +925,32 @@ Zechariah names no outside book, although he refers to the "former prophets" ([1
 - **Origen** (*Commentary on Matthew*, on 27:9) discusses the reference to Jeremiah, and **Augustine** (*Harmony of the Gospels* 3.7) also addresses it.
 - **Jerome** (*Commentary on Zechariah*, c. 406), **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** wrote commentaries.
 
+### Reformers and Protestant Traditions on Zechariah
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on Zechariah (1526–1527) and found it full of Christ: the King on a donkey ([9:9](../../passages/zechariah-9.wlc.md#v9)), the thirty pieces of silver ([11:12-13](../../passages/zechariah-11.wlc.md#v12-13)), the pierced one ([12:10](../../passages/zechariah-12.wlc.md#v10)) and the struck shepherd ([13:7](../../passages/zechariah-13.wlc.md#v7)).
+- **John Calvin** lectured on Zechariah as part of the Minor Prophets, reading the visions as comfort for the returned exiles fulfilled in Christ's kingdom.
+- **[Zechariah 9:9](../../passages/zechariah-9.wlc.md#v9)** is read on Palm Sunday and, in Lutheran and Anglican churches, on the first Sunday in Advent with [Matthew 21](../../passages/matthew-21.kjv.md), the opening of the church year.
+
+**Where the Protestant traditions differ**
+
+- **Chapter 14.** Dispensationalists expect a literal return of Christ to the Mount of Olives ([14:4](../../passages/zechariah-14.wlc.md#v4); [Acts 1:11-12](../../passages/acts-1.kjv.md#v11-12)), a future siege of Jerusalem and a millennial temple worship. Lutheran and Reformed readers read much of it as picture language for the gospel age and the final victory.
+- **Satan accusing Joshua ([3:1-5](../../passages/zechariah-3.wlc.md#v1-5)).** All read it of free justification: filthy garments removed, clean ones given. Lutherans make it a picture of justification by grace alone (the imputed righteousness of Christ); Wesleyan readers add the call to live in the new garments (holiness).
+- **Lutheran emphases.** Lutherans read [13:1](../../passages/zechariah-13.wlc.md#v1), "a fountain opened for sin and uncleanness," of the cleansing poured out through Christ's death and given in baptism and the Supper.
+
+**Foreshadowings of Jesus**
+
+- **The Branch,** priest and king in one ([3:8](../../passages/zechariah-3.wlc.md#v8); [6:12-13](../../passages/zechariah-6.wlc.md#v12-13); [Heb 7:1-3](../../passages/hebrews-7.kjv.md#v1-3)).
+- **Your King comes, righteous, humble and riding on a donkey** ([9:9](../../passages/zechariah-9.wlc.md#v9); [Matt 21:4-9](../../passages/matthew-21.kjv.md#v4-9); [John 12:14-15](../../passages/john-12.chinese-trad.md#v14-15)).
+- **The blood of the covenant** setting prisoners free ([9:11](../../passages/zechariah-9.wlc.md#v11); [Matt 26:28](../../passages/matthew-26.kjv.md#v28)).
+- **Thirty pieces of silver** thrown to the potter ([11:12-13](../../passages/zechariah-11.wlc.md#v12-13); [Matt 26:15](../../passages/matthew-26.kjv.md#v15); [27:3-10](../../passages/matthew-27.kjv.md#v3-10)).
+- **"They will look on me whom they have pierced"** ([12:10](../../passages/zechariah-12.wlc.md#v10); [John 19:37](../../passages/john-19.chinese-trad.md#v37); [Rev 1:7](../../passages/revelation-1.kjv.md#v7)).
+- **The shepherd struck and the sheep scattered** ([13:7](../../passages/zechariah-13.wlc.md#v7); [Matt 26:31](../../passages/matthew-26.kjv.md#v31), [56](../../passages/matthew-26.kjv.md#v56)).
+- **His feet standing on the Mount of Olives** ([14:4](../../passages/zechariah-14.wlc.md#v4); [Acts 1:11-12](../../passages/acts-1.kjv.md#v11-12)).
+
+**Works to explore.** Luther, *Lectures on Zechariah* (Luther's Works, vol. 20); Calvin on the Minor Prophets.
+
 ---
 
 <a id="malachi"></a>
@@ -783,6 +1020,31 @@ Malachi mentions "a book of remembrance" written before the LORD ([3:16](../../p
 - **Justin Martyr** (*Dialogue with Trypho* 28, 41, 116–117), **Irenaeus** (*Against Heresies* 4.17-18), **Tertullian** (*Against Marcion* 3.22; 4.1; *Against the Jews* 5), and **Cyprian** read [Mal 1:10-11](../../passages/malachi-1.wlc.md#v10-11) as a prophecy of Christian worship among the Gentiles, and many in the patristic period read it as the Eucharist. Baptists understand the "pure offering" as the church's praise and obedience.
 - **Eusebius** (*Proof of the Gospel* 1.6) and **Augustine** (*City of God* 18.35) cite it.
 - **Jerome** (*Commentary on Malachi*, c. 406), **Theodoret of Cyrus**, **Cyril of Alexandria**, and **Theodore of Mopsuestia** wrote commentaries.
+
+### Reformers and Protestant Traditions on Malachi
+
+**The Reformers and their heirs**
+
+- **Calvin** and **Luther** read [3:1](../../passages/malachi-3.wlc.md#v1) and [4:5-6](../../passages/malachi-4.wlc.md#v5-6) as fulfilled in John the Baptist and Christ ([Mark 1:2](../../passages/mark-1.kjv.md#v2); [Matt 11:10-14](../../passages/matthew-11.kjv.md#v10-14)), the bridge between the Testaments.
+- **The Lutheran Apology** (art. 24) answers the Roman reading of the "pure offering" among the nations ([1:11](../../passages/malachi-1.wlc.md#v11)) as the Mass: it is the worship of faith, prayer and praise offered everywhere through the gospel.
+- **"The sun of righteousness shall rise with healing in its wings"** ([4:2](../../passages/malachi-4.wlc.md#v2)) is sung in Charles Wesley's "Hark! The Herald Angels Sing" ("Hail the Sun of Righteousness").
+- **"I the LORD do not change"** ([3:6](../../passages/malachi-3.wlc.md#v6)) is a classic text for God's unchanging nature in Protestant theology.
+
+**Where the Protestant traditions differ**
+
+- **Tithing ([3:8-10](../../passages/malachi-3.wlc.md#v8-10)).** Many Baptists, Pentecostals and other evangelicals teach the tithe as the standard for Christian giving; Lutheran and many Reformed teachers hold that the tithe belonged to Israel's law and that Christians give freely and generously as God prospers them ([2 Cor 9:6-7](../../passages/2-corinthians-9.kjv.md#v6-7)).
+- **Divorce ([2:16](../../passages/malachi-2.wlc.md#v16)).** All read "I hate divorce" (or "the man who hates and divorces," in some newer translations) as God's call to faithfulness in marriage; Protestant churches differ on the grounds for divorce and remarriage.
+- **Lutheran emphases.** Lutherans read the "messenger of the covenant" ([3:1](../../passages/malachi-3.wlc.md#v1)) and the refiner's fire ([3:2-3](../../passages/malachi-3.wlc.md#v2-3)) as law and gospel: Christ comes to judge and to cleanse, and he has borne the judgment for those who believe.
+
+**Foreshadowings of Jesus**
+
+- **The messenger who prepares the way,** and the Lord who suddenly comes to his temple ([3:1](../../passages/malachi-3.wlc.md#v1); [Mark 1:2](../../passages/mark-1.kjv.md#v2); [Luke 2:22-32](../../passages/luke-2.kjv.md#v22-32)).
+- **The refiner and purifier** ([3:2-3](../../passages/malachi-3.wlc.md#v2-3); [Matt 3:11-12](../../passages/matthew-3.kjv.md#v11-12)).
+- **The sun of righteousness rising with healing** ([4:2](../../passages/malachi-4.wlc.md#v2); [Luke 1:78-79](../../passages/luke-1.kjv.md#v78-79)).
+- **Elijah sent before the great day** ([4:5-6](../../passages/malachi-4.wlc.md#v5-6); [Matt 11:14](../../passages/matthew-11.kjv.md#v14); [17:10-13](../../passages/matthew-17.kjv.md#v10-13); [Luke 1:17](../../passages/luke-1.kjv.md#v17)).
+- **God's name great among the nations** ([1:11](../../passages/malachi-1.wlc.md#v11); [Rev 7:9-10](../../passages/revelation-7.kjv.md#v9-10)).
+
+**Works to explore.** Calvin on the Minor Prophets; the Apology of the Augsburg Confession, art. 24.
 
 ---
 

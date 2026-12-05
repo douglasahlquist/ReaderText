@@ -15,6 +15,14 @@
   },
   "documents": [
     {
+      "id": "messianic-prophecies",
+      "title": "Messianic Prophecies",
+      "files": {
+        "en": "bible/studies/en/messianic-prophecies.md"
+      },
+      "books": []
+    },
+    {
       "id": "pentateuch",
       "title": "Pentateuch (The Law)",
       "files": {
@@ -97,14 +105,6 @@
         "EZK",
         "DAN"
       ]
-    },
-    {
-      "id": "messianic-prophecies",
-      "title": "Messianic Prophecies",
-      "files": {
-        "en": "bible/studies/en/messianic-prophecies.md"
-      },
-      "books": []
     },
     {
       "id": "gospels-acts",
