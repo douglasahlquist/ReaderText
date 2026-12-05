@@ -3,7 +3,7 @@
 
 # Early Church Heresies and How the Church Responded
 
-*Errors in the apostolic and early church era (c. AD 30–300), the Old and New Testament passages used against them, and the church's response, from an Evangelical/Baptist perspective*
+*Errors in the apostolic and early church era (c. AD 30–300), the Old and New Testament passages used against them, and the church's response*
 
 ## Introduction
 

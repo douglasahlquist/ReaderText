@@ -3,7 +3,7 @@
 
 # Messianic Prophecies, Christophanies, and Types of Christ
 
-*Old Testament pointers to Jesus as the way of salvation, with New Testament fulfillment and the witness of the early church fathers (1st–3rd centuries), from an Evangelical/Baptist perspective*
+*Old Testament pointers to Jesus as the way of salvation, with New Testament fulfillment and the witness of the early church fathers (1st–3rd centuries)*
 
 ## How to Use This Study
 

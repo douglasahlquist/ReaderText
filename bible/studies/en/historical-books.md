@@ -3,7 +3,7 @@
 
 # Old Testament Historical Books Study Notes: Joshua–Esther
 
-*An Evangelical/Baptist perspective: background, authorship, date, themes, and appendices on New Testament and patristic use*
+*Background, authorship, date, themes, and appendices on New Testament, patristic and Protestant use*
 
 ## Introduction to the Historical Books
 
@@ -15,7 +15,7 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness of Scripture; Baptists read these books Christologically, seeing the Davidic line culminate in Jesus ([2 Sam 7](../../passages/2-samuel-7.wlc.md); [Luke 1:32-33](../../passages/luke-1.kjv.md#v32-33); [Matt 1:1](../../passages/matthew-1.kjv.md#v1)). The Old Testament nation Israel is not identical to the church: Baptists emphasize a regenerate church membership and a believers-only ordinance practice, so Israel's mixed covenant community is read as a type, not a template.
 
-**A note on the appendices.** The New Testament lists are standard cross-references (quotations plus clear allusions). Early church writers commented less on these books than on Genesis, Psalms, or Isaiah, so the patristic lists are shorter and name writers and works to explore; verify chapter-level references against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*) before quoting them.
+**A note on the appendices.** The New Testament lists are standard cross-references (quotations plus clear allusions). Early church writers commented less on these books than on Genesis, Psalms, or Isaiah, so the patristic lists are shorter and name writers and works to explore; verify chapter-level references against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*) before quoting them. The Reformers and Protestant traditions appendix gives what the Reformers wrote on each book, where the Protestant churches (Lutheran, Reformed, Anglican, Methodist, Baptist, Pentecostal) read it differently, with the Lutheran emphases, and the ways the book foreshadows Jesus.
 
 ---
 
@@ -66,6 +66,32 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Origen** (*Homilies on Joshua*) wrote the first major commentary, reading the conquest allegorically as the believer's spiritual warfare.
 - **Augustine** (*Questions on the Heptateuch*) and **Theodoret of Cyrus** (*Questions on the Octateuch*) discuss difficult passages.
 
+### Appendix: Joshua among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **John Calvin**'s *Commentary on Joshua* (1564) was the last book he finished before his death. He insists the conquest was God's unique judgment on Canaan ([Gen 15:16](../../passages/genesis-15.wlc.md#v16)), not a pattern for Christian warfare, and stresses God's faithfulness: "not one word failed" ([21:45](../../passages/joshua-21.wlc.md#v45); [23:14](../../passages/joshua-23.wlc.md#v14)).
+- **Martin Luther** cited Joshua's command to the sun ([10:12-14](../../passages/joshua-10.wlc.md#v12-14)) against the new idea that the earth moves, in a remark recorded in his *Table Talk*; later Lutheran and Reformed scholars came to read the passage as written from the viewpoint of an observer on earth.
+- **Matthew Henry** reads Joshua's leadership and Israel's entering the land as pictures of Christ bringing his people into rest.
+- **[Joshua 24:15](../../passages/joshua-24.wlc.md#v15),** "as for me and my house, we will serve the LORD," became a motto of Protestant family worship.
+
+**Where the Protestant traditions differ**
+
+- **War and the Christian.** The Augsburg Confession (art. 16) and the Thirty-Nine Articles (art. 37) teach that Christians may serve as soldiers in a just war; Lutheran and Reformed writers drew on Joshua and the judges for this. Anabaptists and their heirs (Mennonites, Brethren, later the Quakers) read the conquest as belonging to Israel alone and hold that Christ's people do not bear the sword.
+- **The land.** Reformed and Lutheran readers see the promised land as a picture of the believer's rest and the coming new creation ([Heb 4:8-11](../../passages/hebrews-4.kjv.md#v8-11); [11:10](../../passages/hebrews-11.kjv.md#v10), [16](../../passages/hebrews-11.kjv.md#v16)). Dispensationalists hold that the land promised to Abraham's descendants is still Israel's by God's unconditional promise.
+- **Lutheran emphases.** Lutherans read the conquest under law and gospel: judgment on sin, and rescue for those who trust God's word, like Rahab ([Heb 11:31](../../passages/hebrews-11.kjv.md#v31); [Jas 2:25](../../passages/james-2.kjv.md#v25)). They are wary of any "holy war" applied to church or nation, keeping the two kingdoms apart.
+
+**Foreshadowings of Jesus**
+
+- **Joshua's name** (Hebrew *Yehoshua*, Greek *Iesous*) is Jesus' own; the KJV renders [Hebrews 4:8](../../passages/hebrews-4.kjv.md#v8) "if Jesus had given them rest."
+- **The crossing of the Jordan** on dry ground ([3:14-17](../../passages/joshua-3.wlc.md#v14-17)), where Jesus was later baptized ([Matt 3:13-17](../../passages/matthew-3.kjv.md#v13-17)).
+- **Rahab's scarlet cord** ([2:18-21](../../passages/joshua-2.wlc.md#v18-21)), the saving sign in a doomed city; Rahab enters Jesus' family line ([Matt 1:5](../../passages/matthew-1.kjv.md#v5)).
+- **The Commander of the LORD's army** ([5:13-15](../../passages/joshua-5.wlc.md#v13-15)), before whom Joshua removes his sandals.
+- **The cities of refuge** appointed in the land (20), a shelter for the guilty ([Heb 6:18](../../passages/hebrews-6.kjv.md#v18)).
+- **The covenant mediator** who leads the people to choose the LORD ([24:14-25](../../passages/joshua-24.wlc.md#v14-25)).
+
+**Works to explore.** Calvin, *Commentary on Joshua*; Matthew Henry, *Commentary*; the Augsburg Confession, art. 16.
+
 ---
 
 <a id="judges"></a>
@@ -111,6 +137,31 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Theodoret of Cyrus** (*Questions on the Octateuch*) provides question-and-answer commentary.
 - Patristic writers often treat Samson and Gideon as types of Christ (e.g., Samson's death as victory through apparent defeat), though interpretations vary widely.
 
+### Appendix: Judges among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **John Calvin** saw the judges as deliverers God raises when rulers fail; in the *Institutes* (4.20.30-31) he notes that God sometimes raises open avengers of tyranny, and that lesser magistrates have a duty to restrain kings. This line of thought was developed by John Knox and the Huguenots.
+- **The Magdeburg Confession** (1550), written by Lutheran pastors besieged by the emperor's forces, argued that lower magistrates may resist a superior who attacks true religion, one of the first Protestant statements of the idea.
+- **Matthew Henry** reads the book's cycle of sin, oppression, crying out and deliverance as the pattern of every heart and church without a faithful king ([17:6](../../passages/judges-17.wlc.md#v6); [21:25](../../passages/judges-21.wlc.md#v25)).
+- **[Hebrews 11:32-34](../../passages/hebrews-11.kjv.md#v32-34)** places Gideon, Barak, Samson and Jephthah among the heroes of faith; Protestant preachers have stressed that God works through weak and flawed people.
+
+**Where the Protestant traditions differ**
+
+- **Resisting rulers.** Reformed writers (Calvin, Knox, later Samuel Rutherford) drew on the judges for the right of lesser magistrates to resist tyranny. Luther first urged patient suffering under unjust rulers, then accepted defensive resistance by princes after 1530. Anabaptists rejected armed resistance altogether.
+- **Jephthah's vow ([11:30-40](../../passages/judges-11.wlc.md#v30-40)).** Protestant commentators have long been divided whether Jephthah sacrificed his daughter or devoted her to lifelong unmarried service at the sanctuary.
+- **Lutheran emphases.** Lutherans hear in the repeated "the people cried to the LORD, and he raised up a deliverer" ([3:9](../../passages/judges-3.wlc.md#v9), [15](../../passages/judges-3.wlc.md#v15)) the shape of law and gospel: sin brings judgment, and rescue comes by God's mercy alone, never by Israel's merit.
+
+**Foreshadowings of Jesus**
+
+- **Deliverers raised up by God** ([2:16-18](../../passages/judges-2.wlc.md#v16-18)), each partial and temporary, pointing to the one Savior who delivers for good.
+- **Gideon's tiny army** ([7:2-7](../../passages/judges-7.wlc.md#v2-7)), so that victory would be God's, not man's ([1 Cor 1:27-29](../../passages/1-corinthians-1.kjv.md#v27-29)).
+- **Samson's death,** by which he defeated more enemies than in his life ([16:30](../../passages/judges-16.wlc.md#v30)), arms stretched between two pillars ([Col 2:15](../../passages/colossians-2.kjv.md#v15)).
+- **The Angel of the LORD** whose name is "Wonderful" ([13:18](../../passages/judges-13.wlc.md#v18); [Isa 9:6](../../passages/isaiah-9.wlc.md#v6)), who ascends in the flame of the sacrifice ([13:20](../../passages/judges-13.wlc.md#v20)).
+- **"There was no king in Israel"** ([17:6](../../passages/judges-17.wlc.md#v6); [21:25](../../passages/judges-21.wlc.md#v25)), a longing answered in David and fulfilled in Christ the King.
+
+**Works to explore.** Calvin, *Institutes* 4.20; the Magdeburg Confession (1550); Matthew Henry, *Commentary*.
+
 ---
 
 <a id="ruth"></a>
@@ -154,6 +205,28 @@ The twelve historical books of the English Old Testament pick up where the Penta
 
 - Ruth received limited patristic attention compared with other books. Origen, Ambrose, Jerome, Augustine, and Theodoret of Cyrus occasionally cite her, often as a figure of the church called from among the Gentiles and of Christ the Redeemer.
 - Jerome and others use Ruth and the [Matthew 1](../../passages/matthew-1.kjv.md) genealogy in discussing the inclusion of Gentiles and sinners in Christ's ancestry.
+
+### Appendix: Ruth among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** praised Ruth's quiet faith and saw in the book God's care in ordinary life: harvest, work, marriage and family as holy callings.
+- **John Calvin** and the Reformed read Ruth as a story of God's providence ([2:3](../../passages/ruth-2.wlc.md#v3), "she happened to come"), bringing a Moabite into the line of David.
+- **Matthew Henry** draws out Boaz as a picture of Christ the Redeemer and Ruth as the Gentile church received by grace.
+- **[Ruth 1:16-17](../../passages/ruth-1.wlc.md#v16-17)** became a favorite at Protestant weddings and in teaching on faithfulness and conversion.
+
+**Where the Protestant traditions differ**
+
+The traditions read Ruth much alike. The differences are of emphasis: Reformed readers stress God's hidden providence and covenant faithfulness; Lutherans, God's gifts given through ordinary callings (vocation) and the Gentile included by grace alone; Wesleyan and Holiness readers, Ruth's whole-hearted devotion as a picture of full consecration; dispensationalists, the distinct place of Israel and the Gentiles' blessing through Israel's Messiah.
+
+**Foreshadowings of Jesus**
+
+- **The kinsman-redeemer** who must be a relative, willing and able to pay ([3:9-13](../../passages/ruth-3.wlc.md#v9-13); [4:1-10](../../passages/ruth-4.wlc.md#v1-10)): Christ became our kinsman by taking our flesh ([Heb 2:14-17](../../passages/hebrews-2.kjv.md#v14-17)) and paid the price himself ([1 Pet 1:18-19](../../passages/1-peter-1.kjv.md#v18-19)).
+- **Bethlehem,** "house of bread" ([1:1-2](../../passages/ruth-1.wlc.md#v1-2), [19](../../passages/ruth-1.wlc.md#v19)), where the Bread of Life was born ([Mic 5:2](../../passages/micah-5.wlc.md#v2); [Luke 2:4-7](../../passages/luke-2.kjv.md#v4-7); [John 6:35](../../passages/john-6.chinese-trad.md#v35)).
+- **A Gentile brought in** under the wings of Israel's God ([2:12](../../passages/ruth-2.wlc.md#v12)), as the nations are brought into Christ's people ([Eph 2:11-19](../../passages/ephesians-2.kjv.md#v11-19)).
+- **The genealogy to David** ([4:17-22](../../passages/ruth-4.wlc.md#v17-22)), continued in Jesus' own ([Matt 1:5-6](../../passages/matthew-1.kjv.md#v5-6)).
+
+**Works to explore.** Matthew Henry, *Commentary*; Luther's prefaces to the Old Testament books.
 
 ---
 
@@ -205,6 +278,31 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Augustine** (*City of God* 17.4–7) treats Hannah's song as prophecy of the church and Christ.
 - **John Chrysostom** preached on Hannah.
 
+### Appendix: 1 Samuel among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **John Calvin** preached through 1 Samuel (1561–1563); he reads Saul's fall as the danger of a ruler who obeys only partly, and Samuel's word "to obey is better than sacrifice" ([15:22](../../passages/1-samuel-15.wlc.md#v22)) against religion of outward forms.
+- **Martin Luther** used [15:22](../../passages/1-samuel-15.wlc.md#v22) against works done to earn favor with God, and praised Hannah's prayer ([1:10-18](../../passages/1-samuel-1.wlc.md#v10-18)) and song ([2:1-10](../../passages/1-samuel-2.wlc.md#v1-10)) as faith speaking.
+- **Luther and Calvin** both held that the figure raised by the medium at Endor (28) was not truly Samuel but a deception, since God forbids the dead to be consulted ([Deut 18:10-12](../../passages/deuteronomy-18.wlc.md#v10-12)). Many later Protestant commentators think God allowed Samuel himself to appear in judgment on Saul.
+- **Matthew Henry** follows David's rise as a picture of God's chosen King who suffers before he reigns.
+
+**Where the Protestant traditions differ**
+
+- **Kingship and the people.** Samuel's warning ([8:10-18](../../passages/1-samuel-8.wlc.md#v10-18)) and his writing down the rights of the kingdom ([10:25](../../passages/1-samuel-10.wlc.md#v25)) were used by Reformed writers (Samuel Rutherford, *Lex, Rex*, 1644) to argue that kings rule under law and by covenant with the people. Defenders of the divine right of kings (James I) cited David's refusal to harm "the LORD's anointed" ([24:6](../../passages/1-samuel-24.wlc.md#v6); [26:9](../../passages/1-samuel-26.wlc.md#v9)).
+- **Lutheran emphases.** Lutherans read [15:22](../../passages/1-samuel-15.wlc.md#v22) as law against self-chosen worship and works, and the anointing of David ([16:13](../../passages/1-samuel-16.wlc.md#v13)) as God's free choice of the least, "for the LORD sees the heart" ([16:7](../../passages/1-samuel-16.wlc.md#v7)). They teach obedience to rulers in the civil kingdom ([Rom 13](../../passages/romans-13.kjv.md)), with resistance only to commands to sin.
+- **Hannah and the Magnificat.** All Protestants read Hannah's song with Mary's ([Luke 1:46-55](../../passages/luke-1.kjv.md#v46-55)); Lutherans have kept singing the Magnificat at Vespers, as the Anglicans do at Evening Prayer.
+
+**Foreshadowings of Jesus**
+
+- **"His anointed"** ([2:10](../../passages/1-samuel-2.wlc.md#v10), *mashiach*), the first time Scripture calls the coming King the Messiah.
+- **David anointed in Bethlehem** ([16:1-13](../../passages/1-samuel-16.wlc.md#v1-13)), the shepherd who becomes king ([John 10:11](../../passages/john-10.chinese-trad.md#v11)).
+- **David against Goliath** (17), the one champion whose victory becomes the people's ([Col 2:15](../../passages/colossians-2.kjv.md#v15)).
+- **David rejected and hunted** before he reigns (19–26), as Christ suffered before entering his glory ([Luke 24:26](../../passages/luke-24.kjv.md#v26)).
+- **Jonathan** giving David his robe and weapons ([18:4](../../passages/1-samuel-18.wlc.md#v4)), the heir yielding the kingdom to God's chosen one.
+
+**Works to explore.** Calvin's sermons on 1 Samuel; Rutherford, *Lex, Rex*; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="2-samuel"></a>
@@ -251,6 +349,32 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Tertullian** (*On Modesty*) discusses David's adultery and repentance.
 - **Ambrose** (*Apology of David*) defends and expounds David's repentance.
 - **Augustine** (*City of God* 17.8) reads Nathan's prophecy as ultimately fulfilled in Christ and the church, not Solomon.
+
+### Appendix: 2 Samuel among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **John Calvin** preached 87 sermons on 2 Samuel (1562–1563); he shows David's greatness and his sins without excuse, and God's covenant faithfulness through both.
+- **Martin Luther** lectured on [Psalm 51](../../passages/psalms-51.chinese-trad.md) (1532), David's prayer after his sin with Bathsheba (11–12), as the clearest teaching on sin, repentance and justification.
+- **Lutheran teachers** point to Nathan's word, "The LORD has put away your sin" ([12:13](../../passages/2-samuel-12.wlc.md#v13)), as a picture of absolution: God's forgiveness spoken by a minister to the penitent (Apology of the Augsburg Confession, art. 12, on repentance).
+- **Matthew Henry** reads the Davidic covenant (7) as the promise of Christ's everlasting kingdom.
+
+**Where the Protestant traditions differ**
+
+- **Confession and absolution.** Lutherans and Anglicans keep private confession and spoken absolution as a gift, citing David and Nathan ([12:13](../../passages/2-samuel-12.wlc.md#v13)). Reformed and most evangelical churches teach confession to God and to one another ([Jas 5:16](../../passages/james-5.kjv.md#v16)), with the minister declaring the gospel, but not formal absolution.
+- **The Davidic covenant ([7:12-16](../../passages/2-samuel-7.wlc.md#v12-16)).** Reformed and Lutheran readers see it fulfilled in Christ's reign now ([Acts 2:30-36](../../passages/acts-2.kjv.md#v30-36)). Dispensationalists expect a future earthly reign of Christ on David's throne in Jerusalem during the millennium.
+- **Kingship.** David's covenant with the elders ([5:3](../../passages/2-samuel-5.wlc.md#v3)) was cited by Samuel Rutherford (*Lex, Rex*) for government by consent under law.
+- **Lutheran emphases.** Lutherans read David's sin and restoration as *simul iustus et peccator*: the believer remains a sinner, yet forgiven, living daily by repentance and the promise.
+
+**Foreshadowings of Jesus**
+
+- **The Son of David** whose throne God will establish forever ([7:12-16](../../passages/2-samuel-7.wlc.md#v12-16); [Luke 1:32-33](../../passages/luke-1.kjv.md#v32-33); [Heb 1:5](../../passages/hebrews-1.kjv.md#v5)).
+- **David crossing the Kidron** and going up the Mount of Olives weeping, betrayed by a trusted friend ([15:23](../../passages/2-samuel-15.wlc.md#v23), [30-31](../../passages/2-samuel-15.wlc.md#v30-31)), as Jesus did on the night of his betrayal ([John 18:1](../../passages/john-18.chinese-trad.md#v1); [Matt 26:30](../../passages/matthew-26.kjv.md#v30); [Ps 41:9](../../passages/psalms-41.chinese-trad.md#v9)).
+- **Mephibosheth** brought to the king's table for Jonathan's sake ([9:7](../../passages/2-samuel-9.wlc.md#v7)), grace shown to the helpless.
+- **David's sorrow for Absalom,** "would I had died instead of you" ([18:33](../../passages/2-samuel-18.wlc.md#v33)), the longing a substitute fulfils ([Rom 5:6-8](../../passages/romans-5.kjv.md#v6-8)).
+- **The threshing floor of Araunah** ([24:18-25](../../passages/2-samuel-24.wlc.md#v18-25)), where David built an altar and the plague stopped: the later temple site, Mount Moriah ([2 Chr 3:1](../../passages/2-chronicles-3.wlc.md#v1)).
+
+**Works to explore.** Calvin, *Sermons on 2 Samuel*; Luther, *Lectures on [Psalm 51](../../passages/psalms-51.chinese-trad.md)*; the Apology of the Augsburg Confession, art. 12.
 
 ---
 
@@ -302,6 +426,31 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Origen** and **Theodoret of Cyrus** comment on passages in 1 Kings (note that Origen's "Homilies on 1 Kings" in the Greek numbering treat what we call 1 Samuel).
 - **Jerome** discusses Solomon's sin and repentance.
 
+### Appendix: 1 Kings among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** took comfort in God's answer to Elijah, "I have kept seven thousand in Israel who have not bowed to Baal" ([19:18](../../passages/1-kings-19.wlc.md#v18); [Rom 11:4](../../passages/romans-11.kjv.md#v4)): the true church can be hidden yet never lost.
+- **John Calvin** used Solomon's turn to idolatry (11) to show that gifts and wisdom do not keep a heart, only grace does; and Elijah's challenge on Carmel ([18:21](../../passages/1-kings-18.wlc.md#v21)) against mixing true and false worship.
+- **Solomon's prayer at the temple** ([8:22-53](../../passages/1-kings-8.wlc.md#v22-53)), especially "even heaven cannot contain you" ([8:27](../../passages/1-kings-8.wlc.md#v27)), was used by the Reformed against any local presence of God in the bread of the Supper, and by Lutherans to confess that God is present where he promises to be.
+- **Matthew Henry** traces the divided kingdom as the sad fruit of Solomon's sin and the faithfulness of God to David's line.
+
+**Where the Protestant traditions differ**
+
+- **Images and the temple.** Reformed readers saw Jeroboam's golden calves ([12:28-30](../../passages/1-kings-12.wlc.md#v28-30)) as the model of all image-worship and removed images from churches. Lutherans pointed out that Solomon's temple itself was full of carved cherubim, palms and flowers ([6:29](../../passages/1-kings-6.wlc.md#v29)), so images as adornment are not forbidden.
+- **Dedicating churches.** Lutherans and Anglicans dedicate church buildings with prayers drawn from Solomon's (8); Reformed and Free churches stress that God's temple is now his people ([1 Cor 3:16](../../passages/1-corinthians-3.kjv.md#v16)).
+- **Lutheran emphases.** The "seven thousand" ([19:18](../../passages/1-kings-19.wlc.md#v18)) shaped the Lutheran confession that the church is the assembly of believers where the gospel is purely preached and the sacraments rightly given (Augsburg Confession, art. 7), not an outward institution that can never err.
+
+**Foreshadowings of Jesus**
+
+- **Solomon riding David's mule** to his coronation ([1:33-40](../../passages/1-kings-1.wlc.md#v33-40)), as Jesus rode into Jerusalem as King ([Matt 21:5-9](../../passages/matthew-21.kjv.md#v5-9)).
+- **The temple** where God's name dwells ([8:29](../../passages/1-kings-8.wlc.md#v29)), fulfilled in Christ's body ([John 2:19-21](../../passages/john-2.chinese-trad.md#v19-21)).
+- **The Queen of Sheba** coming to hear Solomon's wisdom ([10:1-10](../../passages/1-kings-10.wlc.md#v1-10)): "something greater than Solomon is here" ([Matt 12:42](../../passages/matthew-12.kjv.md#v42)).
+- **The widow of Zarephath** fed and her son raised ([17:8-24](../../passages/1-kings-17.wlc.md#v8-24)), which Jesus recalls ([Luke 4:25-26](../../passages/luke-4.kjv.md#v25-26)) and echoes at Nain ([Luke 7:11-17](../../passages/luke-7.kjv.md#v11-17)).
+- **Elijah on Carmel,** whose sacrifice is accepted by fire from heaven ([18:36-39](../../passages/1-kings-18.wlc.md#v36-39)).
+
+**Works to explore.** Calvin's sermons and *Institutes* 1.11 on images; Matthew Henry, *Commentary*; the Augsburg Confession, art. 7.
+
 ---
 
 <a id="2-kings"></a>
@@ -348,6 +497,32 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - Elijah's ascent and Elisha's "double portion" were read by many fathers as types of Christ's ascension and the gift of the Spirit; **Ambrose**, **Jerome**, and **Augustine** all use these images.
 - **Theodoret of Cyrus** (*Questions on Kings and Chronicles*) provides question-and-answer commentary on historical difficulties.
 - **Jerome** (*Letter 53*) comments on the books of Kings and their importance.
+
+### Appendix: 2 Kings among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Josiah's reform** (22–23), set off by finding the Book of the Law, was the Reformers' favorite picture of their own work: Scripture rediscovered, idols removed, worship renewed. At Edward VI's coronation (1547) Archbishop Cranmer hailed the boy king as a new Josiah.
+- **Hezekiah breaking the bronze serpent** ([18:4](../../passages/2-kings-18.wlc.md#v4)) because Israel burned incense to it was cited by Calvin and the Reformed against images and relics, even of good things.
+- **Martin Luther** and later Lutheran teachers pointed to Naaman's washing in the Jordan ([5:10-14](../../passages/2-kings-5.wlc.md#v10-14)): plain water, but joined to God's word and promise, and so it cleansed, as they teach of baptism.
+- **Matthew Henry** traces the fall of both kingdoms as God's patience exhausted, and his promise to David kept alive ([25:27-30](../../passages/2-kings-25.wlc.md#v27-30)).
+
+**Where the Protestant traditions differ**
+
+- **Images and reform.** Reformed churches, following Hezekiah and Josiah, removed images, altars and relics thoroughly. Lutherans removed what was worshiped or misused but kept images and much of the liturgy, as things free in themselves.
+- **Baptism and Naaman.** Lutherans and Anglicans see God working through water and word, as with Naaman. Reformed readers see baptism as a sign and seal of grace; Baptists and many evangelicals, as an act of obedience following faith.
+- **Lutheran emphases.** Lutherans read Josiah's reform chiefly as the recovery of God's Word ([22:8-13](../../passages/2-kings-22.wlc.md#v8-13)), the heart of their own Reformation, and warn against trusting reforms of outward things.
+
+**Foreshadowings of Jesus**
+
+- **Elijah taken up to heaven** ([2:11](../../passages/2-kings-2.wlc.md#v11)), and Elisha receiving his spirit ([2:9-15](../../passages/2-kings-2.wlc.md#v9-15)), as Christ ascended and sent the Spirit ([Acts 1:9](../../passages/acts-1.kjv.md#v9); [2:1-4](../../passages/acts-2.kjv.md#v1-4)).
+- **Elisha feeding a hundred** with a few loaves, with some left over ([4:42-44](../../passages/2-kings-4.wlc.md#v42-44); [Mark 6:41-44](../../passages/mark-6.kjv.md#v41-44)).
+- **Elisha raising the Shunammite's son** ([4:32-37](../../passages/2-kings-4.wlc.md#v32-37)).
+- **Naaman the Gentile cleansed** (5), whom Jesus recalls ([Luke 4:27](../../passages/luke-4.kjv.md#v27)).
+- **A dead man raised by touching Elisha's bones** ([13:21](../../passages/2-kings-13.wlc.md#v21)): life from the prophet's death.
+- **Jehoiachin released** and given a place at the king's table ([25:27-30](../../passages/2-kings-25.wlc.md#v27-30)), the light left burning for David's line ([Matt 1:11-12](../../passages/matthew-1.kjv.md#v11-12)).
+
+**Works to explore.** Calvin, *Institutes* 1.11; Matthew Henry, *Commentary*; Luther, *Large Catechism* on baptism.
 
 ---
 
@@ -398,6 +573,30 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Jerome** (*Letter 53*; Preface to Chronicles) calls Chronicles a summary of the whole of sacred history and urges careful study of its names.
 - **Augustine** (*On Christian Doctrine*, bk. 2) discusses Chronicles' relation to the books of Kings.
 
+### Appendix: 1 Chronicles among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **The genealogies** (1–9) were defended by Calvin and the Reformers as the backbone of the history leading to Christ ([Matt 1](../../passages/matthew-1.kjv.md); [Luke 3](../../passages/luke-3.kjv.md)), not idle lists.
+- **David's ordering of temple music** (15–16; 25) shaped Lutheran church music. In his own Bible, J. S. Bach marked chapter 25 as the true foundation of all church music pleasing to God.
+- **John Calvin** taught that worship must be ordered by God's Word; Reformed churches long sang only psalms, often without instruments.
+- **Matthew Henry** reads David's preparations for a temple he would not build (22; 28–29) as faith that serves the next generation.
+
+**Where the Protestant traditions differ**
+
+- **What belongs in worship.** The Reformed "regulative principle" holds that only what God commands belongs in worship; David's ordered music (here, by God's command, [2 Chr 29:25](../../passages/2-chronicles-29.wlc.md#v25)) is temple worship fulfilled in Christ. Lutherans and Anglicans follow a "normative principle": what Scripture does not forbid may be used if it serves the gospel. Hence the rich Lutheran tradition of choirs, organs and hymns.
+- **Instruments.** Many older Reformed and Presbyterian churches, and some Churches of Christ, kept worship without instruments; Lutherans, Anglicans, Methodists, Baptists and Pentecostals use them freely, often citing [15:16](../../passages/1-chronicles-15.wlc.md#v16) and [25:1](../../passages/1-chronicles-25.wlc.md#v1).
+- **Lutheran emphases.** Lutherans see music as a gift of God second only to theology (Luther), a way the Word dwells richly in the church ([Col 3:16](../../passages/colossians-3.kjv.md#v16)).
+
+**Foreshadowings of Jesus**
+
+- **The line of Judah and David** (2–3), carried on in Jesus' genealogies ([Matt 1:1-16](../../passages/matthew-1.kjv.md#v1-16); [Luke 3:23-38](../../passages/luke-3.kjv.md#v23-38)).
+- **The Son whose throne will be established forever** ([17:11-14](../../passages/1-chronicles-17.wlc.md#v11-14); [Heb 1:5](../../passages/hebrews-1.kjv.md#v5)).
+- **The threshing floor of Ornan** ([21:18-30](../../passages/1-chronicles-21.wlc.md#v18-30)), where the angel's sword is sheathed after the sacrifice, the site of the temple ([22:1](../../passages/1-chronicles-22.wlc.md#v1); [2 Chr 3:1](../../passages/2-chronicles-3.wlc.md#v1)).
+- **David, king and worship leader,** pointing to the King who leads his people's praise ([Heb 2:12](../../passages/hebrews-2.kjv.md#v12)).
+
+**Works to explore.** Matthew Henry, *Commentary*; Calvin on worship (*Institutes* 4.10); Bach's annotated Calov Bible.
+
 ---
 
 <a id="2-chronicles"></a>
@@ -442,6 +641,31 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Theodoret of Cyrus** (*Questions on Kings and Chronicles*) addresses historical and theological difficulties.
 - Fathers generally treated Chronicles as a supplement to Kings and used it for the lives of Hezekiah and Josiah as models of reform.
 
+### Appendix: 2 Chronicles among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Hezekiah's and Josiah's reforms and Passovers** (29–31; 34–35) were read by the Reformers as patterns for renewing the church by God's Word.
+- **The Prayer of Manasseh,** the penitent king's prayer behind [33:12-13](../../passages/2-chronicles-33.wlc.md#v12-13), was kept by Luther among the Apocrypha of his Bible as good to read but not Scripture; the Thirty-Nine Articles (art. 6) list it among the books read "for example of life," not for doctrine.
+- **[2 Chronicles 7:14](../../passages/2-chronicles-7.wlc.md#v14)** ("if my people who are called by my name humble themselves, and pray…") became a favorite text of revival and national repentance among evangelical Protestants.
+- **Matthew Henry** follows the kings of Judah to show that seeking God brings blessing and forsaking him ruin ([15:2](../../passages/2-chronicles-15.wlc.md#v2)).
+
+**Where the Protestant traditions differ**
+
+- **The Apocrypha.** Lutherans and Anglicans print the Apocrypha (including the Prayer of Manasseh) between the Testaments as useful reading; Reformed churches (Westminster Confession 1.3) give it no authority above other human writings, and most later Protestant Bibles leave it out.
+- **Applying 7:14.** Many evangelicals apply the promise directly to their nations; Reformed and Lutheran readers note that it was given to Israel at the temple and is fulfilled for the church in Christ.
+- **Lutheran emphases.** Lutherans read the reforms as the recovery of God's Word and true worship ([34:14-33](../../passages/2-chronicles-34.wlc.md#v14-33)), and Manasseh's restoration ([33:12-13](../../passages/2-chronicles-33.wlc.md#v12-13)) as pure grace to the worst of sinners.
+
+**Foreshadowings of Jesus**
+
+- **Mount Moriah** ([3:1](../../passages/2-chronicles-3.wlc.md#v1)), where Abraham offered Isaac ([Gen 22:2](../../passages/genesis-22.wlc.md#v2)), becomes the place of the temple's sacrifices.
+- **Fire from heaven and the glory filling the temple** at its dedication ([7:1-3](../../passages/2-chronicles-7.wlc.md#v1-3)), as the Spirit came with tongues of fire on the new temple, the church ([Acts 2:3](../../passages/acts-2.kjv.md#v3)).
+- **Hezekiah's Passover** for all who sought God ([30:18-20](../../passages/2-chronicles-30.wlc.md#v18-20)), mercy beyond the rules.
+- **The mourning for Josiah** ([35:24-25](../../passages/2-chronicles-35.wlc.md#v24-25)), recalled in Zechariah's prophecy of mourning for the one "whom they have pierced" ([Zech 12:10-11](../../passages/zechariah-12.wlc.md#v10-11); [John 19:37](../../passages/john-19.chinese-trad.md#v37)).
+- **Cyrus's decree** ([36:22-23](../../passages/2-chronicles-36.wlc.md#v22-23)), the last words of the Hebrew Bible, sending God's people home: "let him go up."
+
+**Works to explore.** Matthew Henry, *Commentary*; the Thirty-Nine Articles, art. 6; Westminster Confession, ch. 1.
+
 ---
 
 <a id="ezra"></a>
@@ -485,6 +709,28 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - A legend that Ezra miraculously re-dictated the lost Scriptures (from the apocryphal 4 Ezra 14) is repeated by **Irenaeus** (*Against Heresies* 3.21.2), **Clement of Alexandria** (*Stromata* 1.22), **Tertullian** (*On the Apparel of Women* 1.3), and **Jerome**. Evangelicals do not regard this as Scripture, and the canonical Ezra says only that he taught the Law ([7:10](../../passages/ezra-7.wlc.md#v10)).
 - **Origen's** canon list in Eusebius (*Church History* 6.25) names Esdras among the Old Testament books.
 - **Augustine** (*City of God* 18.36) places Ezra and the return in the history of the prophets and the Persian era.
+
+### Appendix: Ezra among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Ezra, "a scribe skilled in the Law of Moses"** who set his heart to study, do and teach it ([7:6](../../passages/ezra-7.wlc.md#v6), [10](../../passages/ezra-7.wlc.md#v10)), was held up by the Reformers as the model of the preaching minister.
+- **John Calvin** and the Reformed read the return and rebuilding as God restoring his church after captivity, as they believed he was doing in their own day.
+- **Matthew Henry** stresses God's moving the hearts of pagan kings ([1:1](../../passages/ezra-1.wlc.md#v1); [6:22](../../passages/ezra-6.wlc.md#v22); [7:27](../../passages/ezra-7.wlc.md#v27)) to serve his purposes.
+
+**Where the Protestant traditions differ**
+
+- **The mixed marriages (9–10).** Protestant commentators have read Ezra's demand that the men put away foreign wives as a unique measure to keep Israel from idolatry, not a rule for Christians, who are told not to leave an unbelieving spouse ([1 Cor 7:12-14](../../passages/1-corinthians-7.kjv.md#v12-14)). Some Puritans used it to warn against marrying unbelievers ([2 Cor 6:14](../../passages/2-corinthians-6.kjv.md#v14)).
+- **Lutheran emphases.** Lutherans see in the returned exiles a church gathered by God's Word and promise, small and weak, yet the bearer of the Messiah's line. They stress that the rebuilt temple and its sacrifices point to Christ, not to a works-based holiness.
+
+**Foreshadowings of Jesus**
+
+- **Joshua (Jeshua) the high priest** ([3:2](../../passages/ezra-3.wlc.md#v2)), whom Zechariah crowns as a sign of "the Branch" who will be priest and king ([Zech 6:11-13](../../passages/zechariah-6.wlc.md#v11-13)).
+- **Zerubbabel,** of David's line ([3:2](../../passages/ezra-3.wlc.md#v2); [Matt 1:12-13](../../passages/matthew-1.kjv.md#v12-13)), building the house of God.
+- **The rebuilt temple,** whose latter glory Haggai says will be greater ([Hag 2:6-9](../../passages/haggai-2.wlc.md#v6-9)), filled when Christ entered it.
+- **Ezra the priest-teacher** who intercedes for the people's sin as his own ([9:5-15](../../passages/ezra-9.wlc.md#v5-15)).
+
+**Works to explore.** Matthew Henry, *Commentary*; Calvin's commentaries on Haggai and Zechariah, which cover the same events.
 
 ---
 
@@ -533,6 +779,30 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - **Augustine** (*City of God* 18.36) places the return under Ezra and Nehemiah in the sweep of sacred history.
 - A major early medieval commentary, **Bede's** *On Ezra and Nehemiah* (c. AD 725), reads the rebuilding as the building of the church; it falls after the patristic era but shows how the book was received.
 
+### Appendix: Nehemiah among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **[Nehemiah 8:8](../../passages/nehemiah-8.wlc.md#v8),** where the Levites "read from the book, clearly, and gave the sense," became the Reformers' charter for preaching that explains Scripture in the people's own language.
+- **The Puritans** cited Nehemiah's closing the gates on the Sabbath ([13:15-22](../../passages/nehemiah-13.wlc.md#v15-22)) for strict observance of the Lord's Day.
+- **Matthew Henry** draws out Nehemiah's prayer ([1:4-11](../../passages/nehemiah-1.wlc.md#v4-11)) joined to work and watchfulness: "we prayed to our God and set a guard" ([4:9](../../passages/nehemiah-4.wlc.md#v9)).
+- **"The joy of the LORD is your strength"** ([8:10](../../passages/nehemiah-8.wlc.md#v10)) became a favorite Protestant text for joy in hearing God's Word.
+
+**Where the Protestant traditions differ**
+
+- **The Sabbath ([13:15-22](../../passages/nehemiah-13.wlc.md#v15-22)).** Presbyterian and older Baptist and Puritan traditions read Nehemiah as support for keeping the Lord's Day as the Christian Sabbath. Lutherans, and many Anglicans and Methodists, keep Sunday as the day of worship in Christian freedom, without Sabbath rules ([Col 2:16-17](../../passages/colossians-2.kjv.md#v16-17)).
+- **Covenant renewal (9–10).** Reformed and Puritan churches drew on Nehemiah's written covenant for church covenants and national covenants (as in Scotland in 1638). Lutherans are wary of covenants of human promises, stressing God's promise received by faith.
+- **Lutheran emphases.** Lutherans read the public reading and explaining of the law (8) and the people's confession of sin (9) as law and gospel at work: the law brings tears, the word of grace brings joy.
+
+**Foreshadowings of Jesus**
+
+- **Nehemiah leaving the king's palace** to rebuild a ruined city ([2:1-8](../../passages/nehemiah-2.wlc.md#v1-8)), as Christ left glory to build his church ([Phil 2:5-8](../../passages/philippians-2.kjv.md#v5-8); [Matt 16:18](../../passages/matthew-16.kjv.md#v18)).
+- **The Sheep Gate,** the first gate rebuilt ([3:1](../../passages/nehemiah-3.wlc.md#v1)), near where Jesus healed at the pool ([John 5:2](../../passages/john-5.chinese-trad.md#v2)) and the Good Shepherd who is the door ([John 10:7-11](../../passages/john-10.chinese-trad.md#v7-11)).
+- **Nehemiah confessing his people's sins as his own** ([1:6-7](../../passages/nehemiah-1.wlc.md#v6-7)), the intercessor standing with sinners.
+- **Joy at the hearing of God's Word** ([8:9-12](../../passages/nehemiah-8.wlc.md#v9-12)), the joy of the gospel ([Luke 2:10](../../passages/luke-2.kjv.md#v10)).
+
+**Works to explore.** Matthew Henry, *Commentary*; the Westminster Directory for Public Worship (1645), on reading and preaching.
+
 ---
 
 <a id="esther"></a>
@@ -578,6 +848,31 @@ The twelve historical books of the English Old Testament pick up where the Penta
 - Esther's place in the canon was less settled in the East: **Melito's** list (c. AD 170) omits Esther; **Origen's** list includes it; **Athanasius** (*Festal Letter 39*, AD 367) places it among books recommended for reading rather than in the canon proper. **Jerome** and **Augustine** accept it.
 - The Greek version adds material (prayers and mentions of God); **Jerome** separated these additions in the Vulgate. Protestants and Evangelicals follow the shorter Hebrew text.
 - Fathers sometimes read Esther typologically as the church interceding for the people.
+
+### Appendix: Esther among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** was famously cool toward Esther: in his *Table Talk* he said he was so hostile to it and to 2 Maccabees that he wished they did not exist, because they "Judaize too much." Yet he kept Esther in the canon and translated it.
+- **John Calvin** wrote no commentary on Esther, but the Reformed read it as a book of God's providence, working where his name is never mentioned.
+- **The Greek additions to Esther** (prayers of Mordecai and Esther and other passages not in the Hebrew) were placed among the Apocrypha by Luther and the English Reformers; the Thirty-Nine Articles (art. 6) list "the rest of the Book of Esther" among books read for example, not doctrine.
+- **Matthew Henry** stresses "for such a time as this" ([4:14](../../passages/esther-4.wlc.md#v14)): God places his people where he will use them.
+
+**Where the Protestant traditions differ**
+
+- **Its value.** Lutherans have often followed Luther's caution about Esther's spiritual value; Reformed and evangelical readers prize it as the clearest picture of God's hidden providence (Westminster Confession, ch. 5).
+- **The Greek additions.** Lutherans and Anglicans print them in the Apocrypha; Reformed and most evangelical Bibles leave them out.
+- **Israel's future.** Dispensationalists read Esther as God's preservation of the Jewish people for their future role; Reformed and Lutheran readers, as God preserving the line through which the Messiah would come.
+
+**Foreshadowings of Jesus**
+
+- **Esther risking death to go to the king** for her people ([4:16](../../passages/esther-4.wlc.md#v16)), as Christ gave his life to stand for his people before the Father.
+- **"On the third day"** Esther came before the king and was accepted ([5:1-2](../../passages/esther-5.wlc.md#v1-2)).
+- **Haman hanged on the gallows he built for Mordecai** ([7:10](../../passages/esther-7.wlc.md#v10)): the enemy defeated by his own weapon ([Col 2:15](../../passages/colossians-2.kjv.md#v15); [Heb 2:14](../../passages/hebrews-2.kjv.md#v14)).
+- **Mordecai,** once condemned, raised to the king's right hand to seek his people's welfare ([10:3](../../passages/esther-10.wlc.md#v3); [Eph 1:20-22](../../passages/ephesians-1.kjv.md#v20-22)).
+- **A decree of death answered by a decree of life** ([8:8-12](../../passages/esther-8.wlc.md#v8-12); [Rom 8:1-2](../../passages/romans-8.kjv.md#v1-2)).
+
+**Works to explore.** Luther, *Table Talk*; Matthew Henry, *Commentary*; Westminster Confession, ch. 5.
 
 ---
 

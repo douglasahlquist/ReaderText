@@ -3,7 +3,7 @@
 
 # Major Prophets Study Notes: Isaiah–Daniel
 
-*An Evangelical/Baptist perspective: background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
 
 ## Introduction to the Major Prophets
 

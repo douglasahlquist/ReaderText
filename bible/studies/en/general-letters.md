@@ -3,7 +3,7 @@
 
 # General Letters Study Notes: Hebrews–Jude
 
-*An Evangelical/Baptist perspective: background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
 
 ## Introduction to the General Letters
 

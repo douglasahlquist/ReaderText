@@ -3,7 +3,7 @@
 
 # Minor Prophets Study Notes: Hosea–Malachi
 
-*An Evangelical/Baptist perspective: background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
 
 ## Introduction to the Minor Prophets
 

@@ -3,7 +3,7 @@
 
 # Poetry and Wisdom Books Study Notes: Job–Song of Songs
 
-*An Evangelical/Baptist perspective: background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 ## Introduction to the Poetry and Wisdom Books
 
@@ -13,7 +13,7 @@ The five poetic books of the English Old Testament are **Job, Psalms, Proverbs, 
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness and sufficiency of Scripture. Baptists read Psalms Christologically ([Luke 24:44](../../passages/luke-24.kjv.md#v44)), see Christ as the wisdom of God ([1 Cor 1:24](../../passages/1-corinthians-1.kjv.md#v24), [30](../../passages/1-corinthians-1.kjv.md#v30)), and value congregational singing of Scripture ([Eph 5:19](../../passages/ephesians-5.kjv.md#v19); [Col 3:16](../../passages/colossians-3.kjv.md#v16)).
 
-**What each book includes.** Each book has the same sections as the earlier study sets (author, date, background, outline, themes, Christ in the book, key verses, a Baptist note), followed by four appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical books the text mentions or that relate to it, and what survives), and **Church Fathers** (early Christian use).
+**What each book includes.** Each book has the same sections as the earlier study sets (author, date, background, outline, themes, Christ in the book, key verses, a Baptist note), followed by five appendices: **Looking Back** (earlier Scripture the book draws on), **Looking Forward** (New Testament quotations and echoes), **Outside Writings** (non-biblical books the text mentions or that relate to it, and what survives), **Church Fathers** (early Christian use), and **Reformers and Protestant Traditions** (what the Reformers wrote, where the Protestant churches differ, with the Lutheran emphases, and the ways the book foreshadows Jesus).
 
 **A note on accuracy.** The Scripture cross-references are standard. The outside-writing and patristic lists name writers, works, and approximate dates; verify chapter-level references and dates against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*, and scholarly editions) before quoting them.
 
@@ -87,6 +87,31 @@ The book of Job names no outside book. Related writings include:
 - **Origen** wrote on Job (surviving in fragments), and **Didymus the Blind** (commentary found among the Tura papyri) and **John Chrysostom** wrote commentaries.
 - **Augustine** (*City of God* 18.47) presents Job, from outside Israel, as a sign that God had worshipers among the Gentiles.
 - **Gregory the Great** (*Moralia on Job*, late 6th century) wrote the most influential Latin commentary, after the early patristic period.
+
+### Reformers and Protestant Traditions on Job
+
+**The Reformers and their heirs**
+
+- **John Calvin** preached 159 sermons on Job (1554–1555), among his most loved works in his day. He stresses God's sovereign and often hidden justice, and the duty to bow before God when we cannot see his reasons (38–42).
+- **Martin Luther**, in his preface to Job (1524), says the book teaches that God allows even the righteous to suffer, and that Job's friends speak like those who think God's favor can be measured by outward success. He found Job one of the hardest books to translate.
+- **[Job 19:25](../../passages/job-19.wlc.md#v25)** ("I know that my Redeemer lives") was read by the Reformers as faith in the resurrection; it gave words to Handel's *Messiah* and to the hymn "I Know That My Redeemer Lives" by the Baptist pastor Samuel Medley (1775).
+- **Matthew Henry** draws out Satan's limits ([1:12](../../passages/job-1.wlc.md#v12); [2:6](../../passages/job-2.wlc.md#v6)): he can do nothing God does not permit.
+
+**Where the Protestant traditions differ**
+
+- **God's sovereignty and Satan's role.** Reformed readers, after Calvin, see God ordaining Job's trials for his glory and Job's good, while Satan and the raiders remain guilty. Wesleyan and Arminian readers speak of God permitting what he does not cause, setting limits, and bringing good out of it.
+- **Lutheran emphases.** Lutherans read Job through Luther's "theology of the cross" (*Heidelberg Disputation*, 1518): God hides himself in suffering, and is found not by reasoning from success (the friends' error) but by trusting his word and promise. Job's friends are a warning against the "theology of glory."
+- **Healing and suffering.** Some Pentecostal and charismatic teaching reads Job's restoration ([42:10-17](../../passages/job-42.wlc.md#v10-17)) as showing God's will to heal and prosper; Reformed, Lutheran and most evangelical readers stress that God may leave his servants in suffering, as he did Job for a time and Paul for life ([2 Cor 12:7-10](../../passages/2-corinthians-12.kjv.md#v7-10)).
+
+**Foreshadowings of Jesus**
+
+- **The accuser** before God ([1:6-12](../../passages/job-1.wlc.md#v6-12)), defeated at the cross ([Rev 12:10](../../passages/revelation-12.kjv.md#v10); [Col 2:15](../../passages/colossians-2.kjv.md#v15)).
+- **The longed-for mediator** who could lay his hand on both God and man ([9:33](../../passages/job-9.wlc.md#v33); [1 Tim 2:5](../../passages/1-timothy-2.kjv.md#v5)), and the witness in heaven ([16:19-21](../../passages/job-16.wlc.md#v19-21); [Heb 7:25](../../passages/hebrews-7.kjv.md#v25)).
+- **The living Redeemer** who will stand on the earth at the last ([19:25-27](../../passages/job-19.wlc.md#v25-27)).
+- **Job praying for his friends,** and the LORD accepting him for their sake ([42:8-10](../../passages/job-42.wlc.md#v8-10)): the righteous one interceding for the guilty ([Isa 53:12](../../passages/isaiah-53.wlc.md#v12)).
+- **The righteous sufferer** vindicated after his trial ([Jas 5:11](../../passages/james-5.kjv.md#v11); [1 Pet 2:21-23](../../passages/1-peter-2.kjv.md#v21-23)).
+
+**Works to explore.** Calvin, *Sermons on Job*; Luther's preface to Job; Matthew Henry, *Commentary*.
 
 ---
 
@@ -207,6 +232,35 @@ The Psalter was the most-used book in early Christian worship and teaching.
 - **Basil of Caesarea**, **Hilary of Poitiers** (*Tractates on the Psalms*), **Ambrose**, **Jerome** (*Homilies on the Psalms*; the Gallican Psalter), **John Chrysostom** (*Expositions on the Psalms*), **Eusebius of Caesarea**, **Theodoret of Cyrus**, and **Gregory of Nyssa** (*On the Inscriptions of the Psalms*) all wrote on the Psalms.
 - **Augustine** (*Expositions of the Psalms*, often called *Enarrationes in Psalmos*) is the largest patristic work on the Psalter, reading many psalms as the voice of Christ and His body, the church.
 
+### Reformers and Protestant Traditions on Psalms
+
+**The Reformers and their heirs**
+
+- **Martin Luther** called the Psalter "a little Bible," where all of Scripture is gathered briefly (*Preface to the Psalter*, 1528). His first lectures as a professor were on the Psalms (1513–1515), and his hymn "A Mighty Fortress Is Our God" is drawn from [Psalm 46](../../passages/psalms-46.chinese-trad.md).
+- **John Calvin**'s *Commentary on the Psalms* (1557) opens with his only account of his own conversion; he calls the Psalms "an anatomy of all the parts of the soul." Under him Geneva produced the *Genevan Psalter* (completed 1562), metrical psalms sung by Reformed churches across Europe.
+- **Isaac Watts** (Congregationalist) wrote *The Psalms of David Imitated in the Language of the New Testament* (1719), singing the Psalms with Christ named openly; it changed English-speaking worship.
+- **Charles Spurgeon**'s *The Treasury of David* (1869–1885) gathers his own exposition with centuries of Christian comment.
+- **Dietrich Bonhoeffer** (Lutheran) wrote *Psalms: The Prayer Book of the Bible* (1940), teaching that Christ prays the Psalms with and for his church.
+
+**Where the Protestant traditions differ**
+
+- **What the church sings.** Some Reformed and Presbyterian churches sing only the Psalms (exclusive psalmody), holding that God has given the church its songbook. Lutherans, Anglicans, Methodists, Baptists and Pentecostals sing hymns and spiritual songs as well ([Eph 5:19](../../passages/ephesians-5.kjv.md#v19); [Col 3:16](../../passages/colossians-3.kjv.md#v16)); Lutherans keep chanted psalms in the liturgy.
+- **The cursing psalms** (such as 69; 109; 137). Reformed and Lutheran readers take them as prayers for God's justice, left in his hands, and finally fulfilled against sin and death at the cross and the judgment; some evangelicals see them as honest prayers Christians should not imitate in spirit ([Matt 5:44](../../passages/matthew-5.kjv.md#v44)).
+- **Lutheran emphases.** Lutherans read the Psalms as law and gospel prayed: lament and confession (32; 51; 130) and the promise of forgiveness. [Psalm 130](../../passages/psalms-130.chinese-trad.md) inspired Luther's hymn "Out of the Depths I Cry to You."
+- **The kingdom.** Dispensationalists read the royal psalms (2; 72; 110) as fulfilled finally in Christ's future earthly reign; Reformed and Lutheran readers, in his present reign at God's right hand ([Acts 2:33-36](../../passages/acts-2.kjv.md#v33-36)).
+
+**Foreshadowings of Jesus**
+
+- **The Son of Man** crowned with glory after being made lower than the angels ([8:4-6](../../passages/psalms-8.chinese-trad.md#v4-6); [Heb 2:6-9](../../passages/hebrews-2.kjv.md#v6-9)).
+- **"Into your hand I commit my spirit"** ([31:5](../../passages/psalms-31.chinese-trad.md#v5)), Jesus' last words ([Luke 23:46](../../passages/luke-23.kjv.md#v46)).
+- **"Not one of his bones will be broken"** ([34:20](../../passages/psalms-34.chinese-trad.md#v20); [John 19:36](../../passages/john-19.chinese-trad.md#v36)).
+- **The friend who betrayed him** ([41:9](../../passages/psalms-41.chinese-trad.md#v9); [John 13:18](../../passages/john-13.chinese-trad.md#v18)).
+- **Zeal for God's house** and vinegar for his thirst ([69:9](../../passages/psalms-69.chinese-trad.md#v9), [21](../../passages/psalms-69.chinese-trad.md#v21); [John 2:17](../../passages/john-2.chinese-trad.md#v17); [19:28-29](../../passages/john-19.chinese-trad.md#v28-29)).
+- **The stone the builders rejected** ([118:22-23](../../passages/psalms-118.chinese-trad.md#v22-23); [Matt 21:42](../../passages/matthew-21.kjv.md#v42); [Acts 4:11](../../passages/acts-4.kjv.md#v11)).
+- **The King-Priest at God's right hand** ([110:1](../../passages/psalms-110.chinese-trad.md#v1), [4](../../passages/psalms-110.chinese-trad.md#v4); [Matt 22:41-45](../../passages/matthew-22.kjv.md#v41-45); [Heb 7](../../passages/hebrews-7.kjv.md)).
+
+**Works to explore.** Luther, *Preface to the Psalter*; Calvin, *Commentary on the Psalms*; Spurgeon, *The Treasury of David*; Bonhoeffer, *Psalms: The Prayer Book of the Bible*.
+
 ---
 
 <a id="proverbs"></a>
@@ -281,6 +335,30 @@ Proverbs names its collectors ("the wise," [22:17](../../passages/proverbs-22.wl
 - **The Arian controversy** turned on [Prov 8:22](../../passages/proverbs-8.wlc.md#v22): the Septuagint reads "The LORD created me." **Athanasius** (*Orations against the Arians*, bk. 2) argued that the verse refers to Christ's humanity and role as mediator, not His divine being.
 - **Basil**, **Gregory of Nyssa**, **Augustine** (*On the Trinity*), and **Jerome** also discuss [Prov 8](../../passages/proverbs-8.wlc.md).
 
+### Reformers and Protestant Traditions on Proverbs
+
+**The Reformers and their heirs**
+
+- **Martin Luther**, in his preface to the books of Solomon (1524), calls Proverbs a book for everyday life and the training of the young, teaching godly living in home, work and government.
+- **The Reformers** read Wisdom speaking in [Proverbs 8](../../passages/proverbs-8.wlc.md) as pointing to the eternal Son, the Wisdom of God ([1 Cor 1:24](../../passages/1-corinthians-1.kjv.md#v24)), while rejecting the ancient Arian use of [8:22](../../passages/proverbs-8.wlc.md#v22) to make the Son a creature.
+- **Matthew Henry** and the Puritans drew on Proverbs for household order, speech, work and money.
+- **Charles Bridges** (evangelical Anglican), *An Exposition of the Book of Proverbs* (1846), became a standard Protestant commentary.
+
+**Where the Protestant traditions differ**
+
+- **Wisdom and prosperity.** Some modern prosperity teaching reads Proverbs' promises of wealth ([3:9-10](../../passages/proverbs-3.wlc.md#v9-10); [10:22](../../passages/proverbs-10.wlc.md#v22)) as guarantees; Reformed, Lutheran and most evangelical readers treat them as true patterns of God's world, not promises that hold in every case (as Job and Ecclesiastes also teach).
+- **Children ([22:6](../../passages/proverbs-22.wlc.md#v6)).** Infant-baptizing churches read "train up a child" with the child already in the covenant; Baptists, with the child taught toward conversion. All draw on it for catechesis.
+- **Lutheran emphases.** Lutherans read Proverbs as teaching for life in God's world (the first use and the third use of the law): good guidance for neighbors, families and rulers, which makes no one righteous before God. "The fear of the LORD" ([1:7](../../passages/proverbs-1.wlc.md#v7)) begins with God's word of promise received in faith.
+
+**Foreshadowings of Jesus**
+
+- **Wisdom present with God at creation,** "beside him like a master workman" ([8:22-31](../../passages/proverbs-8.wlc.md#v22-31); [John 1:1-3](../../passages/john-1.md#v1-3); [Col 1:15-17](../../passages/colossians-1.kjv.md#v15-17)).
+- **"What is his name, and what is his son's name?"** ([30:4](../../passages/proverbs-30.wlc.md#v4)), the mystery the New Testament answers ([John 3:13](../../passages/john-3.chinese-trad.md#v13); [Phil 2:9-11](../../passages/philippians-2.kjv.md#v9-11)).
+- **Wisdom's banquet,** where the simple are invited to eat her bread and drink her wine ([9:1-6](../../passages/proverbs-9.wlc.md#v1-6); [Luke 14:15-24](../../passages/luke-14.kjv.md#v15-24); [John 6:35](../../passages/john-6.chinese-trad.md#v35)).
+- **A friend who sticks closer than a brother** ([18:24](../../passages/proverbs-18.wlc.md#v24)), a devotional link Christians have long made to the friend who lays down his life ([John 15:13-15](../../passages/john-15.chinese-trad.md#v13-15)).
+
+**Works to explore.** Luther's preface to the books of Solomon; Bridges, *An Exposition of the Book of Proverbs*; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="ecclesiastes"></a>
@@ -352,6 +430,29 @@ The Preacher refers to "many books" in a general way ([12:12](../../passages/ecc
 - **Jerome** (*Commentary on Ecclesiastes*, c. 388) reads the book as a call to despise the world and hold to God.
 - **Augustine** and **Ambrose** cite the book in discussing vanity and time.
 
+### Reformers and Protestant Traditions on Ecclesiastes
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on Ecclesiastes (published 1532). Against the medieval reading that it teaches contempt for the world, he argued that it teaches contentment: to receive work, food, marriage and the present day as God's gifts ([2:24](../../passages/ecclesiastes-2.wlc.md#v24); [9:7-10](../../passages/ecclesiastes-9.wlc.md#v7-10)) without trusting in them.
+- **The Reformed** read the book as exposing life "under the sun" without God, ending in "fear God and keep his commandments" ([12:13](../../passages/ecclesiastes-12.wlc.md#v13)), which the Westminster Shorter Catechism echoes in its first answer: man's chief end is to glorify God and enjoy him forever.
+- **Matthew Henry** stresses "Remember also your Creator in the days of your youth" ([12:1](../../passages/ecclesiastes-12.wlc.md#v1)) as a call to young people.
+
+**Where the Protestant traditions differ**
+
+- **Pessimism or faith?** Reformed and evangelical readers often see the Preacher as setting out life without God to drive readers to faith; Lutherans, following Luther, see him already speaking as a believer who enjoys God's gifts in a broken world.
+- **Death and the soul ([3:19-21](../../passages/ecclesiastes-3.wlc.md#v19-21); [9:5](../../passages/ecclesiastes-9.wlc.md#v5), [10](../../passages/ecclesiastes-9.wlc.md#v10); [12:7](../../passages/ecclesiastes-12.wlc.md#v7)).** Seventh-day Adventists and some others read these verses as teaching soul sleep; Lutheran, Reformed, Anglican, Methodist and Baptist churches read them as describing death "under the sun," with [12:7](../../passages/ecclesiastes-12.wlc.md#v7) and the New Testament teaching that the spirit returns to God ([Luke 23:43](../../passages/luke-23.kjv.md#v43); [Phil 1:23](../../passages/philippians-1.kjv.md#v23)).
+- **Lutheran emphases.** The book feeds the Lutheran doctrine of vocation: ordinary work and daily bread received with thanks are holy, and no work earns favor with God, since everything is a gift.
+
+**Foreshadowings of Jesus**
+
+- **"One Shepherd"** who gives the words of the wise ([12:11](../../passages/ecclesiastes-12.wlc.md#v11); [John 10:11](../../passages/john-10.chinese-trad.md#v11)).
+- **The poor wise man who saved a city,** yet was forgotten ([9:14-15](../../passages/ecclesiastes-9.wlc.md#v14-15)), long read by Christian preachers as a picture of the rejected Savior ([Isa 53:3](../../passages/isaiah-53.wlc.md#v3)).
+- **Eternity set in the human heart** ([3:11](../../passages/ecclesiastes-3.wlc.md#v11)), a longing only God fills ([John 4:13-14](../../passages/john-4.chinese-trad.md#v13-14)).
+- **Futility and death** ([1:2](../../passages/ecclesiastes-1.wlc.md#v2); [9:5](../../passages/ecclesiastes-9.wlc.md#v5)), answered by the resurrection: "your labor is not in vain in the Lord" ([1 Cor 15:58](../../passages/1-corinthians-15.kjv.md#v58); [Rom 8:20-21](../../passages/romans-8.kjv.md#v20-21)).
+
+**Works to explore.** Luther, *Notes on Ecclesiastes* (Luther's Works, vol. 15); the Westminster Shorter Catechism, Q. 1; Matthew Henry, *Commentary*.
+
 ---
 
 <a id="song-of-songs"></a>
@@ -414,6 +515,31 @@ The Song names no outside book (it mentions only Solomon's songs in [1:1](../../
 - **Gregory of Nyssa** (*Homilies on the Song of Songs*) uses it to describe growth in the spiritual life.
 - **Ambrose**, **Jerome**, **Augustine** (e.g., *City of God* 17.20, on the Song as a spiritual marriage), and **Theodoret of Cyrus** (*Commentary on the Song of Songs*) also wrote on it.
 - **Theodore of Mopsuestia** treated it as a love poem for Solomon's marriage, rejecting the allegorical reading; the Second Council of Constantinople (AD 553) condemned his views, though the Song's canonical status was not disputed.
+
+### Reformers and Protestant Traditions on Song of Songs
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on the Song (1530–1531) with an unusual reading: Solomon praising God for a peaceful kingdom, a godly government and the gift of God's Word among his people.
+- **John Calvin** clashed with Sebastian Castellio in 1544 when Castellio called the Song a love poem unworthy of the canon; Calvin defended it as holy Scripture, and Geneva refused Castellio as a minister.
+- **The Puritans** read the Song as the love of Christ and the soul or the church: Richard Sibbes, *Bowels Opened* (1639), sermons on chapters 4–6; James Durham, *Clavis Cantici* (1668).
+- **Charles Spurgeon** preached many sermons from the Song on communion with Christ.
+
+**Where the Protestant traditions differ**
+
+- **How to read it.** The Reformers and Puritans mostly read it of Christ and the church. Most evangelical commentators today read it first as a celebration of married love, and see Christ and the church through the New Testament's use of marriage ([Eph 5:25-32](../../passages/ephesians-5.kjv.md#v25-32)). Some read it only as love poetry.
+- **Lutheran emphases.** Luther's reading drew attention to God's earthly gifts (peace, rulers, home), and Lutherans have been comfortable reading the Song as a celebration of marriage as God's good creation, while also hearing in it Christ's love for his bride.
+
+**Foreshadowings of Jesus**
+
+These are the Christian readings handed down, more devotional than direct prophecy:
+
+- **The Bridegroom** and his bride ([3:11](../../passages/song-of-songs-3.wlc.md#v11); [4:8-12](../../passages/song-of-songs-4.wlc.md#v8-12)), as John the Baptist calls Jesus the bridegroom ([John 3:29](../../passages/john-3.chinese-trad.md#v29); [Rev 19:7](../../passages/revelation-19.kjv.md#v7)).
+- **"His banner over me was love"** ([2:4](../../passages/song-of-songs-2.wlc.md#v4)), and "I am my beloved's and my beloved is mine" ([2:16](../../passages/song-of-songs-2.wlc.md#v16); [6:3](../../passages/song-of-songs-6.wlc.md#v3); [John 10:14](../../passages/john-10.chinese-trad.md#v14)).
+- **"The rose of Sharon, the lily of the valleys"** ([2:1](../../passages/song-of-songs-2.wlc.md#v1)), applied in Christian hymns to Christ.
+- **Love "strong as death,"** that many waters cannot quench ([8:6-7](../../passages/song-of-songs-8.wlc.md#v6-7); [Rom 8:35-39](../../passages/romans-8.kjv.md#v35-39)).
+
+**Works to explore.** Luther, *Lectures on the Song of Solomon* (Luther's Works, vol. 15); Sibbes, *Bowels Opened*; Durham, *Clavis Cantici*; Spurgeon's sermons on the Song.
 
 ---
 

@@ -3,7 +3,7 @@
 
 # Revelation Study Notes
 
-*An Evangelical/Baptist perspective: background, authorship, date, interpretation, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, interpretation, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
 
 <a id="revelation"></a>
 

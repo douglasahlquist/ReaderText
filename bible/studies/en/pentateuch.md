@@ -3,7 +3,7 @@
 
 # Pentateuch Study Notes: Genesis–Deuteronomy
 
-*An Evangelical/Baptist perspective: background, authorship, date, themes, and appendices on New Testament, patristic and Protestant use*
+*Background, authorship, date, themes, and appendices on New Testament, patristic and Protestant use*
 
 ## Introduction to the Pentateuch
 
@@ -18,7 +18,7 @@ The first five books of the Bible (Hebrew *Torah*, "instruction"; Greek *Pentate
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms Scripture as "totally true and trustworthy." Baptists read the Pentateuch Christologically ([Luke 24:27](../../passages/luke-24.kjv.md#v27), [44](../../passages/luke-24.kjv.md#v44)), emphasize the priesthood of all believers ([Exod 19:6](../../passages/exodus-19.wlc.md#v6); [1 Pet 2:9](../../passages/1-peter-2.kjv.md#v9)), see the church as a regenerate, believing people under the new covenant ([Jer 31:31-34](../../passages/jeremiah-31.wlc.md#v31-34); [Heb 8](../../passages/hebrews-8.kjv.md)), and typically treat the ceremonial and civil laws as fulfilled in Christ while the moral law continues to reveal God's character and our need of a Savior ([Rom 3:20](../../passages/romans-3.kjv.md#v20); [7:12](../../passages/romans-7.kjv.md#v12); [Gal 3:24](../../passages/galatians-3.kjv.md#v24)).
 
-**A note on the appendices.** The New Testament lists below are standard cross-reference material (direct quotations plus clear allusions). The patristic lists name the best-known works and writers who engaged each book; chapter-level citations should be verified against the primary texts (e.g., the *Ante-Nicene Fathers* and *Nicene and Post-Nicene Fathers* series, available free online) before you quote them in teaching. The Reformers and Protestant traditions appendix gives what the Reformers wrote on each book and where the Protestant churches (Lutheran, Reformed, Anglican, Methodist, Baptist, Pentecostal) read it alike and differently.
+**A note on the appendices.** The New Testament lists below are standard cross-reference material (direct quotations plus clear allusions). The patristic lists name the best-known works and writers who engaged each book; chapter-level citations should be verified against the primary texts (e.g., the *Ante-Nicene Fathers* and *Nicene and Post-Nicene Fathers* series, available free online) before you quote them in teaching. The Reformers and Protestant traditions appendix gives what the Reformers wrote on each book, where the Protestant churches (Lutheran, Reformed, Anglican, Methodist, Baptist, Pentecostal) read it alike and differently, with the Lutheran emphases, and the ways the book foreshadows Jesus.
 
 ---
 
@@ -113,6 +113,18 @@ All of them read Genesis as God's Word and true history; teach creation out of n
 - **The Sabbath ([2:2-3](../../passages/genesis-2.wlc.md#v2-3)).** The Westminster Confession (21.7) treats the Sabbath as a creation ordinance, kept by Christians on the Lord's Day, as do many Presbyterians and older Baptists. Lutherans (Augsburg Confession, art. 28) and most Anglicans and Methodists see the Sabbath command as fulfilled in Christ, with Sunday kept in Christian freedom. Seventh-day Adventists, who come out of the Protestant revival, keep the seventh day itself.
 - **God's providence ([50:20](../../passages/genesis-50.wlc.md#v20)).** Reformed readers, after Calvin, see God ordaining even the brothers' evil for good while they remain guilty. Wesleyan and Arminian readers speak of God permitting their evil and overruling it for good, preserving their free choice.
 - **Marriage ([2:24](../../passages/genesis-2.wlc.md#v24)).** All the Reformers rejected marriage as a sacrament but honored it as God's own institution from creation; Protestants read [2:24](../../passages/genesis-2.wlc.md#v24) with Jesus ([Matt 19:4-6](../../passages/matthew-19.kjv.md#v4-6)) as the pattern of one man and one woman for life.
+- **Lutheran emphases.** Luther reads Genesis through law and gospel: the threat of [2:17](../../passages/genesis-2.wlc.md#v17) and the curse of [3:14-19](../../passages/genesis-3.wlc.md#v14-19) are law, the promise of [3:15](../../passages/genesis-3.wlc.md#v15) is the first gospel, and the patriarchs are saved by trusting that promise, as we are. He also prizes the patriarchs' ordinary callings (farming, marriage, raising children) as holy work done in faith, a theme the Reformed share but Lutherans make central (the doctrine of vocation).
+
+**Foreshadowings of Jesus**
+
+- **Adam,** "a type of him who was to come" ([Rom 5:14](../../passages/romans-5.kjv.md#v14)): the head of a race whose one act affects all ([1 Cor 15:22](../../passages/1-corinthians-15.kjv.md#v22), [45](../../passages/1-corinthians-15.kjv.md#v45)).
+- **Garments of skin** God made to cover the man and woman ([3:21](../../passages/genesis-3.wlc.md#v21)): covering by a death God provides.
+- **Noah's ark,** the one way through judgment, which Peter links to baptism and Christ's resurrection ([1 Pet 3:20-21](../../passages/1-peter-3.kjv.md#v20-21)).
+- **Melchizedek,** king of righteousness and peace, priest without recorded beginning or end ([14:18-20](../../passages/genesis-14.wlc.md#v18-20); [Ps 110:4](../../passages/psalms-110.chinese-trad.md#v4); [Heb 7](../../passages/hebrews-7.kjv.md)).
+- **Isaac** carrying the wood up the mountain ([22:6](../../passages/genesis-22.wlc.md#v6)), offered and received back "figuratively" from the dead ([Heb 11:17-19](../../passages/hebrews-11.kjv.md#v17-19)); "God will provide himself a lamb" ([22:8](../../passages/genesis-22.wlc.md#v8); [John 1:29](../../passages/john-1.md#v29)).
+- **Jacob's ladder** joining heaven and earth ([28:12](../../passages/genesis-28.wlc.md#v12)), which Jesus applies to himself ([John 1:51](../../passages/john-1.md#v51)).
+- **Joseph,** rejected by his brothers, sold for silver, counted dead, exalted at thirty ([41:46](../../passages/genesis-41.wlc.md#v46); [Luke 3:23](../../passages/luke-3.kjv.md#v23)), and the savior of those who betrayed him ([45:5-7](../../passages/genesis-45.wlc.md#v5-7); [50:20](../../passages/genesis-50.wlc.md#v20)).
+- **Judah** offering himself in Benjamin's place ([44:33](../../passages/genesis-44.wlc.md#v33)): the tribe of the Lion offers substitution ([49:9-10](../../passages/genesis-49.wlc.md#v9-10); [Rev 5:5](../../passages/revelation-5.kjv.md#v5)).
 
 **Works to explore.** Luther, *Lectures on Genesis* (Luther's Works, vols. 1–8); Calvin, *Commentary on Genesis*; Matthew Henry, *Commentary*; John Wesley, *Explanatory Notes upon the Old Testament*. Check quotations against these primary texts before teaching from them.
 
@@ -179,6 +191,35 @@ All of them read Genesis as God's Word and true history; teach creation out of n
 - **Gregory of Nyssa** (*Life of Moses*) reads Moses' life as a spiritual ascent.
 - **Augustine** discusses the Law and grace in *On the Spirit and the Letter* and *Questions on the Heptateuch*.
 
+### Appendix: Exodus among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** explained the Ten Commandments ([20:1-17](../../passages/exodus-20.wlc.md#v1-17)) in his *Small* and *Large Catechism* (1529), the core of Lutheran teaching to this day. In *How Christians Should Regard Moses* (1525) he taught that the law of Sinai was given to Israel; it binds Christians where it agrees with the natural law written on every heart, and Moses is to be read above all for his promises of Christ.
+- **John Calvin** arranged Exodus through Deuteronomy as one *Harmony of the Law* (1563), grouping every law under the Ten Commandments. In the *Institutes* (2.7) he describes three uses of the law: a mirror that shows sin, a restraint on evildoers, and a guide for believers.
+- **Matthew Henry** and the Puritans read the tabernacle in close detail as a picture of Christ and his work ([Heb 8:5](../../passages/hebrews-8.kjv.md#v5)).
+- **John Wesley**, in his sermon *The Original, Nature, Properties, and Use of the Law*, calls the law "holy, just and good" ([Rom 7:12](../../passages/romans-7.kjv.md#v12)) and holds that it leads to Christ and then shows the believer how to live.
+
+**Where the Protestant traditions differ**
+
+- **Numbering the commandments.** Lutherans keep Augustine's order: the prohibition of images falls under the first commandment, and coveting is split into the ninth and tenth. Reformed, Anglican, Methodist and most Baptist churches count "You shall not make for yourself a carved image" ([20:4-6](../../passages/exodus-20.wlc.md#v4-6)) as the second commandment and the two kinds of coveting as one tenth.
+- **Images in worship.** From that numbering, Reformed churches removed images from worship (Heidelberg Catechism, Q. 96–98). Lutherans kept crucifixes, altars and paintings as teaching and adornment, forbidding only their worship.
+- **The Sabbath ([20:8-11](../../passages/exodus-20.wlc.md#v8-11)).** The Westminster Confession (21.7) keeps the fourth commandment as moral and perpetual, now on the Lord's Day. Lutherans (Augsburg Confession, art. 28; the Large Catechism on the third commandment, in their count) teach that the day itself is not binding; what the commandment asks is hearing God's Word.
+- **The third use of the law.** All the confessions teach that the law guides believers, the Lutheran Formula of Concord too (art. 6), but Lutherans stress that the law always accuses, and keep it carefully distinct from the gospel (C. F. W. Walther, *The Proper Distinction Between Law and Gospel*). The Reformed speak more readily of the law as the believer's rule of life.
+- **The Passover and the Lord's Supper.** All read the Passover as fulfilled in Christ, "our Passover lamb" ([1 Cor 5:7](../../passages/1-corinthians-5.kjv.md#v7)). Lutherans, hearing "the blood of the covenant" ([24:8](../../passages/exodus-24.wlc.md#v8); [Matt 26:28](../../passages/matthew-26.kjv.md#v28)), confess Christ's true body and blood in the Supper; the Reformed, a real but spiritual feeding by faith; Baptists and many evangelicals, a memorial.
+
+**Foreshadowings of Jesus**
+
+- **"I AM WHO I AM"** ([3:14](../../passages/exodus-3.wlc.md#v14)), the name Jesus takes to himself ([John 8:58](../../passages/john-8.chinese-trad.md#v58)).
+- **The Passover lamb** without blemish ([12:5](../../passages/exodus-12.wlc.md#v5); [1 Pet 1:19](../../passages/1-peter-1.kjv.md#v19)), none of its bones broken ([12:46](../../passages/exodus-12.wlc.md#v46); [John 19:36](../../passages/john-19.chinese-trad.md#v36)).
+- **Moses' raised hands** while Israel fought ([17:11-12](../../passages/exodus-17.wlc.md#v11-12)): the intercessor on the mountain ([Heb 7:25](../../passages/hebrews-7.kjv.md#v25)).
+- **The mercy seat** where blood was sprinkled ([25:17-22](../../passages/exodus-25.wlc.md#v17-22); [Lev 16:14](../../passages/leviticus-16.wlc.md#v14)), the word Paul uses of Christ as the place of atonement ([Rom 3:25](../../passages/romans-3.kjv.md#v25), *hilasterion*).
+- **The veil** before the Most Holy Place ([26:31-33](../../passages/exodus-26.wlc.md#v31-33)), torn at Jesus' death ([Matt 27:51](../../passages/matthew-27.kjv.md#v51)), "the veil, that is, his flesh" ([Heb 10:19-20](../../passages/hebrews-10.kjv.md#v19-20)).
+- **The high priest** bearing the tribes' names on his shoulders and heart ([28:9-12](../../passages/exodus-28.wlc.md#v9-12), [29](../../passages/exodus-28.wlc.md#v29)), as Christ bears his people before God ([Heb 4:14-16](../../passages/hebrews-4.kjv.md#v14-16)).
+- **God dwelling among his people** in the tabernacle ([25:8](../../passages/exodus-25.wlc.md#v8); [40:34-35](../../passages/exodus-40.wlc.md#v34-35)): "the Word became flesh and tabernacled among us" ([John 1:14](../../passages/john-1.md#v14)).
+
+**Works to explore.** Luther, *Small Catechism* and *Large Catechism*, and *How Christians Should Regard Moses*; Calvin, *Harmony of the Law*; Matthew Henry, *Commentary*; Wesley, Sermon 34.
+
 ---
 
 <a id="leviticus"></a>
@@ -240,6 +281,34 @@ All of them read Genesis as God's Word and true history; teach creation out of n
 - **Origen** (*Homilies on Leviticus*) is the first major Christian commentary on the book, spiritualizing the sacrifices and priesthood.
 - **Jerome**, **Cyril of Alexandria**, and **Augustine** (*Questions on the Heptateuch*) later comment on the ritual law.
 
+### Appendix: Leviticus among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** saw the sacrifices as God's own pictures of Christ, the one sacrifice that takes away sin, and argued from Hebrews that no priest now offers sacrifice for sin.
+- **John Calvin** treats Leviticus in his *Harmony of the Law* (1563), sorting its laws into ceremonial (fulfilled in Christ), judicial (Israel's civil order) and moral (God's lasting will).
+- **The Thirty-Nine Articles** (art. 7) and the **Westminster Confession** (19.3-5) make the same threefold distinction: the ceremonies are abolished, the civil laws do not bind other nations as such, and the moral law binds all.
+- **John Wesley** took "Be holy, for I am holy" ([11:44](../../passages/leviticus-11.wlc.md#v44); [20:26](../../passages/leviticus-20.wlc.md#v26); [1 Pet 1:15-16](../../passages/1-peter-1.kjv.md#v15-16)) as a promise as well as a command, the root of his teaching on Christian perfection (*A Plain Account of Christian Perfection*, 1766) and of the later Holiness movement.
+
+**Where the Protestant traditions differ**
+
+- **Sacrifice and the Lord's Supper.** The Lutheran Apology of the Augsburg Confession (art. 24) distinguishes the one atoning sacrifice of Christ from the "sacrifices of praise" believers offer ([Heb 13:15](../../passages/hebrews-13.kjv.md#v15)), and denies that the Mass is a sacrifice for sin. The Reformed, Anglicans and Baptists agree on that denial.
+- **Lutheran freedom in ceremonies.** Lutherans kept altars, vestments and much of the historic liturgy as things neither commanded nor forbidden (Formula of Concord, art. 10). Reformed churches, reading Leviticus as proof that God alone sets the terms of worship, held that only what Scripture commands belongs in it (the regulative principle).
+- **Holiness.** Wesleyan, Holiness and many Pentecostal churches teach that believers can be made holy in heart in this life (entire sanctification). Lutheran and Reformed churches teach that sanctification grows through life but is never complete before death, the believer being "at the same time righteous and a sinner" (Luther's *simul iustus et peccator*).
+- **The degrees of marriage (18).** The Church of England's Table of Kindred and Affinity (1563) took [Leviticus 18](../../passages/leviticus-18.wlc.md) as moral law for marriage between relatives; most Protestant churches still follow it in substance.
+
+**Foreshadowings of Jesus**
+
+- **The burnt offering,** wholly given to God ([1:9](../../passages/leviticus-1.wlc.md#v9)), as Christ "gave himself up for us, a fragrant offering" ([Eph 5:2](../../passages/ephesians-5.kjv.md#v2)).
+- **The scapegoat** carrying the people's sins away into the wilderness ([16:21-22](../../passages/leviticus-16.wlc.md#v21-22); [John 1:29](../../passages/john-1.md#v29); [Heb 9:28](../../passages/hebrews-9.kjv.md#v28)).
+- **The sin offering burned outside the camp** ([16:27](../../passages/leviticus-16.wlc.md#v27)), as Jesus suffered outside the gate ([Heb 13:11-12](../../passages/hebrews-13.kjv.md#v11-12)).
+- **The cleansing of a leper** with two birds, one killed and one set free ([14:4-7](../../passages/leviticus-14.wlc.md#v4-7)): death and resurrection; Jesus touched and cleansed lepers ([Mark 1:40-42](../../passages/mark-1.kjv.md#v40-42)).
+- **Firstfruits** ([23:10-11](../../passages/leviticus-23.wlc.md#v10-11)), as Christ is "the firstfruits of those who have fallen asleep" ([1 Cor 15:20](../../passages/1-corinthians-15.kjv.md#v20)).
+- **The Feast of Weeks** ([23:15-21](../../passages/leviticus-23.wlc.md#v15-21)), when the Spirit came at Pentecost ([Acts 2:1](../../passages/acts-2.kjv.md#v1)).
+- **The Year of Jubilee** ([25:8-13](../../passages/leviticus-25.wlc.md#v8-13)), proclaimed by Jesus as "the acceptable year of the Lord" ([Luke 4:18-19](../../passages/luke-4.kjv.md#v18-19)).
+
+**Works to explore.** Calvin, *Harmony of the Law*; the Thirty-Nine Articles, art. 7; Westminster Confession, ch. 19; Wesley, *A Plain Account of Christian Perfection*; Andrew Bonar, *A Commentary on Leviticus* (1846).
+
 ---
 
 <a id="numbers"></a>
@@ -298,6 +367,33 @@ All of them read Genesis as God's Word and true history; teach creation out of n
 - **Origen** (*Homilies on Numbers*) treats the forty-two stations of the journey as stages of the soul's progress toward God.
 - **Gregory of Nyssa** (*Life of Moses*) draws on the wilderness narratives for the spiritual life.
 - **Augustine** (*Tractates on John*, on [John 3:14](../../passages/john-3.chinese-trad.md#v14); *Questions on the Heptateuch*) interprets the serpent as a sign of Christ's death.
+
+### Appendix: Numbers among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** made the Aaronic blessing ([6:24-26](../../passages/numbers-6.wlc.md#v24-26)) the closing blessing of his *German Mass* (1526); Lutheran congregations still end the service with it every Sunday, and many Reformed and Anglican churches use it too.
+- **John Calvin** treats Numbers in his *Harmony of the Law* (1563) and its narratives in his preaching; he reads the rebellions in the wilderness as warnings to the church ([1 Cor 10:1-12](../../passages/1-corinthians-10.kjv.md#v1-12)).
+- **Matthew Henry** draws out the wilderness journey as a picture of the Christian life, from redemption to the promised rest ([Heb 3–4](../../passages/hebrews-3.kjv.md)).
+- **Charles Spurgeon** preached often on the bronze serpent ([21:8-9](../../passages/numbers-21.wlc.md#v8-9)) with Jesus' own words in [John 3:14-15](../../passages/john-3.chinese-trad.md#v14-15): "Look and live." His own conversion came through a sermon on "Look unto me, and be ye saved" ([Isa 45:22](../../passages/isaiah-45.wlc.md#v22)).
+
+**Where the Protestant traditions differ**
+
+- **The bronze serpent and images.** Hezekiah later destroyed the serpent because Israel had made it an idol ([2 Kgs 18:4](../../passages/2-kings-18.wlc.md#v4)). Reformed writers used this to argue against images in churches; Lutherans answered that what is wrong is worshiping an image, not having one.
+- **The blessing.** Lutherans and Anglicans see the pastor's blessing ([6:22-27](../../passages/numbers-6.wlc.md#v22-27)) as God truly placing his name on his people through the spoken word. Many Reformed and Free Church Protestants see it as a prayer that God will bless.
+- **Unbelief and falling away.** The generation that died in the wilderness ([14:20-35](../../passages/numbers-14.wlc.md#v20-35); [Heb 3:16-19](../../passages/hebrews-3.kjv.md#v16-19)) is read by Wesleyan and Arminian Protestants as a warning that believers can fall away; Reformed and most Baptist readers take it as a warning God uses to keep his own, who persevere (Westminster Confession, ch. 17).
+- **Balaam's prophecy ([24:17](../../passages/numbers-24.wlc.md#v17)).** Lutherans and the Reformed read the star from Jacob as Christ; dispensationalists add a future fulfillment for national Israel at Christ's return.
+
+**Foreshadowings of Jesus**
+
+- **The bronze serpent** lifted up so that all who looked would live ([21:8-9](../../passages/numbers-21.wlc.md#v8-9); [John 3:14-15](../../passages/john-3.chinese-trad.md#v14-15)).
+- **Aaron's rod that budded** ([17:8](../../passages/numbers-17.wlc.md#v8)), the dead stick come to life that marked the true priest ([Heb 9:4](../../passages/hebrews-9.kjv.md#v4)), as the resurrection marks Christ's priesthood ([Heb 7:16](../../passages/hebrews-7.kjv.md#v16)).
+- **Aaron standing between the dead and the living** with incense until the plague stopped ([16:47-48](../../passages/numbers-16.wlc.md#v47-48)): the intercessor who stands in the gap ([Heb 7:25](../../passages/hebrews-7.kjv.md#v25)).
+- **The water from the rock** ([20:11](../../passages/numbers-20.wlc.md#v11)), "and the Rock was Christ" ([1 Cor 10:4](../../passages/1-corinthians-10.kjv.md#v4)).
+- **The manna** ([11:7-9](../../passages/numbers-11.wlc.md#v7-9)), the bread from heaven ([John 6:31-35](../../passages/john-6.chinese-trad.md#v31-35)).
+- **The star and scepter** from Jacob ([24:17](../../passages/numbers-24.wlc.md#v17); [Matt 2:2](../../passages/matthew-2.kjv.md#v2); [Rev 22:16](../../passages/revelation-22.kjv.md#v16)).
+
+**Works to explore.** Luther, *German Mass*; Calvin, *Harmony of the Law*; Matthew Henry, *Commentary*; Spurgeon's sermons on [Numbers 21](../../passages/numbers-21.wlc.md).
 
 ---
 
@@ -371,6 +467,33 @@ Deuteronomy is among the most frequently quoted Old Testament books in the New T
 - **Cyprian** (*Testimonies*) uses [Deuteronomy 6:13](../../passages/deuteronomy-6.wlc.md#v13) and other passages on worship of God alone.
 - **Hippolytus** wrote on the blessings of Moses ([Deut 33](../../passages/deuteronomy-33.wlc.md)) in *On the Blessings of Isaac, Jacob, and Moses*.
 - **Augustine** (*Questions on the Heptateuch*; *City of God*) discusses the Law and the covenants.
+
+### Appendix: Deuteronomy among the Reformers and Protestant Traditions
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on Deuteronomy and published his notes in 1525. He read Moses' sermons as law that drives sinners to Christ, and found the gospel in the promise of a coming Prophet ([18:15](../../passages/deuteronomy-18.wlc.md#v15)).
+- **John Calvin** preached 200 sermons on Deuteronomy (1555–1556), translated into English by Arthur Golding (1583) and much read by the Puritans. He stresses God's covenant love ([7:7-9](../../passages/deuteronomy-7.wlc.md#v7-9)) and the law as a gift for a redeemed people.
+- **The Puritans** took the Shema ([6:4-9](../../passages/deuteronomy-6.wlc.md#v4-9)) as the charter of family religion: teaching children, family worship, and Scripture at the heart of the home.
+- **William Tyndale** called Deuteronomy "a book worthy to be read in day and night," for its preaching of faith and love.
+
+**Where the Protestant traditions differ**
+
+- **The civil laws.** Lutherans, teaching God's two kingdoms (the church ruled by the gospel, the world by law and reason), hold that Moses' civil laws bound Israel, not later nations. The Westminster Confession (19.4) says they have expired, binding only as far as their "general equity" requires. Since the 1970s a minority of Reformed writers (theonomists, such as R. J. Rushdoony and Greg Bahnsen) have argued that the civil laws and penalties should still guide nations; most Reformed churches reject this.
+- **The covenant structure.** Reformed readers see Deuteronomy as covenant renewal, a pattern for the covenant of grace in both Testaments. Lutherans read its blessings and curses (27–28) chiefly as law, which no one keeps, answered by Christ who bore the curse ([Gal 3:10-13](../../passages/galatians-3.kjv.md#v10-13)). Dispensationalists see the promised return to the land ([30:1-5](../../passages/deuteronomy-30.wlc.md#v1-5)) as still awaiting national Israel.
+- **"Choose life" ([30:19](../../passages/deuteronomy-30.wlc.md#v19)).** Wesleyan and Arminian Protestants read the call to choose as showing that grace enables a real choice. Lutheran and Reformed readers answer that the call is real but that only God's grace turns the heart ([30:6](../../passages/deuteronomy-30.wlc.md#v6), "the LORD your God will circumcise your heart").
+- **Children in the covenant ([6:6-7](../../passages/deuteronomy-6.wlc.md#v6-7); [29:10-15](../../passages/deuteronomy-29.wlc.md#v10-15)).** Infant-baptizing churches point to children standing with their parents in the covenant. Baptists answer that children are taught the covenant but enter it by their own faith.
+
+**Foreshadowings of Jesus**
+
+- **The Prophet like Moses** whom the people must hear ([18:15-19](../../passages/deuteronomy-18.wlc.md#v15-19); [Acts 3:22-23](../../passages/acts-3.kjv.md#v22-23); [John 6:14](../../passages/john-6.chinese-trad.md#v14)).
+- **"Man does not live by bread alone"** ([8:3](../../passages/deuteronomy-8.wlc.md#v3)), and the other answers Jesus gave the tempter from this book ([6:13](../../passages/deuteronomy-6.wlc.md#v13), [16](../../passages/deuteronomy-6.wlc.md#v16); [Matt 4:1-11](../../passages/matthew-4.kjv.md#v1-11)).
+- **The one hanged on a tree** under God's curse ([21:22-23](../../passages/deuteronomy-21.wlc.md#v22-23)), whose curse Christ bore ([Gal 3:13](../../passages/galatians-3.kjv.md#v13)), and whose body was taken down before evening ([John 19:31](../../passages/john-19.chinese-trad.md#v31)).
+- **The cities of refuge** ([19:1-13](../../passages/deuteronomy-19.wlc.md#v1-13)), a refuge to which the guilty may flee ([Heb 6:18](../../passages/hebrews-6.kjv.md#v18)).
+- **The kinsman who raises up a name for the dead brother** ([25:5-10](../../passages/deuteronomy-25.wlc.md#v5-10)), fulfilled in the redeemer who takes our flesh ([Ruth 4](../../passages/ruth-4.wlc.md); [Heb 2:14-17](../../passages/hebrews-2.kjv.md#v14-17)).
+- **Moses, who could not bring the people in** ([34:4](../../passages/deuteronomy-34.wlc.md#v4)), and Joshua, whose name is Jesus' name, who did ([Heb 4:8](../../passages/hebrews-4.kjv.md#v8)).
+
+**Works to explore.** Luther, *Lectures on Deuteronomy*; Calvin, *Sermons on Deuteronomy*; Westminster Confession, ch. 19.
 
 ---
 
