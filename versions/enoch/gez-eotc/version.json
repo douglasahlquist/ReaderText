@@ -1,0 +1,42 @@
+{
+  "key": "gez-eotc",
+  "collection": "enoch",
+  "name": "Maṣḥafa Henok — Ethiopian Orthodox printed Bible (Beta maṣāḥǝft)",
+  "short": "Ge'ez (EOTC)",
+  "language": "gez",
+  "script": "Ethi",
+  "kind": "original",
+  "license": "CC BY-SA 4.0 (Beta maṣāḥǝft); EOTC printed text — check before commercial use",
+  "numbering": "enoch",
+  "levels": [
+    "book",
+    "chapter",
+    "verse"
+  ],
+  "columns": [
+    "verse",
+    "text"
+  ],
+  "source": "BibleSources/enoch/sources/betamasaheft-enoch (EOTCed)",
+  "books": {
+    "1EN": "1 Enoch"
+  },
+  "verses": 1058,
+  "coverage": {
+    "books": {
+      "1EN": "all"
+    },
+    "omitted": [],
+    "additional": []
+  },
+  "missing": {
+    "1EN.20.8": "not in the Ethiopic: Charles adds Remiel (20:8) from the Greek",
+    "1EN.21.1": "the EOTC printed text begins chapter 21 at verse 2",
+    "1EN.28.3": "the EOTC numbers chapter 28 as two verses; Charles divides it into three",
+    "1EN.98.16": "the EOTC numbers chapter 98 with one verse fewer than Charles",
+    "1EN.100.13": "the EOTC numbers chapter 100 with one verse fewer than Charles"
+  },
+  "importNotes": [
+    "the Ethiopian church's own verse numbers, which match Charles except where noted under missing"
+  ]
+}

@@ -3,7 +3,7 @@
 
 # Early Church Heresies and How the Church Responded
 
-*Errors in the apostolic and early church era (c. AD 30–300), the Old and New Testament passages used against them, and the church's response*
+*Errors in the apostolic and early church era (c. AD 30–300), the Old and New Testament passages used against them, and the church's response, with appendices on the Reformers and Protestant traditions and on the Books of Enoch*
 
 ## Introduction
 
@@ -145,8 +145,41 @@ The same Christ the Old Testament promised was soon misunderstood, diluted, or r
 
 ---
 
+## Appendix: Reformers and Protestant Traditions on the Early Heresies
+
+**The Reformers and their heirs**
+
+- **The Reformers claimed the early church.** The Augsburg Confession (1530) opens by confessing the Nicene faith and condemning the old heresies by name (art. 1: Manichaeans, Valentinians, Arians, Eunomians, Muhammadans, Samosatenes). Calvin's *Institutes* (1.13) answers Servetus with Irenaeus, Tertullian and Athanasius, and Melanchthon's *Opinions of Some Ancient Writers on the Lord's Supper* (1530) argued from the fathers.
+- **The creeds kept, under Scripture.** Lutheran, Reformed and Anglican churches kept the Apostles', Nicene and Athanasian Creeds (Book of Concord, 1580; Belgic Confession, art. 9; the Thirty-Nine Articles, art. 8) because they agree with Scripture, not because councils made them true. Many Baptists and free churches affirm their teaching without using them in worship.
+- **Old errors returned.** The Reformation era saw adoptionist and antitrinitarian teaching revive: Michael Servetus (burned at Geneva in 1553) and the Socinians of Poland (Racovian Catechism, 1605), the forerunners of Unitarianism.
+
+**Where the Protestant traditions differ, and old names in new debates**
+
+- **Modalism today.** Oneness Pentecostals (from 1913–1916, now the United Pentecostal Church) baptize "in Jesus' name" only and teach that Father, Son and Spirit are modes of one person, close to the modalism of section 3. Trinitarian Pentecostals (the Assemblies of God, 1916) rejected it, and other Protestants regard it as outside historic Christianity.
+- **Arianism and adoptionism today.** Jehovah's Witnesses teach that the Son is a created being, close to Arius; Christadelphians and Unitarians teach that Jesus did not exist before his birth, close to the Ebionites and adoptionists. All the Protestant confessions reject both.
+- **Marcion's shadow.** Lutherans and Reformed agree, against Marcion, that the God of the Old Testament is the Father of Jesus. Reformed critics have sometimes charged that a sharp law–gospel contrast tends toward Marcion; Lutherans answer that law and gospel run through both Testaments. Liberal Protestants such as Adolf von Harnack (*Marcion*, 1921) openly suggested dropping the Old Testament, which all confessional churches reject.
+- **Montanism and the "enthusiasts."** Luther called the Zwickau prophets and Thomas Müntzer *Schwärmer* ("enthusiasts") for claiming the Spirit apart from the Word, much as the church answered Montanus. Cessationists apply the same caution to modern prophecy; Pentecostals and charismatics answer that they test prophecy by Scripture ([1 Cor 14:29](../../passages/1-corinthians-14.kjv.md#v29); [1 Thess 5:19-21](../../passages/1-thessalonians-5.kjv.md#v19-21)), as the early church tested Montanus, without denying the gift.
+- **A pure church: Novatian, the Donatists and the Anabaptists.** Lutheran and Reformed churches, following Augustine against the Donatists, held that the church on earth is mixed and that sacraments do not depend on the minister's worthiness (Augsburg Confession, art. 8). Anabaptists and later Baptists stressed a believers' church kept pure by discipline, though Baptists restore the repentant, as the church did against Novatian.
+- **Rebaptism.** The Anabaptists ("rebaptizers") were named for the very question of section 3: their opponents counted infant baptism valid, as Stephen of Rome counted heretics' baptism valid; Anabaptists and Baptists answer that an infant's baptism was never a believer's baptism.
+- **Christology between Lutherans and Reformed.** In the Supper controversy each side accused the other of an old heresy: Lutherans charged the Reformed with dividing Christ like Nestorius; the Reformed charged Lutherans with mixing his natures like Eutyches. Both confess the Chalcedonian definition (451).
+- **Lutheran emphases.** Lutherans see the early heresies as attacks on the gospel itself: if Christ is not true God he cannot save, and if he is not true man he cannot stand in our place. The Formula of Concord (art. 8) builds its teaching on the person of Christ on the fathers' answer to these errors.
+
+**Works to explore.** The Augsburg Confession, art. 1, 8, 9; Calvin, *Institutes* 1.13; the Formula of Concord, art. 8; Harold O. J. Brown, *Heresies* (1984); Alister McGrath, *Heresy* (2009).
+
+---
+
+## Appendix: The Books of Enoch in the Early Church
+
+1 Enoch is now in the library (Books of Enoch). It mattered in these centuries in several ways:
+
+- **Quoted as Scripture by some.** [Jude 14-15](../../passages/jude-1.kjv.md#v14-15) quotes 1 Enoch 1:9. The *Epistle of Barnabas* (16.5) quotes it as "Scripture," and Tertullian argued that it should be received, because Jude cites it and it speaks of Christ (*On the Apparel of Women* 1.3).
+- **Set aside by others.** Origen was unsure of it (*Against Celsus* 5.54-55), and by the fourth century Hilary, Jerome (*Lives of Illustrious Men* 4) and Augustine (*City of God* 15.23; 18.38) treated it as outside the canon. Only the Ethiopian church kept it in its Bible.
+- **The Watchers.** Its story of fallen angels marrying women (1 Enoch 6–16, from [Gen 6:1-4](../../passages/genesis-6.wlc.md#v1-4)) shaped early teaching on demons (Justin, *2 Apology* 5; Athenagoras, *Plea* 24-25). From the fourth century most writers read [Gen 6](../../passages/genesis-6.wlc.md) instead of the godly line of Seth marrying the line of Cain, the view most Protestants have held since Luther and Calvin; many evangelical scholars today have returned to the angelic reading because of [2 Pet 2:4](../../passages/2-peter-2.kjv.md#v4) and [Jude 6](../../passages/jude-1.kjv.md#v6).
+- **Not a heresy.** No early council condemned 1 Enoch as heretical. The question was its place in the canon, settled as with the other disputed books by its apostolic and prophetic authority and the agreement of the churches.
+
+---
+
 ## Suggested Next Steps
 
-- **The New Testament**, in the same format as the Old Testament study sets, beginning with the Gospels and Acts.
 - **A timeline** matching early church writers, councils, and movements with the development of the New Testament canon.
 - **Verify the patristic references** against the primary texts before teaching from them.

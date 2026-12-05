@@ -3,7 +3,7 @@
 
 # Pauline Letters Study Notes: Romans–Philemon
 
-*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 ## Introduction to the Pauline Letters
 
@@ -27,7 +27,7 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness of Scripture. Baptists read Paul as teaching salvation by grace through faith alone ([Rom 3:28](../../passages/romans-3.kjv.md#v28); [Eph 2:8-9](../../passages/ephesians-2.kjv.md#v8-9)), believer's baptism as a symbol of union with Christ ([Rom 6:3-5](../../passages/romans-6.kjv.md#v3-5); [Col 2:12](../../passages/colossians-2.kjv.md#v12)), the Lord's Supper as a memorial ([1 Cor 11:23-26](../../passages/1-corinthians-11.kjv.md#v23-26)), a regenerate congregation governed under Christ ([1 Cor 5](../../passages/1-corinthians-5.kjv.md); [2 Cor 2:5-11](../../passages/2-corinthians-2.kjv.md#v5-11)), and the offices of pastor/elder and deacon ([Phil 1:1](../../passages/philippians-1.kjv.md#v1); [1 Tim 3](../../passages/1-timothy-3.kjv.md)). Baptists differ on election, spiritual gifts, and end-time events; the notes mark these points.
 
-**What each letter includes.** Author, date, background, outline, themes, Christ in the letter, key verses, a Baptist note, and four appendices: **Looking Back** (Old Testament passages quoted or echoed), **Looking Forward** (later use in the New Testament and the early church), **Outside Writings** (non-biblical writings, inscriptions, and sources related to the text, and what survives), and **Church Fathers** (early Christian testimony and use).
+**What each letter includes.** Author, date, background, outline, themes, Christ in the letter, key verses, a Baptist note, and five appendices: **Looking Back** (Old Testament passages quoted or echoed), **Looking Forward** (later use in the New Testament and the early church), **Outside Writings** (non-biblical writings, inscriptions, and sources related to the text, and what survives), **Church Fathers** (early Christian testimony and use), and **Reformers and Protestant Traditions** (the Reformers and later Protestant writers, where the traditions differ, Lutheran emphases, and works to explore).
 
 **A note on accuracy.** Scripture cross-references are standard. Dates, outside-writing details, and patristic citations are approximate or from memory; verify them against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*, Eusebius's *Church History*, and scholarly editions) before teaching from them.
 
@@ -83,6 +83,24 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Clement of Rome**, **Polycarp**, **Ignatius**, **Irenaeus**, and **Tertullian** cite it.
 - **Origen**, **Chrysostom**, **Pelagius**, **Ambrosiaster**, and **Augustine** (*Exposition of Romans*; *On the Spirit and the Letter*) are the major commentators.
 
+### Reformers and Protestant Traditions on Romans
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on Romans (1515–1516), and it was through [1:17](../../passages/romans-1.kjv.md#v17) that he came to see that "the righteousness of God" is the righteousness God gives by faith. His *Preface to Romans* (1522) calls it "the chief part of the New Testament." In his German Bible he rendered [3:28](../../passages/romans-3.kjv.md#v28) "by faith alone," to make Paul's sense plain.
+- **John Wesley** felt his heart "strangely warmed" on 24 May 1738 at Aldersgate Street, London, while someone read Luther's *Preface to Romans* aloud.
+- **John Calvin**'s first commentary was on Romans (1540), and **Philip Melanchthon** built the first Protestant theology, the *Loci Communes* (1521), on the topics of Romans.
+
+**Where the Protestant traditions differ**
+
+- **[Romans 7:14-25](../../passages/romans-7.kjv.md#v14-25).** Luther and Calvin read it as Paul the believer, still at war with sin (*simul iustus et peccator*). Wesley and many Arminians read it of a person under the law before or apart from grace; Wesley's teaching on Christian perfection draws instead on 6 and 8.
+- **Election ([8:28-30](../../passages/romans-8.kjv.md#v28-30); [9–11](../../passages/romans-9.kjv.md)).** Reformed churches read [Romans 9](../../passages/romans-9.kjv.md) of God's sovereign choice of individuals (Canons of Dort). Wesleyan and Arminian churches read it of God's choice of peoples and roles, and of election in Christ for all who believe. Dispensationalists read [11:25-27](../../passages/romans-11.kjv.md#v25-27) of a future salvation of national Israel; many Reformed and Lutheran readers, of the full number of elect Jews and Gentiles.
+- **Justification and the "New Perspective."** Since the 1970s (E. P. Sanders; N. T. Wright, an Anglican bishop) some scholars have argued that "works of the law" in Paul means the marks of Jewish identity, and that justification is chiefly about who belongs to God's people. Confessional Lutheran and Reformed theologians reply that Paul's issue is how a sinner is right with God.
+- **Government ([13:1-7](../../passages/romans-13.kjv.md#v1-7)).** Lutherans read it within the two kingdoms; Reformed writers, with the right of lesser magistrates to resist tyranny; Anabaptists, as submission without bearing the sword.
+- **Lutheran emphases.** For Lutherans, Romans is the clearest statement of law and gospel ([1:18–3:20](../../passages/romans-1.kjv.md#v18-32) and [3:21-31](../../passages/romans-3.kjv.md#v21-31)) and of justification as God's declaration of the ungodly righteous for Christ's sake, received by faith alone ([4:5](../../passages/romans-4.kjv.md#v5)), the article on which the church stands or falls.
+
+**Works to explore.** Luther, *Lectures on Romans* (Luther's Works, vol. 25) and *Preface to Romans*; Calvin, *Commentary on Romans*; Melanchthon, *Loci Communes*; Wesley's *Journal*, 24 May 1738.
+
 ---
 
 <a id="1-corinthians"></a>
@@ -133,6 +151,23 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Clement of Rome** (*1 Clement* 47–49), **Ignatius**, **Polycarp**, **Irenaeus**, and **Tertullian** cite it.
 - **Origen**, **Chrysostom** (44 homilies), and **Augustine** are the major commentators.
 
+### Reformers and Protestant Traditions on 1 Corinthians
+
+**The Reformers and their heirs**
+
+- **John Calvin**'s *Commentary on 1 Corinthians* (1546) reads [11:17-34](../../passages/1-corinthians-11.kjv.md#v17-34) of a real spiritual communion with Christ in the Supper.
+- **Martin Luther** expounded chapter 15 on the resurrection (1532–1533), and used [10:16](../../passages/1-corinthians-10.kjv.md#v16) ("the bread that we break, is it not a participation in the body of Christ?") for the real presence.
+- **The Reformers** cited [7:2](../../passages/1-corinthians-7.kjv.md#v2), [9](../../passages/1-corinthians-7.kjv.md#v9) and [9:5](../../passages/1-corinthians-9.kjv.md#v5) against compulsory clerical celibacy (Augsburg Confession, art. 23); Luther married Katharina von Bora in 1525.
+
+**Where the Protestant traditions differ**
+
+- **The Supper ([10:16-17](../../passages/1-corinthians-10.kjv.md#v16-17); [11:23-29](../../passages/1-corinthians-11.kjv.md#v23-29)).** Lutherans confess the true body and blood received by all who eat, and many Lutheran churches practice close communion, reading [11:27-29](../../passages/1-corinthians-11.kjv.md#v27-29) as a call to examine faith and teaching before receiving. Reformed churches fence the table by examination; Baptists and many evangelicals invite all believers to the memorial meal.
+- **Spiritual gifts (12–14).** Pentecostal and charismatic churches teach that tongues, prophecy and healing continue today (continuationism); many Reformed and some Baptist churches hold that the sign gifts ceased with the apostles (cessationism). Lutherans stress that every gift serves the Word and the church's upbuilding ([14:26](../../passages/1-corinthians-14.kjv.md#v26)).
+- **Women in the assembly ([11:2-16](../../passages/1-corinthians-11.kjv.md#v2-16); [14:34-35](../../passages/1-corinthians-14.kjv.md#v34-35)).** Complementarian churches (many Lutheran, Reformed, Baptist) reserve the pastoral office to men; egalitarian churches (many Methodist, Pentecostal, mainline Lutheran and Reformed) ordain women.
+- **Lutheran emphases.** Lutherans read [1:18-25](../../passages/1-corinthians-1.kjv.md#v18-25) as the theology of the cross: God saves by what looks like weakness and folly, and [15:3-4](../../passages/1-corinthians-15.kjv.md#v3-4) as the gospel "of first importance."
+
+**Works to explore.** Calvin, *Commentary on 1 Corinthians*; Luther, *Commentary on [1 Corinthians 15](../../passages/1-corinthians-15.kjv.md)* (Luther's Works, vol. 28); Augsburg Confession, art. 23.
+
 ---
 
 <a id="2-corinthians"></a>
@@ -180,6 +215,22 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Polycarp**, **Irenaeus**, **Tertullian**, and **Origen** cite it.
 - **Chrysostom** (30 homilies) wrote the major early commentary.
 
+### Reformers and Protestant Traditions on 2 Corinthians
+
+**The Reformers and their heirs**
+
+- **Martin Luther**, in *The Freedom of a Christian* (1520), described the "joyful exchange": Christ takes our sin and gives us his righteousness, as in [5:21](../../passages/2-corinthians-5.kjv.md#v21) ("he made him to be sin who knew no sin").
+- **John Calvin**'s *Commentary on 2 Corinthians* (1548) stresses the ministry of reconciliation ([5:18-20](../../passages/2-corinthians-5.kjv.md#v18-20)) as the heart of preaching.
+- **"My grace is sufficient for you"** ([12:9](../../passages/2-corinthians-12.kjv.md#v9)) became a cornerstone of Protestant comfort in weakness.
+
+**Where the Protestant traditions differ**
+
+- **Imputation ([5:21](../../passages/2-corinthians-5.kjv.md#v21)).** Lutheran and Reformed theology teaches that Christ's righteousness is credited to believers; Wesley held to justification by faith but was wary that stressing imputed righteousness could excuse holiness, and stressed the righteousness the Spirit works in us; some New Perspective writers question imputation as Paul's category.
+- **Giving (8–9).** Lutheran and many Reformed teachers draw on these chapters for free, cheerful giving under grace rather than the tithe; many Baptists and Pentecostals teach the tithe as the starting point.
+- **Lutheran emphases.** Lutherans read [3:6](../../passages/2-corinthians-3.kjv.md#v6) ("the letter kills, but the Spirit gives life") as the distinction of law and gospel, and [12:9-10](../../passages/2-corinthians-12.kjv.md#v9-10) as the theology of the cross: God's power is shown in weakness.
+
+**Works to explore.** Luther, *The Freedom of a Christian*; Calvin, *Commentary on 2 Corinthians*.
+
 ---
 
 <a id="galatians"></a>
@@ -225,6 +276,22 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 
 - **Irenaeus**, **Tertullian**, **Origen**, and **Marius Victorinus** (c. AD 360) are early witnesses.
 - **Jerome** and **Chrysostom** wrote commentaries, and **Augustine** wrote an exposition.
+
+### Reformers and Protestant Traditions on Galatians
+
+**The Reformers and their heirs**
+
+- **Martin Luther** called Galatians "my epistle, to which I am betrothed; it is my Katie von Bora." His *Commentary on Galatians* (1535) became one of the most influential Protestant books; John Bunyan wrote that, apart from the Bible, it was the book best suited to a wounded conscience.
+- **John Calvin**'s *Commentary on Galatians* (1548) and **John Wesley**'s notes both treat [2:16](../../passages/galatians-2.kjv.md#v16) as the charter of justification by faith.
+
+**Where the Protestant traditions differ**
+
+- **The law and the believer ([3:24-25](../../passages/galatians-3.kjv.md#v24-25); [5:13-25](../../passages/galatians-5.kjv.md#v13-25)).** Lutherans stress that Christians are free from the law as a way to God and that the law still accuses; they accept a "third use" but keep it under the gospel. The Reformed stress the law as the believer's rule of gratitude. Wesleyans stress the Spirit's fruit ([5:22-23](../../passages/galatians-5.kjv.md#v22-23)) and growth toward perfect love.
+- **Falling from grace ([5:4](../../passages/galatians-5.kjv.md#v4)).** Wesleyan and Arminian readers take it as a real danger of losing salvation; Reformed readers, of leaving grace as the way of justification by turning to the law.
+- **"Works of the law" ([2:16](../../passages/galatians-2.kjv.md#v16)).** New Perspective scholars read them as Jewish boundary markers (circumcision, food laws); Lutheran and Reformed theologians read them as any human obedience offered to earn God's favor.
+- **Lutheran emphases.** Galatians is the Lutheran letter above all: Christ "gave himself for our sins" ([1:4](../../passages/galatians-1.kjv.md#v4)) and "loved me and gave himself for me" ([2:20](../../passages/galatians-2.kjv.md#v20)), received by faith alone; anything added to faith destroys the gospel ([1:6-9](../../passages/galatians-1.kjv.md#v6-9); [5:2-4](../../passages/galatians-5.kjv.md#v2-4)).
+
+**Works to explore.** Luther, *Lectures on Galatians* (1535; Luther's Works, vols. 26–27); Calvin, *Commentary on Galatians*; Bunyan, *Grace Abounding*.
 
 ---
 
@@ -275,6 +342,22 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Ignatius**, **Polycarp**, **Irenaeus**, and **Clement of Alexandria** cite it.
 - **Origen**, **Jerome**, **Chrysostom**, and **Theodore of Mopsuestia** commented on it.
 
+### Reformers and Protestant Traditions on Ephesians
+
+**The Reformers and their heirs**
+
+- **John Calvin** preached 48 sermons on Ephesians (1558–1559) and wrote a commentary (1548); he found in [1:3-14](../../passages/ephesians-1.kjv.md#v3-14) the clearest teaching on election in Christ.
+- **[Ephesians 2:8-9](../../passages/ephesians-2.kjv.md#v8-9)** ("by grace you have been saved through faith… not a result of works") is perhaps the most quoted Protestant summary of the gospel.
+
+**Where the Protestant traditions differ**
+
+- **Election ([1:4-5](../../passages/ephesians-1.kjv.md#v4-5), [11](../../passages/ephesians-1.kjv.md#v11)).** Reformed churches read it of God's choice of individuals before creation; Wesleyan and Arminian churches, of God's choice of Christ and of all who are in him by faith. Lutherans confess election as pure comfort for believers (Formula of Concord, art. 11), refusing to reason from it to a choice of some for damnation.
+- **Marriage ([5:21-33](../../passages/ephesians-5.kjv.md#v21-33)).** Complementarian churches read [5:22-24](../../passages/ephesians-5.kjv.md#v22-24) as a lasting pattern of the husband's loving headship; egalitarian churches stress mutual submission ([5:21](../../passages/ephesians-5.kjv.md#v21)) and read the instructions in their first-century setting.
+- **Church offices ([4:11-12](../../passages/ephesians-4.kjv.md#v11-12)).** Some Pentecostal and charismatic churches teach that apostles and prophets continue today; most Protestant churches hold that those offices laid the church's foundation ([2:20](../../passages/ephesians-2.kjv.md#v20)) and ceased.
+- **Lutheran emphases.** Lutherans read [2:8](../../passages/ephesians-2.kjv.md#v8) of faith itself as God's gift, and [5:25-26](../../passages/ephesians-5.kjv.md#v25-26) ("cleansed by the washing of water with the word") and [4:5](../../passages/ephesians-4.kjv.md#v5) ("one baptism") of baptism as God's own work.
+
+**Works to explore.** Calvin, *Sermons on Ephesians* and *Commentary on Ephesians*; Formula of Concord, art. 11.
+
 ---
 
 <a id="philippians"></a>
@@ -323,6 +406,22 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Polycarp**, **Tertullian**, and **Origen** cite it.
 - **Chrysostom**, **Theodore of Mopsuestia**, and **Theodoret** wrote commentaries.
 
+### Reformers and Protestant Traditions on Philippians
+
+**The Reformers and their heirs**
+
+- **John Calvin**'s *Commentary on Philippians* (1548) reads [2:5-11](../../passages/philippians-2.kjv.md#v5-11) of the eternal Son taking the form of a servant without ceasing to be God.
+- **[Philippians 3:7-9](../../passages/philippians-3.kjv.md#v7-9),** counting all things loss "not having a righteousness of my own," became a classic Protestant testimony against trusting one's own righteousness.
+- **"Rejoice in the Lord always"** ([4:4](../../passages/philippians-4.kjv.md#v4)) gives the Third Sunday in Advent its old name, *Gaudete* ("Rejoice"), and [4:4-7](../../passages/philippians-4.kjv.md#v4-7) is read in Advent in the historic Lutheran and Anglican lectionaries.
+
+**Where the Protestant traditions differ**
+
+- **Christ's self-emptying ([2:6-8](../../passages/philippians-2.kjv.md#v6-8)).** Lutherans teach that Christ's human nature truly shares in his divine glory, which he did not always use during his humiliation; the Reformed teach that the divine nature is never confined to the human (the "extra Calvinisticum"). The difference shapes their teaching on Christ's presence in the Supper.
+- **Working out salvation ([2:12-13](../../passages/philippians-2.kjv.md#v12-13)).** Wesleyan readers stress our cooperation with grace in growing holiness; Lutheran and Reformed readers stress that "it is God who works in you, both to will and to work."
+- **Lutheran emphases.** Lutherans read [3:9](../../passages/philippians-3.kjv.md#v9) as the clearest contrast between our own righteousness and the righteousness from God that comes by faith.
+
+**Works to explore.** Calvin, *Commentary on Philippians*; the Formula of Concord, art. 8 (on the person of Christ).
+
 ---
 
 <a id="colossians"></a>
@@ -370,6 +469,21 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Irenaeus**, **Tertullian**, **Origen**, and **Athanasius** cite it.
 - **Chrysostom** and **Theodore of Mopsuestia** wrote commentaries.
 
+### Reformers and Protestant Traditions on Colossians
+
+**The Reformers and their heirs**
+
+- **John Calvin** reads [1:15-20](../../passages/colossians-1.kjv.md#v15-20) and [2:9](../../passages/colossians-2.kjv.md#v9) as the fullness of deity in Christ, against any rival mediator.
+- **[Colossians 2:16-17](../../passages/colossians-2.kjv.md#v16-17)** was cited by the Reformers against binding consciences with feasts, food laws and sabbaths.
+
+**Where the Protestant traditions differ**
+
+- **Baptism and circumcision ([2:11-12](../../passages/colossians-2.kjv.md#v11-12)).** Infant-baptizing churches read baptism as the new covenant's circumcision, given to children too; Baptists read the passage of a spiritual circumcision of the heart received by faith, of which baptism is the sign.
+- **The Sabbath ([2:16-17](../../passages/colossians-2.kjv.md#v16-17)).** Lutheran and many Anglican and Methodist readers take it as freeing Christians from Sabbath rules; Westminster Presbyterians read it of the Jewish ceremonial sabbaths, while keeping the Lord's Day as the Christian Sabbath; Seventh-day Adventists read it of ceremonial feast days only.
+- **Lutheran emphases.** Lutherans read [2:9](../../passages/colossians-2.kjv.md#v9) ("in him the whole fullness of deity dwells bodily") as a key text for Christ's true presence, and [2:13-15](../../passages/colossians-2.kjv.md#v13-15) as the record of debt cancelled at the cross.
+
+**Works to explore.** Calvin, *Commentary on Colossians*; Westminster Confession, ch. 21.
+
 ---
 
 <a id="1-thessalonians"></a>
@@ -414,6 +528,21 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Irenaeus**, **Tertullian**, and **Origen** cite it.
 - **Chrysostom** (11 homilies) and **Theodore of Mopsuestia** wrote commentaries.
 
+### Reformers and Protestant Traditions on 1 Thessalonians
+
+**The Reformers and their heirs**
+
+- **John Calvin** reads [4:13-18](../../passages/1-thessalonians-4.kjv.md#v13-18) as comfort in grief: believers who have died will rise first, and all will be with the Lord.
+- **The Augsburg Confession** (art. 17) confesses Christ's return to raise the dead and judge, and rejects the idea that the godly will rule an earthly kingdom before the resurrection.
+
+**Where the Protestant traditions differ**
+
+- **The "rapture" ([4:16-17](../../passages/1-thessalonians-4.kjv.md#v16-17)).** Dispensationalists, following J. N. Darby (1830s) and the Scofield Reference Bible, teach a secret return of Christ to take the church before a seven-year tribulation. Historic premillennial, amillennial (most Lutheran and Reformed) and postmillennial readers see [4:16-17](../../passages/1-thessalonians-4.kjv.md#v16-17) as the one visible return of Christ at the end.
+- **Sanctification ([4:3](../../passages/1-thessalonians-4.kjv.md#v3); [5:23](../../passages/1-thessalonians-5.kjv.md#v23)).** Wesleyan and Holiness churches read "sanctify you completely" as a promise of entire sanctification in this life; Lutheran and Reformed churches, of God's work brought to completion at Christ's coming.
+- **Lutheran emphases.** Lutherans hear [4:13-18](../../passages/1-thessalonians-4.kjv.md#v13-18) as gospel comfort spoken at funerals: death is sleep for those in Christ, and the Lord will raise them.
+
+**Works to explore.** Calvin, *Commentary on 1 Thessalonians*; the Augsburg Confession, art. 17.
+
 ---
 
 <a id="2-thessalonians"></a>
@@ -456,6 +585,21 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 
 - **Irenaeus**, **Hippolytus**, **Tertullian**, and **Origen** cite it.
 - **Chrysostom**, **Theodore of Mopsuestia**, and **Augustine** comment on it.
+
+### Reformers and Protestant Traditions on 2 Thessalonians
+
+**The Reformers and their heirs**
+
+- **The Reformers** read the "man of lawlessness" who sits in God's temple ([2:3-12](../../passages/2-thessalonians-2.kjv.md#v3-12)) as the papacy; the Lutheran Smalcald Articles (1537) and the original Westminster Confession (25.6) call the Pope the Antichrist.
+- **"If anyone is not willing to work, let him not eat"** ([3:10](../../passages/2-thessalonians-3.kjv.md#v10)) shaped the Protestant work ethic and the Reformers' rejection of begging orders.
+
+**Where the Protestant traditions differ**
+
+- **The man of lawlessness.** Many confessional Lutherans still hold the Reformation view; many Reformed and Anglican churches have softened or removed it; dispensationalists expect a future individual Antichrist in a coming tribulation.
+- **The restrainer ([2:6-7](../../passages/2-thessalonians-2.kjv.md#v6-7)).** Dispensationalists often identify it as the Holy Spirit in the church, removed at the rapture; older Protestants, as the Roman Empire or civil government.
+- **Lutheran emphases.** Lutherans read [2:13-15](../../passages/2-thessalonians-2.kjv.md#v13-15) as comfort that God chose and called believers through the gospel, and a call to hold to the apostles' teaching.
+
+**Works to explore.** The Smalcald Articles, part 2, art. 4; Calvin, *Commentary on 2 Thessalonians*.
 
 ---
 
@@ -505,6 +649,23 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Polycarp**, **Irenaeus**, **Tertullian**, and **Clement of Alexandria** cite it.
 - **Chrysostom** and **Theodore of Mopsuestia** wrote commentaries.
 
+### Reformers and Protestant Traditions on 1 Timothy
+
+**The Reformers and their heirs**
+
+- **The Reformers** cited "the husband of one wife" ([3:2](../../passages/1-timothy-3.kjv.md#v2)) and [4:1-3](../../passages/1-timothy-4.kjv.md#v1-3) ("forbid marriage") for the marriage of pastors.
+- **John Calvin** preached 55 sermons on 1 Timothy (1554–1555), with much on the calling and life of ministers.
+- **"God desires all people to be saved"** ([2:4](../../passages/1-timothy-2.kjv.md#v4)) is central to Lutheran and Wesleyan teaching on God's universal grace.
+
+**Where the Protestant traditions differ**
+
+- **"All people" ([2:4-6](../../passages/1-timothy-2.kjv.md#v4-6)).** Lutheran and Wesleyan readers take it of every person; many Reformed readers, of all kinds of people (kings and subjects, [2:1-2](../../passages/1-timothy-2.kjv.md#v1-2)).
+- **Women and the pastoral office ([2:11-15](../../passages/1-timothy-2.kjv.md#v11-15)).** Complementarian churches (Missouri Synod Lutherans, Presbyterian Church in America, Southern Baptists) reserve the office of pastor to men; egalitarian churches (ELCA Lutherans, United Methodists, many Pentecostals) ordain women.
+- **Church offices ([3:1-13](../../passages/1-timothy-3.kjv.md#v1-13)).** Episcopal churches (Anglican, Methodist in America) see bishops and deacons; Presbyterians, elders and deacons; Baptists, pastors and deacons; Lutherans, the one pastoral office in several forms.
+- **Lutheran emphases.** Lutherans read [1:15](../../passages/1-timothy-1.kjv.md#v15) ("Christ Jesus came into the world to save sinners, of whom I am the foremost") as the gospel every pastor preaches, and [4:4-5](../../passages/1-timothy-4.kjv.md#v4-5) as the goodness of God's created gifts received with thanks.
+
+**Works to explore.** Calvin, *Sermons on 1 Timothy*.
+
 ---
 
 <a id="2-timothy"></a>
@@ -551,6 +712,20 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Irenaeus**, **Tertullian**, **Clement of Alexandria**, and **Origen** cite it.
 - **Chrysostom** and **Theodore of Mopsuestia** wrote commentaries.
 
+### Reformers and Protestant Traditions on 2 Timothy
+
+**The Reformers and their heirs**
+
+- **[2 Timothy 3:16-17](../../passages/2-timothy-3.kjv.md#v16-17)** ("All Scripture is breathed out by God") is the classic Protestant text for *sola Scriptura*, Scripture as the only infallible rule of faith and life.
+- **John Calvin** preached 31 sermons on 2 Timothy (1555), urging ministers to "preach the word" ([4:2](../../passages/2-timothy-4.kjv.md#v2)) in season and out.
+
+**Where the Protestant traditions differ**
+
+- **The nature of Scripture's authority.** Evangelical Protestants affirm Scripture's inerrancy (the Chicago Statement, 1978); confessional Lutherans and Reformed affirm its infallibility and sole authority; some mainline Protestant churches speak of Scripture as authoritative witness while allowing errors in details.
+- **Lutheran emphases.** Lutherans hold that Scripture is not only true but effective: God's Word does what it says ([Isa 55:11](../../passages/isaiah-55.wlc.md#v11)), and its center is Christ ([3:15](../../passages/2-timothy-3.kjv.md#v15), "make you wise for salvation through faith in Christ Jesus").
+
+**Works to explore.** Calvin, *Sermons on 2 Timothy*; the Chicago Statement on Biblical Inerrancy (1978).
+
 ---
 
 <a id="titus"></a>
@@ -596,6 +771,21 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 - **Irenaeus**, **Clement of Alexandria**, and **Origen** cite it.
 - **Chrysostom** and **Theodore of Mopsuestia** commented on it.
 
+### Reformers and Protestant Traditions on Titus
+
+**The Reformers and their heirs**
+
+- **Martin Luther**'s *Small Catechism* (1529) cites [Titus 3:5-8](../../passages/titus-3.kjv.md#v5-8), "the washing of regeneration and renewal of the Holy Spirit," for what baptism gives.
+- **John Calvin** preached 17 sermons on Titus (1555), stressing that grace "trains us to renounce ungodliness" ([2:11-12](../../passages/titus-2.kjv.md#v11-12)).
+
+**Where the Protestant traditions differ**
+
+- **The washing of regeneration ([3:5](../../passages/titus-3.kjv.md#v5)).** Lutherans and Anglicans read it of baptism as the means by which God gives new birth; the Reformed, of the Spirit's renewal that baptism signs and seals; Baptists, of the Spirit's inward cleansing, pictured afterward in baptism.
+- **Elders ([1:5-9](../../passages/titus-1.kjv.md#v5-9)).** Presbyterians and many Baptists find here a plurality of elders in each church; Anglicans and Methodists, oversight appointed by an apostolic delegate like Titus.
+- **Lutheran emphases.** Lutherans read [3:4-7](../../passages/titus-3.kjv.md#v4-7) as a whole creed in small: God's kindness, salvation not by works, baptism, the Spirit, justification by grace, and the hope of eternal life.
+
+**Works to explore.** Luther, *Small Catechism* (on baptism); Calvin, *Sermons on Titus*.
+
 ---
 
 <a id="philemon"></a>
@@ -638,6 +828,20 @@ Thirteen New Testament letters name **Paul** as their author. Paul (Saul of Tars
 
 - **Ignatius**, **Tertullian**, and **Origen** refer to it.
 - **Jerome**, **Chrysostom**, and **Theodore of Mopsuestia** wrote on it.
+
+### Reformers and Protestant Traditions on Philemon
+
+**The Reformers and their heirs**
+
+- **Martin Luther**, in his preface to Philemon (1522), saw Paul pleading for Onesimus as Christ pleads for us with the Father: "we are all his Onesimus."
+- **John Calvin** praised the letter's gentleness and read it as a model of Christian intercession.
+
+**Where the Protestant traditions differ**
+
+- **Slavery.** In the nineteenth century American Protestants were bitterly divided over slavery; Methodists (1844) and Baptists (1845, forming the Southern Baptist Convention) split over it. Defenders cited Paul returning Onesimus; abolitionists pointed to "no longer as a bondservant but… a beloved brother" (v. 16) and to [Gal 3:28](../../passages/galatians-3.kjv.md#v28). The Southern Baptist Convention formally repented of its defense of slavery in 1995.
+- **Lutheran emphases.** Lutherans read the letter as a picture of justification: Paul offers to have Onesimus's debt charged to his own account (v. 18), as Christ takes our debt and credits us with his standing.
+
+**Works to explore.** Luther's preface to Philemon; Calvin, *Commentary on Philemon*.
 
 ---
 

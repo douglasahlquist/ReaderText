@@ -3,7 +3,7 @@
 
 # Revelation Study Notes
 
-*Background, authorship, date, interpretation, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, interpretation, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 <a id="revelation"></a>
 
@@ -164,6 +164,26 @@ Revelation does not cite a non-biblical book by name, but it belongs to a wide l
 - **Victorinus of Pettau** (died c. 304) wrote the earliest surviving commentary, in Latin, which Jerome later revised; it takes a premillennial view but reads the book as a repeating series of visions.
 - **Tyconius** (c. 380) interpreted the book spiritually as the history of the church; his reading influenced **Augustine**, who in *City of God* (bk. 20) took the thousand years as the present age of the church.
 - **Andrew of Caesarea** (c. 600) wrote the first major Greek commentary, and **Bede** (c. 703) wrote on it in Latin.
+
+---
+
+## Appendix: Reformers and Protestant Traditions on Revelation
+
+**The Reformers and their heirs**
+
+- **Martin Luther** in his 1522 preface said his spirit could not accommodate itself to Revelation and that Christ is "neither taught nor known in it." His 1530 preface was far warmer: he read the book as church history, with the papacy as the beast, and found comfort that Christ's church survives every persecution.
+- **John Calvin** wrote commentaries on nearly every New Testament book except Revelation (and 2–3 John).
+- **Ulrich Zwingli** said Revelation was not a biblical book, and the Zurich and Basel reformers long hesitated over it.
+- **Isaac Newton**, **Jonathan Edwards** and many Puritans wrote historicist commentaries reading Revelation as a timeline of church history.
+
+**Where the Protestant traditions differ**
+
+- **The millennium (20:1-6).** Amillennialists (most Lutheran, Reformed and Anglican churches) read the thousand years as the present age of Christ's reign; the Augsburg Confession (art. 17) rejects an earthly kingdom of the saints before the resurrection. Postmillennialists (many Puritans, Jonathan Edwards, nineteenth-century American revivalists) expect a golden age of the gospel before Christ returns. Historic premillennialists expect Christ to return before an earthly reign. Dispensationalists (Darby, the Scofield Reference Bible, Dallas Theological Seminary, the *Left Behind* novels) teach a rapture, a seven-year tribulation (4–19) and a thousand-year reign centered on Israel.
+- **How to read the book.** Historicists read it as church history from the apostles to the end (the classic Protestant view); futurists, mostly of events still to come (dispensationalists); preterists, chiefly of the first century; idealists, as timeless pictures of the church's struggle and Christ's victory.
+- **The beast and Babylon (13; 17–18).** The Reformers and the original Westminster Confession identified them with the papacy; many Protestants today read them of persecuting world powers in every age or of a future Antichrist.
+- **Lutheran emphases.** Lutherans read Revelation chiefly as comfort for a suffering church: the Lamb who was slain has conquered (5:5-6), and the book's worship scenes (4–5; 7:9-17) shape Lutheran liturgy and hymns, such as Philipp Nicolai's "Wake, Awake, for Night Is Flying" (1599).
+
+**Works to explore.** Luther's prefaces to Revelation (1522 and 1530); the Augsburg Confession, art. 17; the Scofield Reference Bible notes; G. K. Beale (Reformed) and Craig Koester (Lutheran) for modern commentaries.
 
 ---
 

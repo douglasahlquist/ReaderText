@@ -1,0 +1,32 @@
+{
+  "key": "en-morfill",
+  "collection": "enoch",
+  "name": "Morfill & Charles, The Book of the Secrets of Enoch (1896)",
+  "short": "Morfill",
+  "language": "en",
+  "script": "Latn",
+  "kind": "translation",
+  "license": "Public domain",
+  "numbering": "enoch",
+  "levels": [
+    "book",
+    "chapter",
+    "verse"
+  ],
+  "columns": [
+    "verse",
+    "text"
+  ],
+  "source": "BibleSources/enoch/sources/scrollmapper-2-enoch",
+  "books": {
+    "2EN": "2 Enoch"
+  },
+  "verses": 321,
+  "coverage": {
+    "books": {
+      "2EN": "all"
+    },
+    "omitted": [],
+    "additional": []
+  }
+}

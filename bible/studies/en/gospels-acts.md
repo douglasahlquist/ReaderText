@@ -3,7 +3,7 @@
 
 # Gospels and Acts Study Notes: Matthew–Acts
 
-*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 ## Introduction to the Gospels and Acts
 
@@ -21,7 +21,7 @@ The first five books of the New Testament tell the story of Jesus (**Matthew, Ma
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness of Scripture. Baptists emphasize the new birth ([John 3:3-8](../../passages/john-3.chinese-trad.md#v3-8)), salvation by grace through faith ([Eph 2:8-9](../../passages/ephesians-2.kjv.md#v8-9)), believer's baptism by immersion ([Matt 28:19](../../passages/matthew-28.kjv.md#v19); [Acts 2:41](../../passages/acts-2.kjv.md#v41); [8:36-38](../../passages/acts-8.kjv.md#v36-38)), the Lord's Supper as a memorial of Christ's death ([Luke 22:19-20](../../passages/luke-22.kjv.md#v19-20)), the Great Commission ([Matt 28:18-20](../../passages/matthew-28.kjv.md#v18-20); [Acts 1:8](../../passages/acts-1.kjv.md#v8)), and the autonomy of the local congregation under Christ ([Matt 18:15-20](../../passages/matthew-18.kjv.md#v15-20); [Acts 6:1-6](../../passages/acts-6.kjv.md#v1-6); [15:22](../../passages/acts-15.kjv.md#v22)).
 
-**What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and four appendices: **Looking Back** (Old Testament passages quoted or echoed), **Looking Forward** (later New Testament and early Christian use), **Outside Writings** (non-biblical books, inscriptions, and sources that relate to the text, and what survives), and **Church Fathers** (early Christian testimony and use).
+**What each book includes.** Author, date, background, outline, themes, Christ in the book, key verses, a Baptist note, and five appendices: **Looking Back** (Old Testament passages quoted or echoed), **Looking Forward** (later New Testament and early Christian use), **Outside Writings** (non-biblical books, inscriptions, and sources that relate to the text, and what survives), **Church Fathers** (early Christian testimony and use), and **Reformers and Protestant Traditions** (the Reformers and later Protestant writers, where the traditions differ, Lutheran emphases, and works to explore).
 
 **A note on accuracy.** Scripture cross-references are standard. Dates, outside-writing details, and patristic citations are approximate or from memory; verify them against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*, Eusebius's *Church History*, and scholarly editions) before teaching from them.
 
@@ -93,6 +93,26 @@ The first five books of the New Testament tell the story of Jesus (**Matthew, Ma
 - **Tertullian** and **Cyprian** quote it heavily; **Hippolytus** and **Clement of Alexandria** also cite it.
 - **Jerome** (*Commentary on Matthew*, c. 398), **John Chrysostom** (90 homilies), **Hilary of Poitiers**, and **Augustine** (*Sermon on the Mount*, c. 393–396; *Harmony of the Gospels*, c. 400) are the major later commentators.
 
+### Reformers and Protestant Traditions on Matthew
+
+**The Reformers and their heirs**
+
+- **Martin Luther** preached on the Sermon on the Mount (published 1532), teaching that its demands show both the law's full depth and the life of those who already belong to Christ, and that its "turn the other cheek" governs the Christian's personal life, not the ruler's office (his doctrine of the two kingdoms).
+- **John Calvin** treated Matthew, Mark and Luke together in his *Harmony of the Gospels* (1555).
+- **[Matthew 26:26](../../passages/matthew-26.kjv.md#v26)** ("This is my body") was the center of the Marburg Colloquy (1529), where Luther chalked *Hoc est corpus meum* on the table and would not yield to Zwingli's "This signifies my body."
+- **John Wesley** preached thirteen sermons on the Sermon on the Mount (Sermons 21–33), reading it as the description of a holy heart and life.
+- **Dietrich Bonhoeffer** (Lutheran), *The Cost of Discipleship* (1937), built on [Matthew 5–7](../../passages/matthew-5.kjv.md) his warning against "cheap grace."
+
+**Where the Protestant traditions differ**
+
+- **The Lord's Supper ([26:26-28](../../passages/matthew-26.kjv.md#v26-28)).** Lutherans confess that Christ's true body and blood are present in, with and under the bread and wine and received by all who eat. The Reformed (Calvin, Westminster Confession, ch. 29) teach a real but spiritual feeding on Christ by faith; Zwingli, Baptists and many evangelicals, a memorial.
+- **The Sermon on the Mount.** Anabaptists and their heirs (Schleitheim Confession, 1527; Mennonites, Quakers) take [5:33-48](../../passages/matthew-5.kjv.md#v33-48) as forbidding oaths and the sword for all Christians. Lutheran, Reformed and Anglican churches read it of personal conduct, with lawful oaths and government still God's ordinance (Augsburg Confession, art. 16).
+- **"On this rock" ([16:18](../../passages/matthew-16.kjv.md#v18)).** All the Reformers rejected the claim that it founds the papacy, reading the rock as Peter's confession or Christ himself.
+- **Church discipline ([18:15-20](../../passages/matthew-18.kjv.md#v15-20)).** The Reformed made discipline a mark of the true church (Belgic Confession, art. 29); Baptists practice it congregationally; Lutherans exercise it through the office of the keys ([16:19](../../passages/matthew-16.kjv.md#v19); [18:18](../../passages/matthew-18.kjv.md#v18)), chiefly in confession and absolution.
+- **Lutheran emphases.** Lutherans hear the Sermon on the Mount as law that no one keeps and Christ alone fulfilled ([5:17-20](../../passages/matthew-5.kjv.md#v17-20)), then as the shape of the forgiven life; and the Great Commission ([28:19-20](../../passages/matthew-28.kjv.md#v19-20)) as Christ's command to baptize all nations, infants included.
+
+**Works to explore.** Luther, *The Sermon on the Mount* (Luther's Works, vol. 21); Calvin, *Harmony of the Gospels*; Wesley, Sermons 21–33; Bonhoeffer, *The Cost of Discipleship*.
+
 ---
 
 <a id="mark"></a>
@@ -153,6 +173,22 @@ The first five books of the New Testament tell the story of Jesus (**Matthew, Ma
 - **Papias**, **Irenaeus** (*Haer.* 3.1.1; 3.10.5), **Clement of Alexandria**, and **Tertullian** (*Against Marcion* 4.5) give the Petrine tradition.
 - **Origen** treats Mark as written to Peter's pattern; **Eusebius** (*Church History* 2.16) says that Mark took the gospel to Alexandria.
 - **Augustine** (*Harmony of the Gospels* 1.2) viewed Mark as following Matthew closely; **Jerome** and, in the 5th century, **Victor of Antioch** wrote on it.
+
+### Reformers and Protestant Traditions on Mark
+
+**The Reformers and their heirs**
+
+- **John Calvin** treated Mark within his *Harmony of the Gospels* (1555).
+- **Martin Luther** used Jesus blessing the children ([10:13-16](../../passages/mark-10.kjv.md#v13-16)) as the Gospel reading of his *Baptism Booklet* (1526), as Lutheran baptism services still do.
+- **[Mark 10:45](../../passages/mark-10.kjv.md#v45)** ("to give his life as a ransom for many") is a key text for the Protestant teaching that Christ died in our place.
+
+**Where the Protestant traditions differ**
+
+- **Baptism ([10:13-16](../../passages/mark-10.kjv.md#v13-16); [16:16](../../passages/mark-16.kjv.md#v16)).** Lutherans, Anglicans, Presbyterians and Methodists baptize infants, citing Jesus' welcome of the children. Baptists, most Pentecostals and many evangelicals dedicate infants and baptize believers, noting that [16:16](../../passages/mark-16.kjv.md#v16) puts belief first and condemns unbelief, not lack of baptism.
+- **The longer ending ([16:9-20](../../passages/mark-16.kjv.md#v9-20)).** The King James Version includes it; most modern Protestant translations mark it as missing from the earliest manuscripts. A few Holiness churches in Appalachia have taken [16:18](../../passages/mark-16.kjv.md#v18) (handling snakes, drinking poison) as a command; all major Protestant churches reject that.
+- **Lutheran emphases.** Lutherans see in Mark's "immediately" a Christ who comes to sinners and acts, and in [1:15](../../passages/mark-1.kjv.md#v15) ("repent and believe the gospel") the two words of law and gospel by which the Spirit works.
+
+**Works to explore.** Calvin, *Harmony of the Gospels*; Luther, *The Baptism Booklet*.
 
 ---
 
@@ -217,6 +253,23 @@ The first five books of the New Testament tell the story of Jesus (**Matthew, Ma
 - **Origen** (*Homilies on Luke*, 39 survive in Jerome's Latin) is the earliest major commentator.
 - **Ambrose** (*Exposition of Luke*), **Cyril of Alexandria** (sermons on Luke), and **Augustine** (sermons on the parables) were later commentators.
 
+### Reformers and Protestant Traditions on Luke
+
+**The Reformers and their heirs**
+
+- **Martin Luther**'s Christmas sermons on [Luke 2](../../passages/luke-2.kjv.md) in his *Church Postil* stress that the angels' "unto you is born" ([2:11](../../passages/luke-2.kjv.md#v11)) is God's gift given to each hearer, received by faith. His *The Magnificat* (1521) expounds Mary's song as God lifting the lowly.
+- **John Calvin** treated Luke within his *Harmony of the Gospels* (1555).
+- **The parables of the lost** (15) became the classic Protestant picture of grace: the father runs to the son before any repayment.
+
+**Where the Protestant traditions differ**
+
+- **Mary ([1:26-56](../../passages/luke-1.kjv.md#v26-56)).** Lutherans and Anglicans keep feasts such as the Annunciation and honor Mary as *theotokos* ("God-bearer"), while rejecting prayers to her; Luther praised her humility and faith. Reformed and most evangelical churches speak of her more sparingly, wary of anything near veneration.
+- **The thief on the cross ([23:39-43](../../passages/luke-23.kjv.md#v39-43)).** Baptists and many evangelicals use him to show salvation by faith without baptism. Lutherans agree that God is not bound where baptism is impossible, while holding that he binds us to it where it is possible.
+- **Social concern ([4:18-19](../../passages/luke-4.kjv.md#v18-19); [16:19-31](../../passages/luke-16.kjv.md#v19-31)).** Methodist, Social Gospel and many Black churches stress Luke's attention to the poor as central to the gospel's work; others stress that it flows from the gospel of forgiveness.
+- **Lutheran emphases.** Lutherans read the prodigal son ([15:11-32](../../passages/luke-15.kjv.md#v11-32)) as justification itself: the son is welcomed before he can earn anything, and the elder brother pictures the danger of trusting one's own obedience.
+
+**Works to explore.** Luther, *The Magnificat* (Luther's Works, vol. 21) and Christmas sermons in the *Church Postil*; Calvin, *Harmony of the Gospels*.
+
 ---
 
 <a id="john"></a>
@@ -278,6 +331,24 @@ The first five books of the New Testament tell the story of Jesus (**Matthew, Ma
 - **Hippolytus** and **Tertullian** use John's Christology against Adoptionism and Modalism.
 - **John Chrysostom** (88 homilies on John), **Cyril of Alexandria**, and **Augustine** (*Tractates on John*, 124 sermons) are the great later commentators.
 
+### Reformers and Protestant Traditions on John
+
+**The Reformers and their heirs**
+
+- **Martin Luther**, in his preface to the New Testament (1522), called John's Gospel "the one, fine, true and chief gospel," to be preferred above the others because it gives most of Christ's own words. He preached through large parts of it (chapters 1–4, 6–8, 14–17).
+- **John Calvin**'s *Commentary on John* (1553) calls this Gospel the key that opens the door to understanding the others.
+- **[John 3:16](../../passages/john-3.chinese-trad.md#v16)** has been called "the gospel in miniature" and is the verse most quoted in Protestant evangelism.
+
+**Where the Protestant traditions differ**
+
+- **For whom Christ died and how God draws ([3:16](../../passages/john-3.chinese-trad.md#v16); [6:44](../../passages/john-6.chinese-trad.md#v44); [12:32](../../passages/john-12.chinese-trad.md#v32)).** Reformed readers (the Canons of Dort, 1619) teach that the Father's drawing is effectual for the elect and that Christ's death secures their salvation. Wesleyan and Arminian readers stress "I will draw all people" ([12:32](../../passages/john-12.chinese-trad.md#v32)): God's grace reaches every person and can be resisted. Lutherans teach both that God sincerely wills all to be saved and that those saved owe it to grace alone, without resolving the tension by reason (Formula of Concord, art. 11).
+- **Keeping the sheep ([10:27-29](../../passages/john-10.chinese-trad.md#v27-29)).** Reformed and most Baptist churches teach the perseverance of the saints; Wesleyan, Methodist and many Pentecostal churches teach that believers can fall away by turning from Christ. Lutherans teach that believers can fall away, yet God keeps his elect.
+- **Born of water and the Spirit ([3:5](../../passages/john-3.chinese-trad.md#v5)).** Lutherans and Anglicans read it of baptism, through which God gives new birth. Reformed readers see baptism as the sign of the Spirit's work; Baptists read "water" as natural birth or cleansing by the Word.
+- **[John 6](../../passages/john-6.chinese-trad.md) and the Supper.** Lutheran and Reformed readers agree that [6:53-56](../../passages/john-6.chinese-trad.md#v53-56) speaks first of eating Christ by faith, not of the Supper as such, though it shapes their teaching on it.
+- **Lutheran emphases.** Lutherans read [20:22-23](../../passages/john-20.chinese-trad.md#v22-23) ("If you forgive the sins of any, they are forgiven") as Christ's institution of the office of the keys, exercised in confession and absolution.
+
+**Works to explore.** Luther, *Sermons on the Gospel of St. John* (Luther's Works, vols. 22–24); Calvin, *Commentary on John*; the Canons of Dort.
+
 ---
 
 <a id="acts"></a>
@@ -338,6 +409,23 @@ The first five books of the New Testament tell the story of Jesus (**Matthew, Ma
 - **Irenaeus** and the **Muratorian Fragment** attest Luke's authorship; **Tertullian** and **Clement of Alexandria** quote Acts.
 - **John Chrysostom** (55 homilies on Acts) is the first complete commentary that survives.
 - **Augustine**, **Didymus the Blind**, and **Bede** (*Exposition of Acts*, c. AD 725) comment on it.
+
+### Reformers and Protestant Traditions on Acts
+
+**The Reformers and their heirs**
+
+- **John Calvin**'s *Commentary on Acts* (1552–1554) reads the book as the pattern of the church's preaching, sacraments, offices and discipline under the Word.
+- **Martin Luther** in his preface to Acts says the book teaches above all that we are justified by faith alone, without the law, as the Gentiles were ([10:44-48](../../passages/acts-10.kjv.md#v44-48); [15:7-11](../../passages/acts-15.kjv.md#v7-11)).
+- **The Azusa Street revival** in Los Angeles (1906), the birthplace of modern Pentecostalism, took [Acts 2](../../passages/acts-2.kjv.md) as the pattern for its experience of the Spirit.
+
+**Where the Protestant traditions differ**
+
+- **Baptism of the Spirit ([2:1-4](../../passages/acts-2.kjv.md#v1-4); [8:14-17](../../passages/acts-8.kjv.md#v14-17); [10:44-46](../../passages/acts-10.kjv.md#v44-46); [19:1-7](../../passages/acts-19.kjv.md#v1-7)).** Pentecostals teach a baptism in the Spirit after conversion, with speaking in tongues as its first sign. Reformed, Lutheran and most Baptist churches teach that every believer receives the Spirit at conversion, and that Acts records unique moments as the gospel crossed new boundaries.
+- **Household baptisms ([16:15](../../passages/acts-16.kjv.md#v15), [33](../../passages/acts-16.kjv.md#v33); [18:8](../../passages/acts-18.kjv.md#v8)).** Infant-baptizing churches see whole households, children included, baptized on the head's faith; Baptists note that the households are also said to believe and rejoice ([16:34](../../passages/acts-16.kjv.md#v34); [18:8](../../passages/acts-18.kjv.md#v8)).
+- **Church government.** Presbyterians find elders and councils in [14:23](../../passages/acts-14.kjv.md#v23) and 15; Baptists and Congregationalists, congregations choosing their own leaders ([6:3-6](../../passages/acts-6.kjv.md#v3-6)); Anglicans and Methodists, oversight by bishops in the apostles' role.
+- **Lutheran emphases.** Lutherans read [2:42](../../passages/acts-2.kjv.md#v42) (the apostles' teaching, fellowship, the breaking of bread and the prayers) as the marks of the church gathered around Word and sacrament, and hold that church structures are useful human orders, not divine commands.
+
+**Works to explore.** Calvin, *Commentary on Acts*; Luther's preface to Acts (1533).
 
 ---
 

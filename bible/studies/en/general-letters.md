@@ -3,7 +3,7 @@
 
 # General Letters Study Notes: Hebrews–Jude
 
-*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, and on the early church fathers*
+*Background, authorship, date, themes, and appendices looking back to the Old Testament, looking forward, on outside writings, on the early church fathers, and on the Reformers and Protestant traditions*
 
 ## Introduction to the General Letters
 
@@ -24,7 +24,7 @@ Eight New Testament letters are not tied to a single church or to Paul: **Hebrew
 
 **Baptist convictions that shape the reading.** The Baptist Faith and Message (2000) affirms the full truthfulness of Scripture. Baptists read these letters as teaching salvation by grace through faith shown in good works ([Jas 2:14-26](../../passages/james-2.kjv.md#v14-26)), the priesthood of all believers ([1 Pet 2:5](../../passages/1-peter-2.kjv.md#v5), [9](../../passages/1-peter-2.kjv.md#v9); [Heb 4:14-16](../../passages/hebrews-4.kjv.md#v14-16)), the security and perseverance of true believers ([Jude 24](../../passages/jude-1.kjv.md#v24); [1 John 5:13](../../passages/1-john-5.kjv.md#v13); [Heb 10:19-25](../../passages/hebrews-10.kjv.md#v19-25)), and the need to guard sound doctrine ([Jude 3](../../passages/jude-1.kjv.md#v3)). Baptists differ on how to read the warning passages of Hebrews and on end-time questions; the notes mark these points.
 
-**What each letter includes.** Author, date, background, outline, themes, Christ in the letter, key verses, a Baptist note, and four appendices: **Looking Back** (Old Testament passages quoted or echoed), **Looking Forward** (later use in the New Testament and the early church), **Outside Writings** (non-biblical writings and sources related to the text, and what survives), and **Church Fathers** (early Christian testimony and use).
+**What each letter includes.** Author, date, background, outline, themes, Christ in the letter, key verses, a Baptist note, and five appendices: **Looking Back** (Old Testament passages quoted or echoed), **Looking Forward** (later use in the New Testament and the early church), **Outside Writings** (non-biblical writings and sources related to the text, and what survives), **Church Fathers** (early Christian testimony and use), and **Reformers and Protestant Traditions** (the Reformers and later Protestant writers, where the traditions differ, Lutheran emphases, and works to explore).
 
 **A note on accuracy.** Scripture cross-references are standard. Dates, outside-writing details, and patristic citations are approximate or from memory; verify them against the primary texts (*Ante-Nicene Fathers*, *Nicene and Post-Nicene Fathers*, Eusebius's *Church History*, and scholarly editions) before teaching from them.
 
@@ -83,6 +83,22 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 - **Clement of Rome** (*1 Clement* 36), **Pantaenus**, **Clement of Alexandria**, and **Origen** use it; **Tertullian** treats it as Barnabas's letter.
 - **Chrysostom**, **Theodoret**, and **Augustine** treat it as Scripture; **Jerome** records the Western doubts (*On Illustrious Men* 5).
 
+### Reformers and Protestant Traditions on Hebrews
+
+**The Reformers and their heirs**
+
+- **Martin Luther** in his preface (1522) doubted that an apostle wrote Hebrews and placed it, with James, Jude and Revelation, at the end of his New Testament, unnumbered; he still praised it as a "marvelously fine epistle" on Christ's priesthood.
+- **John Calvin**'s *Commentary on Hebrews* (1549) leaves the author open and builds on it his teaching of Christ's threefold office of prophet, priest and king.
+- **The Reformers** cited Christ's sacrifice "once for all" ([7:27](../../passages/hebrews-7.kjv.md#v27); [9:12](../../passages/hebrews-9.kjv.md#v12), [26](../../passages/hebrews-9.kjv.md#v26); [10:10-14](../../passages/hebrews-10.kjv.md#v10-14)) against the Mass as a repeated sacrifice.
+
+**Where the Protestant traditions differ**
+
+- **Warning passages ([6:4-6](../../passages/hebrews-6.kjv.md#v4-6); [10:26-31](../../passages/hebrews-10.kjv.md#v26-31)).** Wesleyan and Arminian readers take them as real warnings that true believers can fall away; Reformed readers, of those who tasted grace without being truly born again, or as the means God uses to keep his own.
+- **Priesthood.** All Protestants affirm Christ as the one high priest and the priesthood of all believers (with [1 Pet 2:9](../../passages/1-peter-2.kjv.md#v9)); Anglicans and Lutherans keep an ordained ministry that serves Word and sacrament without offering sacrifice.
+- **Lutheran emphases.** Lutherans read [4:12](../../passages/hebrews-4.kjv.md#v12) ("the word of God is living and active") of God's Word as his working instrument, and [4:14-16](../../passages/hebrews-4.kjv.md#v14-16) as the gospel invitation to draw near with confidence.
+
+**Works to explore.** Calvin, *Commentary on Hebrews*; Luther's preface to Hebrews (1522).
+
 ---
 
 <a id="james"></a>
@@ -130,6 +146,21 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 
 - **Origen** quotes it as Scripture; **Eusebius** reports the doubts; **Jerome** and **Augustine** accept it.
 - **Ephrem the Syrian**, **Chrysostom**, and **Cyril of Alexandria** wrote on it, and **Bede** (c. AD 710) wrote a commentary on the Catholic Epistles.
+
+### Reformers and Protestant Traditions on James
+
+**The Reformers and their heirs**
+
+- **Martin Luther** in his 1522 preface called James "an epistle of straw" compared with Romans, Galatians and 1 Peter, because it "has nothing of the nature of the gospel about it," and placed it near the end of his New Testament. The phrase was dropped from later editions, but his doubts about the letter remained.
+- **John Calvin**'s commentary (1550) defends James as Scripture and reconciles [2:24](../../passages/james-2.kjv.md#v24) with Paul: James means a faith shown to be real, not the ground of acceptance.
+
+**Where the Protestant traditions differ**
+
+- **Faith and works ([2:14-26](../../passages/james-2.kjv.md#v14-26)).** Lutheran, Reformed and Baptist readers hold that James opposes a dead faith of mere words, not Paul's justification by faith alone; "justified" in James means shown to be righteous. Wesleyans stress James for holiness of life and works of mercy as signs of living faith.
+- **Anointing the sick ([5:14-16](../../passages/james-5.kjv.md#v14-16)).** Some Pentecostal, Anglican and Lutheran churches anoint the sick with prayer; most Reformed and Baptist churches pray without anointing or treat it as optional.
+- **Lutheran emphases.** Lutherans today read James as canonical and useful exhortation, while holding that the article of justification is taught by Paul, so James must be read in his light, not the reverse.
+
+**Works to explore.** Luther's preface to James and Jude (1522); Calvin, *Commentary on James*.
 
 ---
 
@@ -180,6 +211,22 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 - **Polycarp**, **Papias**, **Irenaeus**, **Tertullian** (*Scorpiace* 12), **Clement of Alexandria**, and **Origen** cite it.
 - **Augustine**, **Bede**, and others wrote on it; commentary survives from **Clement of Alexandria** only in fragments (his *Hypotyposes* covered the Catholic Epistles).
 
+### Reformers and Protestant Traditions on 1 Peter
+
+**The Reformers and their heirs**
+
+- **Martin Luther** counted 1 Peter among the "true and noblest" books of the New Testament and preached through it (1522).
+- **"A royal priesthood"** ([2:9](../../passages/1-peter-2.kjv.md#v9)) is a key text for Luther's priesthood of all believers, set out in *To the Christian Nobility* (1520).
+- **John Calvin**'s commentary (1551) reads 1 Peter as comfort for exiles, fitting the refugee churches of his day.
+
+**Where the Protestant traditions differ**
+
+- **Baptism "now saves you" ([3:21](../../passages/1-peter-3.kjv.md#v21)).** Lutherans read it plainly: through baptism God saves, by the resurrection of Christ. Reformed readers stress "not the removal of dirt… but the appeal of a good conscience"; Baptists, that baptism is the believer's response.
+- **Christ preaching to the spirits ([3:18-20](../../passages/1-peter-3.kjv.md#v18-20); [4:6](../../passages/1-peter-4.kjv.md#v6)).** Lutherans read it of Christ's descent into hell to proclaim his victory (Formula of Concord, art. 9); Calvin, of Christ's sufferings or of preaching through Noah; many evangelicals, likewise of Noah.
+- **Lutheran emphases.** Lutherans read [1:18-19](../../passages/1-peter-1.kjv.md#v18-19) ("ransomed… with the precious blood of Christ") into the *Small Catechism*'s explanation of the Second Article, and [2:9](../../passages/1-peter-2.kjv.md#v9) as the calling of every Christian in daily vocation.
+
+**Works to explore.** Luther, *Sermons on the First Epistle of St. Peter* (Luther's Works, vol. 30); Calvin, *Commentary on 1 Peter*; Luther, *Small Catechism*, Second Article.
+
 ---
 
 <a id="2-peter"></a>
@@ -225,6 +272,21 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 
 - **Origen**, **Eusebius** (listing it among the disputed books, 3.25), and **Jerome** discuss it; **Clement of Alexandria** wrote a commentary (only in part preserved).
 - **Didymus the Blind** and **Bede** wrote on it.
+
+### Reformers and Protestant Traditions on 2 Peter
+
+**The Reformers and their heirs**
+
+- **John Calvin** knew the ancient doubts about 2 Peter's authorship but accepted it as Scripture, since nothing in it is unworthy of Peter.
+- **[2 Peter 1:20-21](../../passages/2-peter-1.kjv.md#v20-21)** ("men spoke from God as they were carried along by the Holy Spirit") is, with [2 Tim 3:16](../../passages/2-timothy-3.kjv.md#v16), a principal Protestant text on inspiration.
+
+**Where the Protestant traditions differ**
+
+- **"Not wishing that any should perish" ([3:9](../../passages/2-peter-3.kjv.md#v9)).** Lutheran and Wesleyan readers take it of every person; many Reformed readers, of God's elect ("toward you").
+- **The end of the world ([3:10-13](../../passages/2-peter-3.kjv.md#v10-13)).** Some read it of the world's destruction and replacement; others, especially recent Reformed and Wesleyan writers, of its purifying renewal.
+- **Lutheran emphases.** Lutherans read [1:19](../../passages/2-peter-1.kjv.md#v19) ("the prophetic word more fully confirmed… a lamp shining in a dark place") as the comfort of the external Word, sure even when experience fails.
+
+**Works to explore.** Calvin, *Commentary on 2 Peter*; Luther, *Sermons on 2 Peter* (Luther's Works, vol. 30).
 
 ---
 
@@ -272,6 +334,23 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 - **Polycarp**, **Papias**, **Irenaeus**, **Clement of Alexandria**, **Tertullian**, and **Origen** cite it.
 - **Augustine**, **Didymus the Blind**, and **Bede** wrote on it.
 
+### Reformers and Protestant Traditions on 1 John
+
+**The Reformers and their heirs**
+
+- **Martin Luther** lectured on 1 John (1527) and counted it among the best New Testament books.
+- **John Wesley** drew on [3:9](../../passages/1-john-3.kjv.md#v9) ("No one born of God makes a practice of sinning") and [4:18](../../passages/1-john-4.kjv.md#v18) ("perfect love casts out fear") for his teaching on Christian perfection.
+- **[1 John 1:9](../../passages/1-john-1.kjv.md#v9)** ("If we confess our sins, he is faithful and just to forgive") shaped Protestant orders of confession.
+
+**Where the Protestant traditions differ**
+
+- **Sin in the believer ([1:8-10](../../passages/1-john-1.kjv.md#v8-10); [3:6-9](../../passages/1-john-3.kjv.md#v6-9)).** Lutheran and Reformed readers stress [1:8](../../passages/1-john-1.kjv.md#v8), that believers still sin; Wesleyans stress [3:9](../../passages/1-john-3.kjv.md#v9) and teach that believers can be made perfect in love.
+- **Assurance ([5:13](../../passages/1-john-5.kjv.md#v13)).** Reformed and Baptist writers use the letter's tests (obedience, love, belief) for assurance; Lutherans root assurance first in the promise of the gospel and the sacraments.
+- **Propitiation for the whole world ([2:2](../../passages/1-john-2.kjv.md#v2)).** Lutheran and Wesleyan readers, of every person; many Reformed readers, of people of every nation.
+- **Lutheran emphases.** Lutherans read [1:7–2:2](../../passages/1-john-1.kjv.md#v7-10) as the heart of daily repentance and absolution: Christ the advocate and the propitiation for sins.
+
+**Works to explore.** Luther, *Lectures on 1 John* (Luther's Works, vol. 30); Wesley, *A Plain Account of Christian Perfection*.
+
 ---
 
 <a id="2-john"></a>
@@ -316,6 +395,20 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 - **Irenaeus** and **Clement of Alexandria** cite it; **Origen**, **Eusebius**, and **Jerome** discuss the doubts.
 - **Bede** and **Didymus the Blind** wrote on it.
 
+### Reformers and Protestant Traditions on 2 John
+
+**The Reformers and their heirs**
+
+- **John Calvin** wrote no commentary on 2 or 3 John; Protestant commentators often read 2 John's "elect lady" (v. 1) as a congregation.
+- **The Reformers** cited v. 10 against receiving false teachers.
+
+**Where the Protestant traditions differ**
+
+- **Separation (vv. 10-11).** Some fundamentalist and separatist churches read it as forbidding fellowship with churches that tolerate false teaching; other Protestants apply it to welcoming teachers who deny Christ come in the flesh.
+- **Lutheran emphases.** Lutherans read vv. 7-9 as a call to abide in the teaching of Christ, a basis for confessional subscription.
+
+**Works to explore.** Luther, *Lectures on 2 John* (Luther's Works, vol. 30).
+
 ---
 
 <a id="3-john"></a>
@@ -358,6 +451,19 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 ### Church Fathers on 3 John
 
 - **Origen**, **Eusebius**, and **Jerome** mention it; **Bede** and **Didymus the Blind** wrote on it.
+
+### Reformers and Protestant Traditions on 3 John
+
+**The Reformers and their heirs**
+
+- **3 John** has drawn little Reformation comment; Protestants have used it as a model of hospitality to traveling missionaries (vv. 5-8).
+
+**Where the Protestant traditions differ**
+
+- **Church authority (vv. 9-10).** Congregational and Baptist readers see Diotrephes as a warning against one man dominating a church; episcopal readers, as defiance of apostolic oversight.
+- **Lutheran emphases.** Lutherans read vv. 7-8 of supporting those who go out for the sake of the Name, and the call to be "fellow workers for the truth."
+
+**Works to explore.** Luther, *Lectures on 3 John* (Luther's Works, vol. 30).
 
 ---
 
@@ -405,6 +511,21 @@ Hebrews quotes the Old Testament (nearly always in the Septuagint) more than any
 
 - **Clement of Alexandria**, **Tertullian**, **Origen**, and the **Muratorian Fragment** attest it; **Jerome** and **Eusebius** report doubts.
 - **Didymus the Blind** and **Bede** wrote on it.
+
+### Reformers and Protestant Traditions on Jude
+
+**The Reformers and their heirs**
+
+- **Martin Luther** in his 1522 preface doubted Jude because it seemed copied from 2 Peter and quoted non-biblical writings, and placed it among the four books at the end of his New Testament.
+- **John Calvin** accepted Jude as canonical, noting that quoting a saying does not endorse the book it comes from.
+
+**Where the Protestant traditions differ**
+
+- **The use of Enoch (vv. 14-15).** Protestants agree that 1 Enoch is not Scripture; they differ on whether Jude cites it as a true prophecy or an illustration known to his readers.
+- **Contending for the faith (v. 3).** Fundamentalist and confessional churches often take it as their motto in defending doctrine.
+- **Lutheran emphases.** Lutherans read vv. 24-25 as a benediction of pure gospel: God alone keeps believers from stumbling.
+
+**Works to explore.** Luther's preface to James and Jude (1522); Calvin, *Commentary on Jude*.
 
 ---
 

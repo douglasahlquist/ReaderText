@@ -1019,6 +1019,30 @@
       "books": []
     },
     {
+      "id": "enoch",
+      "name": "Books of Enoch",
+      "levels": [
+        "book",
+        "chapter",
+        "verse"
+      ],
+      "reference": "enoch",
+      "books": [
+        {
+          "code": "1EN",
+          "slug": "1-enoch",
+          "name": "1 Enoch",
+          "also": "Ethiopic Enoch"
+        },
+        {
+          "code": "2EN",
+          "slug": "2-enoch",
+          "name": "2 Enoch",
+          "also": "Slavonic Enoch, The Book of the Secrets of Enoch"
+        }
+      ]
+    },
+    {
       "id": "documents",
       "name": "Other Documents",
       "levels": [
@@ -1232,6 +1256,26 @@
       "legacyIDs": [
         "akjv"
       ]
+    },
+    {
+      "collection": "enoch",
+      "key": "en-charles",
+      "legacyIDs": []
+    },
+    {
+      "collection": "enoch",
+      "key": "en-morfill",
+      "legacyIDs": []
+    },
+    {
+      "collection": "enoch",
+      "key": "gez-eotc",
+      "legacyIDs": []
+    },
+    {
+      "collection": "enoch",
+      "key": "gez-dillmann",
+      "legacyIDs": []
     }
   ]
 }

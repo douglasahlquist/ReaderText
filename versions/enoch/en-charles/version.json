@@ -1,0 +1,89 @@
+{
+  "key": "en-charles",
+  "collection": "enoch",
+  "name": "R. H. Charles, The Book of Enoch (1912; SPCK 1917)",
+  "short": "Charles",
+  "language": "en",
+  "script": "Latn",
+  "kind": "translation",
+  "license": "Public domain",
+  "numbering": "enoch",
+  "levels": [
+    "book",
+    "chapter",
+    "verse"
+  ],
+  "columns": [
+    "verse",
+    "text"
+  ],
+  "source": "BibleSources/enoch/sources/scrollmapper-1-enoch",
+  "books": {
+    "1EN": "1 Enoch"
+  },
+  "verses": 1062,
+  "coverage": {
+    "books": {
+      "1EN": "all"
+    },
+    "omitted": [],
+    "additional": []
+  },
+  "missing": {
+    "1EN.44.1": "chapter 44 is missing from the Scrollmapper text; supplied from Wikisource when it can be fetched"
+  },
+  "importNotes": [
+    "5:6a split out of 5:5",
+    "5:7c split out of 5:5",
+    "5:6d split out of 5:5",
+    "5:7a split out of 5:5",
+    "39:6a split out of 39:5",
+    "39:7a split out of 39:5",
+    "39:6b split out of 39:5",
+    "39:7b split out of 39:5",
+    "51:5a split out of 51:1",
+    "51:5b split out of 51:4",
+    "89:48b split out of 89:49",
+    "91:14d split out of 91:13",
+    "91:14a split out of 91:13",
+    "97:9d split out of 97:9",
+    "97:9e split out of 97:9",
+    "22:2 Ethiopic and Greek kept side by side",
+    "22:5 Ethiopic and Greek kept side by side",
+    "22:6 Ethiopic and Greek kept side by side",
+    "22:8 Ethiopic and Greek kept side by side",
+    "22:9 Ethiopic and Greek kept side by side",
+    "22:10 Ethiopic and Greek kept side by side",
+    "22:11 Ethiopic and Greek kept side by side",
+    "22:12 Ethiopic and Greek kept side by side",
+    "22:13 Ethiopic and Greek kept side by side",
+    "22:14 Ethiopic and Greek kept side by side",
+    "27:3 Ethiopic and Greek kept side by side",
+    "32:1 Ethiopic and Greek kept side by side",
+    "32:3 Ethiopic and Greek kept side by side",
+    "89:48 Ethiopic and Greek kept side by side",
+    "97:9 Ethiopic and Greek kept side by side",
+    "106:1 Ethiopic and Greek kept side by side",
+    "8:3 split out of 8:2",
+    "8:4 split out of 8:3",
+    "10:7 split out of 10:6",
+    "10:14 split out of 10:13",
+    "10:16 split out of 10:15",
+    "10:22 split out of 10:21",
+    "14:10 split out of 14:9",
+    "15:12 split out of 15:11",
+    "16:3 split out of 16:2",
+    "18:6 split out of 18:5",
+    "22:4 split out of 22:3",
+    "25:2 split out of 25:1",
+    "25:3 split out of 25:2",
+    "40:10 split out of 40:9",
+    "60:5 split out of 60:4",
+    "60:16 split out of 60:15",
+    "68:5 split out of 68:4",
+    "76:13 split out of 76:12",
+    "85:10 split out of 85:9",
+    "89:77 split out of 89:76",
+    "93:2 split out of 93:1"
+  ]
+}

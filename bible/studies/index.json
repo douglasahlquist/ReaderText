@@ -176,6 +176,22 @@
         "en": "bible/studies/en/early-church-heresies.md"
       },
       "books": []
+    },
+    {
+      "id": "apocrypha-and-canons",
+      "title": "The Apocrypha and the Canons of Scripture",
+      "files": {
+        "en": "bible/studies/en/apocrypha-and-canons.md"
+      },
+      "books": []
+    },
+    {
+      "id": "books-of-enoch",
+      "title": "Books of Enoch — Versions and Numbering",
+      "files": {
+        "en": "bible/studies/en/books-of-enoch.md"
+      },
+      "books": []
     }
   ],
   "books": {

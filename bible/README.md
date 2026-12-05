@@ -13,6 +13,8 @@
 - [General Letters](studies/en/general-letters.md)
 - [Revelation](studies/en/revelation.md)
 - [Early Church Heresies](studies/en/early-church-heresies.md)
+- [The Apocrypha and the Canons of Scripture](studies/en/apocrypha-and-canons.md)
+- [Books of Enoch — Versions and Numbering](studies/en/books-of-enoch.md)
 
 ### 书卷 Books of the Bible
 

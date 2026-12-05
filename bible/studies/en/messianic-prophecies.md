@@ -13,7 +13,7 @@ This study gathers three kinds of Old Testament pointers to Christ:
 2. **Christophanies:** appearances of the pre-incarnate Son of God, usually as "the Angel of the LORD"
 3. **Types:** people, events, and institutions that God shaped to foreshadow Christ and His saving work
 
-Each table lists the **Old Testament passage**, the **New Testament fulfillment** or use, and **early fathers** who pointed it out, limited to the first three centuries.
+Each table lists the **Old Testament passage**, the **New Testament fulfillment** or use, and **early fathers** who pointed it out, limited to the first three centuries. Two appendices follow: how the **Reformers and Protestant traditions** read these prophecies and where they differ, and the **Messiah between the Testaments** in 1 Enoch.
 
 **Why it matters.** Jesus taught that "all the Scriptures" speak of Him ([Luke 24:27](../../passages/luke-24.kjv.md#v27), [44](../../passages/luke-24.kjv.md#v44); [John 5:39](../../passages/john-5.chinese-trad.md#v39), [46](../../passages/john-5.chinese-trad.md#v46)), and Peter says the prophets searched for the time and person to whom the Spirit of Christ pointed ([1 Pet 1:10-11](../../passages/1-peter-1.kjv.md#v10-11)). Paul says all God's promises find their "Yes" in Christ ([2 Cor 1:20](../../passages/2-corinthians-1.kjv.md#v20)). Evangelicals see the Old Testament as a unified story of salvation by grace through faith in the promised Redeemer ([Rom 4](../../passages/romans-4.kjv.md); [Heb 11](../../passages/hebrews-11.kjv.md)), fulfilled in Jesus' death and resurrection ([1 Cor 15:3-4](../../passages/1-corinthians-15.kjv.md#v3-4)).
 
@@ -103,3 +103,38 @@ Each table lists the **Old Testament passage**, the **New Testament fulfillment*
 | Darkness at noon | [Amos 8:9](../../passages/amos-8.wlc.md#v9); [Joel 2:31](../../passages/joel-2.wlc.md#v31) | [Matt 27:45](../../passages/matthew-27.kjv.md#v45); [Mark 15:33](../../passages/mark-15.kjv.md#v33); [Luke 23:44-45](../../passages/luke-23.kjv.md#v44-45) | Tertullian (*Apology* 21); Origen (*Against Celsus* 2.33); Julius Africanus (citing Thallus and Phlegon) |
 | Buried with the rich | [Isa 53:9](../../passages/isaiah-53.wlc.md#v9) | [Matt 27:57-60](../../passages/matthew-27.kjv.md#v57-60) | 1 Clement 16; Justin (*1 Apol.* 51) |
 | The Messiah "cut off" at the end of seventy weeks | [Dan 9:24-27](../../passages/daniel-9.wlc.md#v24-27) | [Mark 1:15](../../passages/mark-1.kjv.md#v15); [Luke 24:46-47](../../passages/luke-24.kjv.md#v46-47) | Tertullian (*Against the Jews* 8); Clement of Alexandria (*Stromata* 1.21); Hippolytus (*Commentary on Daniel* 4); Julius Africanus |
+
+---
+
+## Appendix: Reformers and Protestant Traditions on the Messianic Prophecies
+
+**The Reformers and their heirs**
+
+- **Martin Luther** read the whole Old Testament as a book about Christ: Scripture is to be judged by "what promotes Christ" (*was Christum treibet*, preface to James and Jude, 1522). He called [Gen 3:15](../../passages/genesis-3.wlc.md#v15) the first gospel (*protevangelium*) and wrote *On the Last Words of David* (1543) to show the Trinity and Christ in [2 Sam 23:1-7](../../passages/2-samuel-23.wlc.md#v1-7).
+- **John Calvin** was more cautious. He accepted the prophecies the New Testament itself applies, but often read a text first in its own day and then of Christ (for example [Ps 22](../../passages/psalms-22.chinese-trad.md) and [Hos 11:1](../../passages/hosea-11.wlc.md#v1)). The Lutheran Aegidius Hunnius attacked this in *Calvinus Judaizans* (1593), and the Reformed answered that Calvin's method protected the prophecies from the charge of being read into the text.
+- **Puritan and Reformed typology** was systematized by Patrick Fairbairn, *The Typology of Scripture* (1845–47), who, like this study, held that types are firmest where the New Testament names them.
+- **Ernst Wilhelm Hengstenberg** (Lutheran), *Christology of the Old Testament* (1829–35), defended the messianic reading against the critical scholarship of his day.
+- **Charles Spurgeon** preached Christ from every part of the Old Testament; he is often quoted as saying that a sermon without Christ is like a loaf without flour.
+- **Modern evangelical works** include Walter Kaiser, *The Messiah in the Old Testament* (1995), and popular apologetics such as Josh McDowell's *Evidence That Demands a Verdict* (1972), whose list of fulfilled prophecies is widely used in evangelism.
+
+**Where the Protestant traditions differ**
+
+- **Direct prophecy or typology.** Lutherans and many Reformed writers read texts such as [Gen 3:15](../../passages/genesis-3.wlc.md#v15), [Isa 7:14](../../passages/isaiah-7.wlc.md#v14) and [Ps 2](../../passages/psalms-2.chinese-trad.md); [16](../../passages/psalms-16.chinese-trad.md); [22](../../passages/psalms-22.chinese-trad.md); [110](../../passages/psalms-110.chinese-trad.md) as direct prophecies of Christ. Others, including many modern evangelical scholars, see a first fulfillment in the prophet's own day and a fuller one in Christ ([Isa 7:14](../../passages/isaiah-7.wlc.md#v14) in Ahaz's time and in [Matt 1:23](../../passages/matthew-1.kjv.md#v23)).
+- **The Angel of the LORD.** Luther, Calvin (*Institutes* 1.13.10) and most older Protestants identified him as the pre-incarnate Son, with the fathers. Some modern evangelicals read some appearances as a created angel speaking for God.
+- **The kingdom prophecies.** Covenant theology (Reformed, many Lutherans and Anglicans) reads the promises to David and Israel as fulfilled in Christ and his church, Jew and Gentile ([Acts 15:15-18](../../passages/acts-15.kjv.md#v15-18); [Gal 3:29](../../passages/galatians-3.kjv.md#v29)). Dispensationalists expect a literal future fulfillment to national Israel in a millennial kingdom ([Isa 2](../../passages/isaiah-2.wlc.md); [11](../../passages/isaiah-11.wlc.md); [Ezek 40–48](../../passages/ezekiel-40.wlc.md); [Zech 14](../../passages/zechariah-14.wlc.md)). Historic premillennialists stand between them.
+- **Jewish objections.** Protestants have answered Jewish readings of [Isa 53](../../passages/isaiah-53.wlc.md) (the servant as Israel) and [Isa 7:14](../../passages/isaiah-7.wlc.md#v14) (*almah* as "young woman") in different ways: older Protestants stressed proof from fulfilled prophecy; many today stress the servant as the true Israel, one person who does what the nation could not ([Isa 49:3-6](../../passages/isaiah-49.wlc.md#v3-6)).
+- **Lutheran emphases.** Lutherans read the prophecies as promise and the Gospels as fulfillment, the same Word of grace in both Testaments: the patriarchs were saved by faith in the promised Seed, as we are by faith in the Christ who came ([Gen 15:6](../../passages/genesis-15.wlc.md#v6); [John 8:56](../../passages/john-8.chinese-trad.md#v56); [Rom 4](../../passages/romans-4.kjv.md)).
+
+**Works to explore.** Luther, *On the Last Words of David* (Luther's Works, vol. 15); Calvin, *Commentary on the Psalms*; Fairbairn, *The Typology of Scripture*; Hengstenberg, *Christology of the Old Testament*; Kaiser, *The Messiah in the Old Testament*.
+
+---
+
+## Appendix: The Messiah between the Testaments — 1 Enoch
+
+The Books of Enoch are not Scripture for Protestants, Roman Catholics or the Eastern Orthodox; 1 Enoch is in the Bible of the Ethiopian Orthodox Tewahedo Church. They show how some Jews spoke of a coming deliverer between the Testaments, and they are now in the library (Books of Enoch: Charles's English, Ge'ez texts, and 2 Enoch).
+
+- **Jude quotes it.** [Jude 14-15](../../passages/jude-1.kjv.md#v14-15) quotes 1 Enoch 1:9: "Behold, the Lord comes with ten thousands of his holy ones, to execute judgment on all." Jude applies it to the Lord Jesus' return.
+- **The Son of Man in the Parables (1 Enoch 37–71).** A heavenly "Son of Man" (46:1-4), also called the Elect One and "his Anointed" (48:10; 52:4), is named before creation (48:2-3), sits on the throne of glory and judges kings and the mighty (62:2-9). This is the background to Jesus' own title from [Dan 7:13-14](../../passages/daniel-7.wlc.md#v13-14) ([Mark 14:62](../../passages/mark-14.kjv.md#v62); [Matt 25:31](../../passages/matthew-25.kjv.md#v31)).
+- **Dating.** The Parables are the one section of 1 Enoch not found among the Dead Sea Scrolls, and their date is debated (first century BC to late first century AD). If they are earlier than the Gospels, they show that Jews already looked for a pre-existent heavenly Messiah; if later, they may reflect the same Daniel tradition independently.
+- **The fathers.** The *Epistle of Barnabas* (4.3; 16.5) quotes Enoch as Scripture, and Tertullian defended it (*On the Apparel of Women* 1.3), but Augustine (*City of God* 15.23) and Jerome set it aside, and it fell out of use outside Ethiopia.
+- **Protestant readings.** Protestants agree that Jude quoting 1 Enoch does not make the whole book Scripture, as Paul quoting Greek poets ([Acts 17:28](../../passages/acts-17.kjv.md#v28); [Titus 1:12](../../passages/titus-1.kjv.md#v12)) does not make them Scripture; Jude affirms the truth of the saying he quotes.
