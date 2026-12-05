@@ -1260,22 +1260,30 @@
     {
       "collection": "enoch",
       "key": "en-charles",
-      "legacyIDs": []
+      "legacyIDs": [
+        "en-charles"
+      ]
     },
     {
       "collection": "enoch",
       "key": "en-morfill",
-      "legacyIDs": []
+      "legacyIDs": [
+        "en-morfill"
+      ]
     },
     {
       "collection": "enoch",
       "key": "gez-eotc",
-      "legacyIDs": []
+      "legacyIDs": [
+        "gez-eotc"
+      ]
     },
     {
       "collection": "enoch",
       "key": "gez-dillmann",
-      "legacyIDs": []
+      "legacyIDs": [
+        "gez-dillmann"
+      ]
     }
   ]
 }

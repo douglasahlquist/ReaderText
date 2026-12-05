@@ -357,6 +357,58 @@
       "title": "American King James Version (AKJV)",
       "license": "Public domain",
       "source": "github"
+    },
+    {
+      "id": "en-charles",
+      "short": "Charles",
+      "kind": "translation",
+      "language": "en",
+      "title": "1 Enoch — R. H. Charles (1912; SPCK 1917)",
+      "license": "Public domain",
+      "labels": [
+        "en-charles"
+      ],
+      "source": "github",
+      "group": "noncanonical"
+    },
+    {
+      "id": "en-morfill",
+      "short": "Morfill",
+      "kind": "translation",
+      "language": "en",
+      "title": "2 Enoch — Morfill & Charles, The Book of the Secrets of Enoch (1896)",
+      "license": "Public domain",
+      "labels": [
+        "en-morfill"
+      ],
+      "source": "github",
+      "group": "noncanonical"
+    },
+    {
+      "id": "gez-eotc",
+      "short": "Ge'ez (EOTC)",
+      "kind": "original",
+      "language": "gez",
+      "title": "1 Enoch — Ge'ez, Ethiopian Orthodox printed Bible (Beta maṣāḥǝft)",
+      "license": "CC BY-SA 4.0 (digital edition)",
+      "labels": [
+        "gez-eotc"
+      ],
+      "source": "github",
+      "group": "noncanonical"
+    },
+    {
+      "id": "gez-dillmann",
+      "short": "Ge'ez (Dillmann)",
+      "kind": "original",
+      "language": "gez",
+      "title": "1 Enoch — Ge'ez, Dillmann 1851 (Jerabek / HaCohen)",
+      "license": "Free to use; may not be sold",
+      "labels": [
+        "gez-dillmann"
+      ],
+      "source": "github",
+      "group": "noncanonical"
     }
   ]
 }
