@@ -16,44 +16,44 @@
 - [The Apocrypha and the Canons of Scripture](studies/en/apocrypha-and-canons.md)
 - [Books of Enoch — Versions and Numbering](studies/en/books-of-enoch.md)
 
-### 书卷 Books of the Bible
+#### 书卷 Books of the Bible
 
-#### English
+##### English
 
 - [Old Testament](books/en-ot.md)
 - [New Testament](books/en-nt.md)
 
-#### 中文 Chinese
+##### 中文 Chinese
 
 - [旧约 Old Testament](01-jiu-yue-shu-juan.md)
 - [新约 New Testament](02-xin-yue-shu-juan.md)
 
-#### 한국어 Korean
+##### 한국어 Korean
 
 - [구약 성경 · Old Testament](books/ko-ot.md)
 - [신약 성경 · New Testament](books/ko-nt.md)
 
-#### Tiếng Việt Vietnamese
+##### Tiếng Việt Vietnamese
 
 - [Cựu Ước · Old Testament](books/vi-ot.md)
 - [Tân Ước · New Testament](books/vi-nt.md)
 
-#### ภาษาไทย Thai
+##### ภาษาไทย Thai
 
 - [พันธสัญญาเดิม · Old Testament](books/th-ot.md)
 - [พันธสัญญาใหม่ · New Testament](books/th-nt.md)
 
-#### Français French
+##### Français French
 
 - [Ancien Testament · Old Testament](books/fr-ot.md)
 - [Nouveau Testament · New Testament](books/fr-nt.md)
 
-#### Deutsch German
+##### Deutsch German
 
 - [Altes Testament · Old Testament](books/de-ot.md)
 - [Neues Testament · New Testament](books/de-nt.md)
 
-#### Naskapi
+##### Naskapi
 
 - [Old Testament](books/nsk-ot.md)
 - [New Testament](books/nsk-nt.md)
