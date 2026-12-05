@@ -4,6 +4,8 @@
 
 > **Vietnamese (1934)** · 和合本 (Chinese Union Version, 1919), simplified and traditional · Vietnamese (1934)
 
+> Study notes: [Romans — Pauline Letters](../studies/en/pauline-letters.md#romans)
+
 ## 第1–5节 | Dì 1–5 jié | Verses 1–5
 
 <!-- reader: table=verses -->

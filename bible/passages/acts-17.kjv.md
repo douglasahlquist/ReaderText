@@ -4,6 +4,8 @@
 
 > **KJV** · 和合本 (Chinese Union Version, 1919), simplified and traditional · SBL Greek New Testament (SBLGNT) · King James Version (KJV, 1769) · 개역한글 (Korean Revised Version, 1961) · Vietnamese (1934) · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · Martin (1744) · Luther (1912) · Naskapi Bible (Naskapi Development Corporation)
 
+> Study notes: [Acts — Gospels & Acts](../studies/en/gospels-acts.md#acts)
+
 ## 第1–14节 | Dì 1–14 jié | Verses 1–14
 
 <!-- reader: table=verses -->

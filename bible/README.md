@@ -8,8 +8,11 @@
 - [Minor Prophets](studies/en/minor-prophets.md)
 - [Major Prophets](studies/en/major-prophets.md)
 - [Messianic Prophecies](studies/en/messianic-prophecies.md)
-
-<!-- Planned (add to ReaderStudies/studies.json when written): Gospels & Acts, Epistles, Revelation -->
+- [Gospels & Acts](studies/en/gospels-acts.md)
+- [Pauline Letters](studies/en/pauline-letters.md)
+- [General Letters](studies/en/general-letters.md)
+- [Revelation](studies/en/revelation.md)
+- [Early Church Heresies](studies/en/early-church-heresies.md)
 
 ### 书卷 Books of the Bible
 

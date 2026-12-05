@@ -4,6 +4,8 @@
 
 > **KJV** · 和合本 (Chinese Union Version, 1919), simplified and traditional · SBL Greek New Testament (SBLGNT) · King James Version (KJV, 1769) · 개역한글 (Korean Revised Version, 1961) · Vietnamese (1934) · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · Martin (1744) · Luther (1912) · Naskapi Bible (Naskapi Development Corporation)
 
+> Study notes: [2 John — General Letters](../studies/en/general-letters.md#2-john)
+
 ## 第1–12节 | Dì 1–12 jié | Verses 1–12
 
 <!-- reader: table=verses -->

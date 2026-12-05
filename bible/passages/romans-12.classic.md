@@ -4,6 +4,8 @@
 
 > **Classic** · 和合本 (Chinese Union Version, 1919) · Textus Receptus (1550/1894) · King James Version (KJV, 1769)
 
+> Study notes: [Romans — Pauline Letters](../studies/en/pauline-letters.md#romans)
+
 ## 第1–5节 | Dì 1–5 jié | Verses 1–5
 
 <!-- reader: table=verses -->

@@ -1,6 +1,6 @@
 {
   "_about": "Written by ReaderStudies/scripts/build_studies.py. documents: the Study Notes, in order, with each language's file (paths from the library's root). books: the document and anchor that give each book's overview. A reader app shows its own language's file, else the defaultLanguage one.",
-  "built": "2026-12-02",
+  "built": "2026-12-05",
   "defaultLanguage": "en",
   "languages": {
     "en": "English",
@@ -109,20 +109,23 @@
     {
       "id": "gospels-acts",
       "title": "Gospels & Acts",
-      "files": {},
+      "files": {
+        "en": "bible/studies/en/gospels-acts.md"
+      },
       "books": [
         "MAT",
         "MRK",
         "LUK",
         "JHN",
         "ACT"
-      ],
-      "planned": true
+      ]
     },
     {
-      "id": "epistles",
-      "title": "Epistles",
-      "files": {},
+      "id": "pauline-letters",
+      "title": "Pauline Letters",
+      "files": {
+        "en": "bible/studies/en/pauline-letters.md"
+      },
       "books": [
         "ROM",
         "1CO",
@@ -136,7 +139,16 @@
         "1TI",
         "2TI",
         "TIT",
-        "PHM",
+        "PHM"
+      ]
+    },
+    {
+      "id": "general-letters",
+      "title": "General Letters",
+      "files": {
+        "en": "bible/studies/en/general-letters.md"
+      },
+      "books": [
         "HEB",
         "JAS",
         "1PE",
@@ -145,17 +157,25 @@
         "2JN",
         "3JN",
         "JUD"
-      ],
-      "planned": true
+      ]
     },
     {
       "id": "revelation",
       "title": "Revelation",
-      "files": {},
+      "files": {
+        "en": "bible/studies/en/revelation.md"
+      },
       "books": [
         "REV"
-      ],
-      "planned": true
+      ]
+    },
+    {
+      "id": "early-church-heresies",
+      "title": "Early Church Heresies",
+      "files": {
+        "en": "bible/studies/en/early-church-heresies.md"
+      },
+      "books": []
     }
   ],
   "books": {
@@ -314,6 +334,114 @@
     "DAN": {
       "document": "major-prophets",
       "anchor": "daniel"
+    },
+    "MAT": {
+      "document": "gospels-acts",
+      "anchor": "matthew"
+    },
+    "MRK": {
+      "document": "gospels-acts",
+      "anchor": "mark"
+    },
+    "LUK": {
+      "document": "gospels-acts",
+      "anchor": "luke"
+    },
+    "JHN": {
+      "document": "gospels-acts",
+      "anchor": "john"
+    },
+    "ACT": {
+      "document": "gospels-acts",
+      "anchor": "acts"
+    },
+    "ROM": {
+      "document": "pauline-letters",
+      "anchor": "romans"
+    },
+    "1CO": {
+      "document": "pauline-letters",
+      "anchor": "1-corinthians"
+    },
+    "2CO": {
+      "document": "pauline-letters",
+      "anchor": "2-corinthians"
+    },
+    "GAL": {
+      "document": "pauline-letters",
+      "anchor": "galatians"
+    },
+    "EPH": {
+      "document": "pauline-letters",
+      "anchor": "ephesians"
+    },
+    "PHP": {
+      "document": "pauline-letters",
+      "anchor": "philippians"
+    },
+    "COL": {
+      "document": "pauline-letters",
+      "anchor": "colossians"
+    },
+    "1TH": {
+      "document": "pauline-letters",
+      "anchor": "1-thessalonians"
+    },
+    "2TH": {
+      "document": "pauline-letters",
+      "anchor": "2-thessalonians"
+    },
+    "1TI": {
+      "document": "pauline-letters",
+      "anchor": "1-timothy"
+    },
+    "2TI": {
+      "document": "pauline-letters",
+      "anchor": "2-timothy"
+    },
+    "TIT": {
+      "document": "pauline-letters",
+      "anchor": "titus"
+    },
+    "PHM": {
+      "document": "pauline-letters",
+      "anchor": "philemon"
+    },
+    "HEB": {
+      "document": "general-letters",
+      "anchor": "hebrews"
+    },
+    "JAS": {
+      "document": "general-letters",
+      "anchor": "james"
+    },
+    "1PE": {
+      "document": "general-letters",
+      "anchor": "1-peter"
+    },
+    "2PE": {
+      "document": "general-letters",
+      "anchor": "2-peter"
+    },
+    "1JN": {
+      "document": "general-letters",
+      "anchor": "1-john"
+    },
+    "2JN": {
+      "document": "general-letters",
+      "anchor": "2-john"
+    },
+    "3JN": {
+      "document": "general-letters",
+      "anchor": "3-john"
+    },
+    "JUD": {
+      "document": "general-letters",
+      "anchor": "jude"
+    },
+    "REV": {
+      "document": "revelation",
+      "anchor": "revelation"
     }
   },
   "notInLibrary": {

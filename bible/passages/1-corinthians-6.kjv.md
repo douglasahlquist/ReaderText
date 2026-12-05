@@ -4,6 +4,8 @@
 
 > **KJV** · 和合本 (Chinese Union Version, 1919), simplified and traditional · SBL Greek New Testament (SBLGNT) · King James Version (KJV, 1769) · 개역한글 (Korean Revised Version, 1961) · Vietnamese (1934) · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · Martin (1744) · Luther (1912) · Naskapi Bible (Naskapi Development Corporation)
 
+> Study notes: [1 Corinthians — Pauline Letters](../studies/en/pauline-letters.md#1-corinthians)
+
 ## 第1–19节 | Dì 1–19 jié | Verses 1–19
 
 <!-- reader: table=verses -->

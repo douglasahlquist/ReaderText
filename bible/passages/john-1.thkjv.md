@@ -4,6 +4,8 @@
 
 > **ThaiKJV** · 和合本 (Chinese Union Version, 1919), simplified and traditional · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · SBL Greek New Testament (SBLGNT) · World English Bible (WEB)
 
+> Study notes: [John — Gospels & Acts](../studies/en/gospels-acts.md#john)
+
 ## 第1–9节 | Dì 1–9 jié | Verses 1–9
 
 <!-- reader: table=verses -->

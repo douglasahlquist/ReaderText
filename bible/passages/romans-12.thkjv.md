@@ -4,6 +4,8 @@
 
 > **ThaiKJV** · 和合本 (Chinese Union Version, 1919), simplified and traditional · พระคริสตธรรมคัมภีร์ ฉบับ KJV (Thai King James Version) · SBL Greek New Testament (SBLGNT) · World English Bible (WEB)
 
+> Study notes: [Romans — Pauline Letters](../studies/en/pauline-letters.md#romans)
+
 ## 第1–2节 | Dì 1–2 jié | Verses 1–2
 
 <!-- reader: table=verses -->
