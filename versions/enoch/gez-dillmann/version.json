@@ -44,5 +44,11 @@
     "74: 16 of 17 EOTC verse starts found (60% match)",
     "75: 8 of 9 EOTC verse starts found (75% match)",
     "96: 7 of 8 EOTC verse starts found (85% match)"
-  ]
+  ],
+  "pack": {
+    "file": "gez-dillmann.pack",
+    "sha": "185f6334b659ad18",
+    "bytes": 96425,
+    "files": 108
+  }
 }

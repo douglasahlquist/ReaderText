@@ -1,0 +1,20 @@
+# 1 Enoch 40
+
+> Charles: R. H. Charles, The Book of Enoch (1912; SPCK 1917) · Ge'ez (EOTC): Ethiopian Orthodox printed Bible (Beta maṣāḥǝft) · Ge'ez (Dillmann): Dillmann 1851 (Jerabek / HaCohen), verses as in the EOTC
+
+## Verses 1–10
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 1 And after that I saw thousands of thousands and ten thousand times ten thousand, I saw a multitude beyond number and reckoning, who stood before the Lord of Spirits. | ወርኢኩ፡ እምድኅረዝ፡ አእላፈ፡ አእላፋት፡ ወትእልፊተ፡ አእላፋት፡ ወአልቦሙ፡ ኍልቊ፡ ወሐሳብ፡ ለእለ፡ ይቀውሙ፡ ቅድመ፡ እግዚአ፡ መናፍስት። | ወርኢኩ ፡ እምድኅረዝ ፡ አእላፈ ፡ አእላፍት ፡ ወትእልፊተ ፡ ትእልፊት ፡ ወአልቦሙ ፡ ኊልቊ ፡ ወሐሳብ ፡ እለ ፡ ይቀውሙ ፡ ቅድመ ፡ ስብሐተ ፡ እግዚአ ፡ መናፍስት ። |
+| 2 And on the four sides of the Lord of Spirits I saw four presences, different from those that sleep not, and I learnt their names: for the angel that went with me made known to me their names, and showed me all the hidden things. | ወርኢኩ፡ ወበአርባዕቱ፡ ክነፊሁ፡ ለእግዚአ፡ መናፍስት፡ አርባዕተ፡ ገጻት፡ ካልኣተ፡ እምእለ፡ ይቀውሙ፡ ወአስማቲሆሙ፡ አእመርኩ፡ ዘአይድዐኒ፡ መልአክ፡ ዘመጽአ፡ ምስሌየ፡ ወኵሎ፡ ኅቡኣተ፡ አርአየኒ። | ርኢኩ ፡ ወበ፬ክነፊሁ ፡ ለእግዚአ ፡ መናፍስት ፡ ርኢኢኩ ፡ ፬ገጸ ፡ ካልአ ፡ እምእለ ፡ ይቀውሙ ፡ ወአስማቲሆሙ ፡ አእመርኩ ፡ ዘአይድዐኒ ፡ አስማቲሆሙ ፡ መልአክ ፡ ዘመጽአ ፡ ምስሌየ ፡ ወኲሎ ፡ ኅቡኣተ ፡ አርአየኒ ። |
+| 3 And I heard the voices of those four presences as they uttered praises before the Lord of glory. | ወሰማዕኩ፡ ቃሎሙ፡ ለእልክቱ፡ ገጽ፡ አርባዕቱ፡ ገጽ፡ እንዘ፡ ይሴብሑ፡ ቅድመ፡ እግዚአ፡ መናፍስት። | ወሰማዕኩ ፡ ቃሎሙ ፡ ለእልኩ ፡ ፬ገጽ ፡ እንዘ ፡ ይሴብሑ ፡ ቅድመ ፡ እግዚአ ፡ ስብሐት ። |
+| 4 The first voice blesses the Lord of Spirits for ever and ever. | ወቃል፡ ቀዳማዊ፡ ይባርኮ፡ ለእግዚአ፡ መናፍስት፡ ለዓለመ፡ ዓለም። | ቃል ፡ ቀዳማዊ ፡ ይባርኮ ፡ ለእግዚአ ፡ መናፍስት ፡ ለዓለመ ፡ ዓለም ። |
+| 5 And the second voice I heard blessing the Elect One and the elect ones who hang upon the Lord of Spirits. | ወቃለ፡ ካልአ፡ ሰማዕኩ፡ እንዘ፡ ይባርኮ፡ ለኅሩይ፡ ወለኅሩያን፡ እለ፡ ስቁላን፡ ለእግዚአ፡ መናፍስት። | ወቃለ ፡ ካልአ ፡ ሰማዕኩ ፡ እንዘ ፡ ይባርኮ ፡ ለኅሩይ ፡ ወለኅሩያን ፡ እለ ፡ ስቁላን ፡ በእግዚአ ፡ መናፍስት ። |
+| 6 And the third voice I heard pray and intercede for those who dwell on the earth and supplicate in the name of the Lord of Spirits. | ወሣልሰ፡ ቃለ፡ ሰማዕኩ፡ እንዘ፡ ይስእሉ፡ ወይጼልዩ፡ በእንተ፡ እለ፡ የኀድሩ፡ ውስተ፡ የብስ፡ ወያስተበቍዑ፡ በስሙ፡ ለእግዚአ፡ መናፍስት። | ወሣልሰ ፡ ቃለ ፡ ሰማዕኩ ፡ እንዘ ፡ ይስእሉ ፡ ወይጼልዩ ፡ በእንተ ፡ እለ ፡ የኀድሩ ፡ ውስተ ፡ የብስ ፡ ወያስተበቊዑ ፡ በስሙ ፡ ለእግዚአ ፡ መናፍስት ። |
+| 7 And I heard the fourth voice fending off the Satans and forbidding them to come before the Lord of Spirits to accuse them who dwell on the earth. | ወቃለ፡ ራብዐየ፡ ሰማዕኩ፡ እንዘ፡ ይሰድዶሙ፡ ለሰይጣናት፡ ወኢየኀድጎሙ፡ ይባኡ፡ ኀበ፡ እግዚአ፡ መናፍስት፡ ከመ፡ ያስተዋድይዎሙ፡ ለእለ፡ የኀድሩ፡ ዲበ፡ የብስ። | ወቃለ ፡ ራብዐ ፡ ሰማዕኩ ፡ እንዘ ፡ ይሰድዶሙ ፡ ለሰይጣናት ፡ ወኢየኀድጎሙ ፡ ይባኡ ፡ ኀበ ፡ እግዚአ ፡ መናፍስት ፡ ከመ ፡ ያስተዋድይዎሙ ፡ ለእለ ፡ የኀድሩ ፡ ዲበ ፡ የብስ ። |
+| 8 After that I asked the angel of peace who went with me, who showed me everything that is hidden: 'Who are these four presences which I have seen and whose words I have heard and written down?' | ወእምድኅረ፡ ዝ፡ ተስእልክዎ፡ ለመልአከ፡ ሰላም፡ ዘየሐውር፡ ምስሌየ፡ ዘውእቱ፡ አርአየኒ፡ ኵሎ፡ ዘኅቡእ፡ ወእብሎ፡ መኑ፡ ውእቶሙ፡ እሉ፡ አርባዕቱ፡ ገጽ፡ ዘርኢኩ፡ ወእለ፡ ሰማዕኩ፡ ቃሎሙ፡ ወጸሐፍክዎሙ። | ወእምድኅረዝ ፡ ተስእልክዎ ፡ ለመልአከ ፡ ሰላም ፡ ዘየሐውር ፡ ምስሌየ ፡ ዘውእቱ ፡ አርአየኒ ፡ ኲሎ ፡ ዘኅቡእ ፡ ወእቤሎ ፡ መኑ ፡ ውእቶሙ ፡ እሉ ፡ ፬ገጽ ፡ ዘርኢኩ ፡ ወእለ ፡ ሰማዕኩ ፡ ቃሎሙ ፡ ወጸሐፍክዎሙ ። |
+| 9 And he said to me: 'This first is Michael, the merciful and long-suffering: and the second, who is set over all the diseases and all the wounds of the children of men, is Raphael: and the third, who is set over all the powers, is Gabriel: and the fourth, who is set over the repentance unto hope of those who inherit eternal life, is named Phanuel.' | ወይቤለኒ፡ ዝ፡ ቃል፡ ቀዳማዊ፡ ውእቱ፡ መሓሪ፡ ወርሑቀ፡ መዓት፡ ቅዱስ፡ ሚካኤል፡ ወካልእ፡ ዘዲበ፡ ኵሉ፡ ሕማም፡ ወዲበ፡ ኵሉ፡ ቍስል፡ ዘውሉደ፡ ሰብእ፡ ውእቱ፡ ሩፋኤል፡ ወሣልስ፡ ዘዲበ፡ ኵሉ፡ ኀይል፡ ውእቱ፡ ቅዱስ፡ ገብርኤል፡ ወራብዕ፡ ዘዲበ፡ ንስሓ፡ ለተስፋ፡ እለ፡ ይወርሱ፡ ሕይወተ፡ ዘለዓለም፡ ውእቱ፡ ፋኑኤል። | ወይቤለኒ ፡ ዝቀዳማዊ ፡ ውእቱ ፡ መሐሪ ፡ ወርኁቀ ፡ መዓት ፡ ቅዱስ ፡ ሚካኤል ፤ ወካልእ ፡ ዘዲበ ፡ ኲሉ ፡ ሕማም ፡ ወዲበ ፡ ኲሉ ፡ ቊስል ፡ ዘውሉደ ፡ ሰብእ ፡ ውእቱ ፡ ሩፋኤል ፤ ወሣልስ ፡ ዘዲበ ፡ ኲሉ ፡ ኃይል ፡ ውእቱ ፡ ቅዱስ ፡ ገብርኤል ፤ ወራብዕ ፡ ዘዲበ ፡ ንስሓ ፡ ወለተስፋ ፡ እለ ፡ ይወርሱ ፡ ሕይወተ ፡ ዘለዓለም ፡ ውእቱ ፡ ፋኑኤል ። |
+| 10 And these are the four angels of the Lord of Spirits and the four voices I heard in those days. | ወእሉ፡ አርባዕቱ፡ መላእክቲሁ፡ ለእግዚአብሔር፡ ልዑል፡ ወአርባዕተ፡ ቃለ፡ ሰማዕኩ፡ በውእቶን፡ መዋዕል። | ወእሉ ፡ ፬መላእክቲሁ ፡ ለእግዚአብሔር ፡ ልዑል ፡ ወ፬ቃለ ፡ ሰማዕኩ ፡ በውእቶን ፡ መዋዕል ። |
+

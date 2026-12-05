@@ -63,3 +63,7 @@ when the title changes. Under the heading: the section's index file, then one li
 ## other-topics · 其他 Other Topics
 - index: [other_topics/README.md](other_topics/README.md)
 - Word lists and readings by subject: food, travel, legal, dating and more.
+
+## enoch · Books of Enoch
+- index: [enoch/README.md](enoch/README.md)
+- 1 Enoch in Charles's English with two Ge'ez texts, and 2 Enoch (Morfill): outside the Bible's canon and kept apart from it.

@@ -1,0 +1,18 @@
+# 1 Enoch 56
+
+> Charles: R. H. Charles, The Book of Enoch (1912; SPCK 1917) · Ge'ez (EOTC): Ethiopian Orthodox printed Bible (Beta maṣāḥǝft) · Ge'ez (Dillmann): Dillmann 1851 (Jerabek / HaCohen), verses as in the EOTC
+
+## Verses 1–8
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 1 And I saw there the hosts of the angels of punishment going, and they held scourges and chains of iron and bronze. | ወርኢኩ፡ በህየ፡ ትዕይንተ፡ መላእክት፡ ዘመቅሠፍት፡ እንዘ፡ የሐውሩ፡ ወእኁዛን፡ መሣግረ፡ ኀጺን፡ ወብርት። | ወርኢኩ ፡ በህየ ፡ ትዕይንተ ፡ መላእክት ፡ ዘመቅሠፍት ፡ እንዘ ፡ የሐውሩ ፡ ወእኁዛን ፡ መሣግረ ፡ ኀፂን ፡ ወብርት ። |
+| 2 And I asked the angel of peace who went with me, saying: 'To whom are these who hold the scourges going?' | ወተስእልክዎ፡ ለመልአከ፡ ሰላም፡ ዘየሐውር፡ ምስሌየ፡ እንዘ፡ እብል፡ ለመኑ፡ የሐውሩ፡ እለ፡ ይእኅዙ። | ወተስእልክዎ ፡ ለመልአከ ፡ ሰላም ፡ ዘየሐውር ፡ ምስሌየ ፡ እንዘ ፡ እብል ፡ ለመኑ ፡ የሐውፉ ፡ እለ ፡ ይእኅዙ ። |
+| 3 And he said unto me: 'To their elect and beloved ones, that they may be cast into the chasm of the abyss of the valley. | ወይቤለኒ፡ አሐዱ፡ አሐዱ፡ ለኅሩያነ፡ ዚኣሆሙ፡ ወለፍቁራነ፡ ዚኣሆሙ፡ ከመ፡ ይትወደዩ፡ ውስተ፡ ንቅዐተ፡ ማዕምቅ፡ ዘቈላ። | ወይቤለኒ ፡ ፩፩ ፡ ለኅሩያነ ፡ ዚአሆሙ ፡ ወለፍቁራነ ፡ ዚአሆሙ ፡ ከመ ፡ ይትወደዩ ፡ ውስተ ፡ ንቅዐተ ፡ ማዕምቅት ፡ ዘቈላ ። |
+| 4 And then that valley shall be filled with their elect and beloved, And the days of their lives shall be at an end, And the days of their leading astray shall not thenceforward be reckoned. | ወአሜሃ፡ ይመልእ፡ ውእቱ፡ ቈላ፡ እምነ፡ ኅሩያን፡ ወፍቁራነ፡ ዚኣሆሙ፡ ወይትዌዳእ፡ ዕለተ፡ ሕይወቶሙ፡ ወዕለተ፡ ስሕተቶሙ፡ እምይእዜ፡ ኢይትኌለቍ። | ወአሜሃ ፡ ይመልእ ፡ ውእቱ ፡ ቈላ ፡ እምነ ፡ ኅሩያን ፡ ወፍቁራነ ፡ ዚአሆሙ ፡ ወይትዌዳዕ ፡ ዕለተ ፡ ሕይወቶሙ ፡ ወዕለተ ፡ ስሕተቶሙ ፡ እምይእዜ ፡ ኢይትኌለቊ ። |
+| 5 And in those days the angels shall return And hurl themselves to the east upon the Parthians and Medes: They shall stir up the kings, so that a spirit of unrest shall come upon them, And they shall rouse them from their thrones, That they may break forth as lions from their lairs, And as hungry wolves among their flocks. | ወበእማንቱ፡ መዋዕል፡ ይትጋብኡ፡ መላእክት፡ ወይወድዩ፡ አርእስቲሆሙ፡ ለምሥራቅ፡ ለኀበ፡ ሰብአ፡ ጳርቴ፡ ወሜድ፡ ወየሐውስዎሙ፡ ለነገሥት፡ ወይበውእ፡ ላዕሌሆሙ፡ መንፈሰ፡ ሀውክ፡ ወየሀውክዎሙ፡ እመናብርቲሆሙ፡ ወይወፅኡ፡ ከመ፡ አናብስት፡ እምስካባቲሆሙ፡ ወከመ፡ አዝእብት፡ ርኁባን፡ ማእከለ፡ መርዔተ፡ ዚኣሆሙ። | ወበእማንቱ ፡ መዋዕል ፡ ይትጋብኡ ፡ መላእክት ፡ ወይወድዩ ፡ አርእስቲሆሙ ፡ ለምሥራቅ ፡ ለኀበ ፡ ሰብአ ፡ ጳርቴ ፡ ወሜድ ፡ የሐውስዎሙ ፡ ለነገሥት ፡ ወይበውእ ፡ ላዕሌሆሙ ፡ መንፈሰ ፡ ሀውክ ፡ ወየሀውክዎሙ ፡ እመናብርቲሆሙ ፡ ወይወፅኡ ፡ ከመ ፡ አናብስት ፡ እምስካባቲሆሙ ፡ ወከመ ፡ አዝእብት ፡ ርኁባን ፡ ማእከለ ፡ መርዔተ ፡ ዚአሆሙ ። |
+| 6 And they shall go up and tread under foot the land of His elect ones, And the land of His elect ones shall be before them a threshing-floor and a highway: | ወየዐርጉ፡ ወይከይድዋ፡ ለምድር፡ ኅሩያነ፡ ዚኣሁ፡ ወትከውን፡ ምድረ፡ ኅሩያነ፡ ዚኣሁ፡ በቅድሜሆሙ፡ ምክያደ፡ ወአሠረ። | ወየዐርጉ ፡ ወይከይድዎ ፡ ለምድረ ፡ ኅሩያነ ፡ ዚአሆሙ ፡ ወትከውን ፡ ምድረ ፡ ኅሩያነ ፡ ዚአሁ ፡ በቅድሜሆሙ ፡ ምክያደ ፡ ወአሰረ ። |
+| 7 But the city of my righteous shall be a hindrance to their horses. And they shall begin to fight among themselves, And their right hand shall be strong against themselves, And a man shall not know his brother, Nor a son his father or his mother, Till there be no number of the corpses through their slaughter, And their punishment be not in vain. | ወሀገረ፡ ጻድቃነ፡ ዚኣየ፡ ይከውን፡ ማዕቅፈ፡ ለአፍራሲሆሙ፡ ወያነሥኡ፡ ቀትለ፡ በበይናቲሆሙ፡ ወትጸንዕ፡ የማኖሙ፡ ዲቤሆሙ፡ ወኢየአምሮ፡ ብእሲ፡ ለካልኡ፡ ወለእኁሁ፡ ወኢ፡ ወልድ፡ ለአቡሁ፡ ወለእሙ፡ እስከ፡ ይከውን፡ ኍልቈ፡ አብድንቲሆሙ፡ እሞቶሙ፡ ወእመቅሠፍቶሙ፡ ወኢይከውን፡ በከ። | ወሀገረ ፡ ጻድቃነ ፡ ዚአየ ፡ ይከውን ፡ ማዕቅፈ ፡ ለአፍራሲሆሙ ፡ ወያነሥኡ ፡ በበይናቲሆሙ ፡ ቀትለ ፡ ወትጸንዕ ፡ የማኖሙ ፡ ዲቤሆሙ ፡ ወኢያአምሮ ፡ ብእሲ ፡ ለካልኡ ፡ ወለእኁሁ ፡ ወኢወልድ ፡ ለአቡሁ ፡ ወለእሙ ፡ እስከ ፡ ይከውን ፡ ኊልቈ ፡ አብድንት ፡ እሞቶሙ ፡ ወመቅሠፍቶሙ ፡ ወኢይከውን ፡ በከ ። |
+| 8 In those days Sheol shall open its jaws, And they shall be swallowed up therein And their destruction shall be at an end; Sheol shall devour the sinners in the presence of the elect.' | ወበእማንቱ፡ መዋዕል፡ ትፈትሕ፡ አፉሃ፡ ሲኦል፡ ወይሠጠሙ፡ ውስቴታ፡ ወሀጕሎሙ፡ ሲኦል፡ ትውኅጦሙ፡ ለኃጥኣን፡ እምቅድመ፡ ገጸ፡ ኅሩያን። | ወበእማንቱ ፡ መዋዕል ፡ ትፈትሕ ፡ አፉሃ ፡ ሲኦ ፡ ል ፡ ወይሠጠሙ ፡ ውስቴታ ፡ ወሐጒሎሙ ፡ ሲኦል ፡ ትውኅጦሙ ፡ ለኃጥኣን ፡ እምገጸ ፡ ኅሩያን ። |
+

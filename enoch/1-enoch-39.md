@@ -1,0 +1,30 @@
+# 1 Enoch 39
+
+> Charles: R. H. Charles, The Book of Enoch (1912; SPCK 1917) · Ge'ez (EOTC): Ethiopian Orthodox printed Bible (Beta maṣāḥǝft) · Ge'ez (Dillmann): Dillmann 1851 (Jerabek / HaCohen), verses as in the EOTC
+
+## Verses 1–10
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 1 And it shall come to pass in those days that elect and holy children will descend from the high heaven, and their seed will become one with the children of men. | ወይከውን፡ በዝንቱ፡ መዋዕል፡ ይወርዱ፡ ደቂቅ፡ ኅሩያን፡ ወቅዱሳን፡ እምልዑላን፡ ሰማያት፡ ወአሐደ፡ ይከውን፡ ዘርዖሙ፡ ምስለ፡ ውሉደ፡ ሰብእ። | ወይከውን ፡ በዝንቱ ፡ መዋዕል ፡ ይወርዱ ፡ ደቂቅ ፡ ኅሩያን ፡ ወቅዱሳን ፡ እምልዑላን ፡ ሰማያት ፡ ወ፩ ፡ ይከውን ፡ ዘርኦሙ ፡ ምስለ ፡ ውሉደ ፡ ሰብእ ። |
+| 2 And in those days Enoch received books of zeal and wrath, and books of disquiet and expulsion. And mercy shall not be accorded to them, saith the Lord of Spirits. | ወበውእቱ፡ መዋዕል፡ ነሥአ፡ ሄኖክ፡ መጻሕፍተ፡ ቅንአት፡ ወመዓት፡ ወመጻሕፍተ፡ ጕጕአ፡ ወሀውክ፡ ወምሕረት፡ ኢይከውን፡ ላዕሌሆሙ፡ ይቤ፡ እግዚአ፡ መናፍስት። | በውእቱ ፡ መዋዕል ፡ ነሥአ ፡ ሄኖክ ፡ መጻሕፍተ ፡ ቅንዐት ፡ ወመዐት ፡ ወመጻሕፍተ ፡ ጒጒዓ ፡ ወሀውክ ፡ ወምሕረት ፡ ኢይከውን ፡ ላዕሌሆሙ ፡ ይቤ ፡ እግዚአ ፡ መናፍስት ። |
+| 3 And in those days a whirlwind carried me off from the earth, And set me down at the end of the heavens. | ወበውእቱ፡ ጊዜ፡ መሠጠኒ፡ ደመና፡ ወዐውሎ፡ ነፋስ፡ እምነ፡ ገጻ፡ ለምድር፡ ወአንበረኒ፡ ውስተ፡ ጽንፈ፡ ሰማያት። | ወበውእቱ ፡ ጊዜ ፡ መሠጠኒ ፡ ደመና ፡ ወዐውሎ ፡ ነፋስ ፡ እምገጻ ፡ ለምድር ፡ ወአንበረኒ ፡ ውስተ ፡ ጽንፈ ፡ ሰማያት ። |
+| 4 And there I saw another vision, the dwelling-places of the holy, And the resting-places of the righteous. | ወበህየ፡ ርኢኩ፡ ካልአ፡ ራእየ፡ ማኅደሪሆሙ፡ ለጻድቃን፡ ወምስካባቲሆሙ፡ ለቅዱሳን። | ወበህየ ፡ ርኢኩ ፡ ራእየ ፡ ካልአ ፡ ማኅደሪሆሙ ፡ ለጻድቃን ፡ ወምስካባቲሆሙ ፡ ለቅዱሳን ። |
+| 5 Here mine eyes saw their dwellings with His righteous angels, And their resting-places with the holy. And they petitioned and interceded and prayed for the children of men, And righteousness flowed before them as water, And mercy like dew upon the earth: Thus it is amongst them for ever and ever. | ወበህየ፡ ርእያ፡ አዕይንትየ፡ ማኅደሪሆሙ፡ ምስለ፡ መላእክት፡ ወምስካባቲሆሙ፡ ምስለ፡ ቅዱሳን፡ ወይስእሉ፡ ወያስተበቍዑ፡ ወይጼልዩ፡ በእንተ፡ ውሉደ፡ ሰብእ፡ ወጽድቅ፡ ከመ፡ ማይ፡ ይውሕዝ፡ በቅድሜሆሙ፡ ወምሕረት፡ ከመ፡ ጠል፡ ውስተ፡ ምድር፡ ከመ፡ ዝ፡ ውእቱ፡ ማእከሎሙ፡ ለዓለመ፡ ዓለም። | በህየ ፡ ርእያ ፡ አዕይንትየ ፡ ማኅደሪሆሙ ፡ ምስለ ፡ መላእክት ፡ ወምስካባቲሆሙ ፡ ምስለ ፡ ቅዱሳን ፡ ወይስእሉ ፡ ወያስተበቊዑ ፡ ወይጼልዩ ፡ በእንተ ፡ ውሉደ ፡ ሰብእ ፡ ወጽድቅ ፡ ከመ ፡ ማይ ፡ ይውሕዝ ፡ በቅድሜሆሙ ፡ ወምሕረት ፡ ከመ ፡ ጠል ፡ ውስተ ፡ ምድር ፤ ከመዝ ፡ ውእቱ ፡ ማእከሎሙ ፡ ለዓለመ ፡ ዓለም ። |
+| 6 (6a) And in that place mine eyes saw the Elect One of righteousness and of faith, (6b) And righteousness shall prevail in his days, And the righteous and elect shall be without number before Him for ever and ever. | ወበውእቱ፡ መዋዕል፡ ርእያ፡ አዕይንትየ፡ መካነ፡ ኅሩያን፡ ዘጽድቅ፡ ወዘሃይማኖት፡ ወጽድቅ፡ ይከውን፡ በመዋዕሊሆሙ፡ ለጻድቃን፡ ወኅሩያን፡ ኍልቊ፡ አልቦሙ፡ ቅድሜሁ፡ ለዓለመ፡ ዓለም። | ወበውእቱ ፡ መዋዕል ፡ ርእያ ፡ አዕይንትየ ፡ መካነ ፡ ኅሩያን ፡ ዘጽድቅ ፡ ወዘሃይማኖት ፡ ወጽድቅ ፡ ይከውን ፡ በመዋዕሊሆሙ ፡ ወጻድቃን ፡ ወኅሩያን ፡ ኊልቊ ፡ አልቦሙ ፡ ቅድሜሁ ፡ ለዓለመ ፡ ዓለም ። |
+| 7 (7a) And I saw his dwelling-place under the wings of the Lord of Spirits. (7b) And all the righteous and elect before Him shall be strong as fiery lights, And their mouth shall be full of blessing, And their lips extol the name of the Lord of Spirits, And righteousness before Him shall never fail, And uprightness shall never fail before Him. | ወርኢኩ፡ ማኅደሮሙ፡ መትሕተ፡ አክናፈ፡ እግዚአ፡ መናፍስት፡ ወኵሎሙ፡ ጻድቃን፡ ወኅሩያን፡ በቅድሜሁ፡ ይትለሐዩ፡ ከመ፡ ብርሃነ፡ እሳት፡ ወአፉሆሙ፡ ይመልእ፡ በረከተ፡ ወከናፍሪሆሙ፡ ይሴብሕ፡ ስሞ፡ ለእግዚአ፡ መናፍስት፡ ወጽድቅ፡ ቅድሜሁ፡ ኢየኀልቅ፡ ወርትዕ፡ ቅድሜሁ፡ ኢየኀልቅ። | ወርኢኩ ፡ ማኅደሪሆሙ ፡ መትሕተ ፡ አክናፈ ፡ እግዚአ ፡ መናፍስት ፡ ወኲሎሙ ፡ ጻድቃን ፡ ወኅሩያን ፡ በቅድሜሁ ፡ ይትለሐዩ ፡ ከመ ፡ ብርሃነ ፡ እሳት ፡ ወአፉሆሙ ፡ ይመልእ ፡ በረከተ ፡ ወከናፍሪሆሙ ፡ ይሴብሑ ፡ ስሞ ፡ ለእግዚአ ፡ መናፍስት ፡ ወጽድቅ ፡ ቅድሜሁ ፡ ኢየኀልቅ ። |
+| 8 There I wished to dwell, And my spirit longed for that dwelling-place: And there heretofore hath been my portion, For so has it been established concerning me before the Lord of Spirits. | ወበህየ፡ ፈቀድኩ፡ እኅድር፡ ወፈተወቶ፡ ነፍስየ፡ ለውእቱ፡ ማኅደር፡ በህየ፡ ኮነ፡ ክፍልየ፡ ቅድመ፡ እስመ፡ ከመ፡ ዝ፡ ጸንዐ፡ በእንቲኣየ፡ በቅድመ፡ እግዚአ፡ መናፍስት። | ህየ ፡ ፈቀድኩ ፡ እኅድር ፡ ወፈተወቶ ፡ ነፍስየ ፡ ለውእቱ ፡ ማኅደር ፡ በህየ ፡ ኮነ ፡ ክፍልየ ፡ ቅድመ ፡ እስመ ፡ ከመዝ ፡ ጸንዐ ፡ በእንቲአየ ፡ በቅድመ ፡ እግዚአ ፡ መናፍስት ። |
+| 9 In those days I praised and extolled the name of the Lord of Spirits with blessings and praises, because He hath destined me for blessing and glory according to the good pleasure of the Lord of Spirits. | ወበውእቶን፡ መዋዕል፡ ሰባሕኩ፡ ወአልዐልኩ፡ ስሞ፡ ለእግዚአ፡ መናፍስት፡ በረከተ፡ ወስብሐተ፡ ወሀብኩ፡ እስመ፡ ውእቱ፡ አጽንዐኒ፡ በበረከት፡ ወስብሐት፡ በከመ፡ ፈቃዱ፡ ለእግዚአ፡ መናፍስት። | ወበውእቶን ፡ መዋዕል ፡ ሰባሕኩ ፡ ወአልዓልኩ ፡ ስሞ ፡ ለእግዚአ ፡ መናፍስት ፡ በረከተ ፡ ወስብሐተ ፡ እስመ ፡ ውእቱ ፡ አጽንዐኒ ፡ በበረከት ፡ ወስብሐት ፡ በከመ ፡ ፈቃዱ ፡ ለእግዚአ ፡ መናፍስት ። |
+| 10 For a long time my eyes regarded that place, and I blessed Him and praised Him, saying: 'Blessed is He, and may He be blessed from the beginning and for evermore. | ወጕንዱየ፡ ርእያ፡ አዕይንትየ፡ በውእቱ፡ መካን፡ ወባረክዎ፡ ወሰባሕክዎ፡ እንዘ፡ እብል፡ ቡሩክ፡ ውእቱ፡ ወይትባረክ፡ እምቅድመ፡ ዓለም፡ ወእስከ፡ ለዓለም። | ወጒንዱየ ፡ ርእያ ፡ አዕይንትየ ፡ በውእቱ ፡ መካን ፡ ወባረክዎ ፡ እንዘ ፡ እብል ፡ ቡሩክ ፡ ውእቱ ፡ ወይትባረክ ፡ እምቅድም ፡ ወእስከ ፡ ለዓለም ። |
+
+## Verses 11–14
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 11 And before Him there is no ceasing. He knows before the world was created what is for ever and what will be from generation unto generation. | ወበቅድሜሁ፡ አልቦ፡ ማኅለቅት፡ ውእቱ፡ የአምር፡ ዘእንበለ፡ ይትፈጠር፡ ዓለም፡ ምንት፡ ውእቱ፡ ዓለም፡ ወለትውልደ፡ ትውልድ፡ ዘትከውን። | ወበቅድሜሁ ፡ አቦ ፡ ማኅለቅት ፡ ውእቱ ፡ ያአምር ፡ ዘእንበለ ፡ ይትፈጠር ፡ ዓለም ፡ ምንት ፡ ውእቱ ፡ ዓለም ፡ ወለትውልደ ፡ ትውልድ ፡ ዘይከውን ። |
+| 12 Those who sleep not bless Thee: they stand before Thy glory and bless, praise, and extol, saying: "Holy, holy, holy, is the Lord of Spirits: He filleth the earth with spirits."' | ይባርኩከ፡ እለ፡ ኢይነውሙ፡ ወይቀውሙ፡ በቅድመ፡ ስብሐቲከ፡ ወይባርኩ፡ ወይሴብሑ፡ ወያሌዕሉ፡ እንዘ፡ ይብሉ፡ ቅዱስ፡ ቅዱስ፡ ቅዱስ፡ እግዚአ፡ መናፍስት፡ ወይመልእ፡ ምድረ፡ መናፍስተ። | ይባርኩከ ፡ እለ ፡ ኢይነውሙ ፡ ወይቀውሙ ፡ በቅድመ ፡ ስብሐቲከ ፡ ወይባርኩከ ፡ ወይሴብሑ ፡ ወያሌዕሉ ፡ እንዘ ፡ ይብሉ ፡ ቅዱስ ፡ ቅዱስ ፡ ቅዱስ ፡ እግዚአ ፡ መናፍስት ፡ ይመልእ ፡ ምድረ ፡ መንፈሳት ። |
+| 13 And here my eyes saw all those who sleep not: they stand before Him and bless and say: 'Blessed be Thou, and blessed be the name of the Lord for ever and ever.' | ወበህየ፡ ርእያ፡ አዕይንትየ፡ ኵሎ፡ እለ፡ ኢይነውሙ፡ ይቀውሙ፡ ቅድሜሁ፡ ወይባርኩ፡ ወይብሉ፡ ቡሩክ፡ አንተ፡ ወቡሩክ፡ ስሙ፡ ለእግዚአ፡ መናፍስት፡ ለዓለመ፡ ዓለም። | ወበህየ ፡ ርእያ ፡ አዕይንትየ ፡ ኲሎ ፡ እለ ፡ ኢይነውሙ ፡ ይቀውሙ ፡ ቅድሜሁ ፡ ወይባርኩ ፡ ወይብሉ ፡ ቡሩክ ፡ አንተ ፡ ወቡሩክ ፡ ስሙ ፡ ለእግዚእ ፡ ለዓለመ ፡ ዓለም ። |
+| 14 And my face was changed; for I could no longer behold. | ወተወለጠ፡ ገጽየ፡ እስመ፡ ስእንኩ፡ ነጽሮ። | ወተወለጠ ፡ ገጽየ ፡ እስከ ፡ ስእንኩ ፡ ነጽሮ ። |
+

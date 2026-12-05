@@ -21,16 +21,13 @@
   "books": {
     "1EN": "1 Enoch"
   },
-  "verses": 1062,
+  "verses": 1063,
   "coverage": {
     "books": {
       "1EN": "all"
     },
     "omitted": [],
     "additional": []
-  },
-  "missing": {
-    "1EN.44.1": "chapter 44 is missing from the Scrollmapper text; supplied from Wikisource when it can be fetched"
   },
   "importNotes": [
     "5:6a split out of 5:5",
@@ -84,6 +81,13 @@
     "76:13 split out of 76:12",
     "85:10 split out of 85:9",
     "89:77 split out of 89:76",
-    "93:2 split out of 93:1"
-  ]
+    "93:2 split out of 93:1",
+    "44: 1 verse(s) supplied from Wikisource"
+  ],
+  "pack": {
+    "file": "en-charles.pack",
+    "sha": "e7256deec98e9fd5",
+    "bytes": 91001,
+    "files": 108
+  }
 }

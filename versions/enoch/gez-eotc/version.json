@@ -38,5 +38,11 @@
   },
   "importNotes": [
     "the Ethiopian church's own verse numbers, which match Charles except where noted under missing"
-  ]
+  ],
+  "pack": {
+    "file": "gez-eotc.pack",
+    "sha": "02719d431b50a9f8",
+    "bytes": 95299,
+    "files": 108
+  }
 }

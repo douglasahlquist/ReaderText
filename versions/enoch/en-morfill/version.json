@@ -28,5 +28,11 @@
     },
     "omitted": [],
     "additional": []
+  },
+  "pack": {
+    "file": "en-morfill.pack",
+    "sha": "a6aa47562640aaa1",
+    "bytes": 35421,
+    "files": 68
   }
 }

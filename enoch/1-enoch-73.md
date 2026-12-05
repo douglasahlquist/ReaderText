@@ -1,0 +1,18 @@
+# 1 Enoch 73
+
+> Charles: R. H. Charles, The Book of Enoch (1912; SPCK 1917) · Ge'ez (EOTC): Ethiopian Orthodox printed Bible (Beta maṣāḥǝft) · Ge'ez (Dillmann): Dillmann 1851 (Jerabek / HaCohen), verses as in the EOTC
+
+## Verses 1–8
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 1 And after this law I saw another law dealing with the smaller luminary, which is named the Moon. | ወድኅሬሁ፡ ለዝ፡ ትእዛዝ፡ ርኢኩ፡ ካልአ፡ ትእዛዘ፡ ለብርሃን፡ ንኡስ፡ ዘስሙ፡ ወርኅ። | ወድኅሬሁ ፡ ለዝ ፡ ትእዛዝ ፡ ርኢኩ ፡ ካልአ ፡ ትእዛዘ ፡ ለብርሃን ፡ ንኡስ ፡ ዘስሙ ፡ ወርኅ ። |
+| 2 And her circumference is like the circumference of the heaven, and her chariot in which she rides is driven by the wind, and light is given to her in (definite) measure. | ወክበቡ፡ ከመ፡ ክበበ፡ ሰማይ፡ ወሠረገላ፡ ዚኣሁ፡ በኀበ፡ ይጼዐን፡ ነፋሰ፡ ይነፍኅ፡ ወበመስፈርት፡ ይትወሀብ፡ ሎቱ፡ ብርሃን። | ወክበቡ ፡ ከመ ፡ ክበበ ፡ ሰማይ ፡ ወሰረገላ ፡ ዚአሁ ፡ በኀበ ፡ ይጼአን ፡ ነፋስ ፡ ይነፍኅ ፡ ወበመስፈርት ፡ ይትወሀብ ፡ ሎቱ ፡ ብርሃን ። |
+| 3 And her rising and setting change every month: and her days are like the days of the sun, and when her light is uniform (i.e. full) it amounts to the seventh part of the light of the sun. | ወበኵሉ፡ ወርኅ፡ ሙፃኢሁ፡ ወሙባኢሁ፡ ይትዌለጥ፡ ወመዋዕሊሁ፡ ከመ፡ መዋዕለ፡ ፀሓይ፡ ወሶበ፡ ይዔሪ፡ ከዊነ፡ ብርሃኑ፡ ይከውን፡ ብርሃኑ፡ ሳብዐየ፡ እደ፡ እምብርሃነ፡ ፀሓይ። | ወበኲሉ ፡ ወርኅ ፡ ሙጻኢሁ ፡ ወሙባኢሁ ፡ ይትዌለጥ ፡ ወመዋዕሊሁ ፡ ከመ ፡ መዋዕለ ፡ ፀሐይ ፡ ወሶበ ፡ ይኤሪ ፡ ከዊነ ፡ ብርሃኑ ፡ ይከውን ፡ ብርሃኑ ፡ ሳብዓየ ፡ እደ ፡ እምብርሃነ ፡ |
+| 4 And thus she rises. And her first phase in the east comes forth on the thirtieth morning: and on that day she becomes visible, and constitutes for you the first phase of the moon on the thirtieth day together with the sun in the portal where the sun rises. | ወከመ፡ ዝ፡ ይሠርቅ፡ ወርእሱ፡ ዘመንገለ፡ ጽባሕ፡ ይወፅእ፡ ሠላሳ፡ በሠላሳ፡ ጽባሕ፡ ወበይእቲ፡ ዕለት፡ ያስተርኢ፡ ወይከውን፡ ለክሙ፡ ርእሰ፡ ወርኅ፡ ሠላሳ፡ ጽባሐ፡ ምስለ፡ ፀሓይ፡ በኆኅት፡ እንተ፡ ይወፅእ፡ ፀሓይ። | ፀሐይ ፡ ወከመዝ ፡ ይሠርቅ ። ወርእሱ ፡ ዘመንገለ ፡ ጽባሕ ፡ ይወጽእ ፡ በ፴ጽባሕ ፡ ወበይእቲ ፡ ዕለት ፡ ያስተርኢ ፡ ወይከውን ፡ ለክሙ ፡ ርእሰ ፡ ወርኅ ፡ ፴ጽባሐ ፡ ምስለ ፡ ጸሐይ ፡ በኆኅት ፡ እንተ ፡ ይወጽእ ፡ ፀሐይ ። |
+| 5 And the one half of her goes forth by a seventh part, and her whole circumference is empty, without light, with the exception of one-seventh part of it, (and) the fourteenth part of her light. | ወመንፈቁ፡ ርሑቅ፡ ሰብዐቱ፡ እድ፡ አሐዱ፡ ወኵሉ፡ ክበበ፡ ዚኣሁ፡ በክ፡ ዘአልቦቱ፡ ብርሃነ፡ ዘእንበለ፡ ሳብዒት፡ እደ፡ ዚኣሁ፡ እምዐሠርቱ፡ ወአርባዕቱ፡ እደ፡ ብርሃኑ። | ወመንፈቁ ፡ ርኁቅ ፡ ፯እደ፩ ፡ ወኲሉ ፡ ክበበ ፡ ዚአሁ ፡ በክ ፡ ዘአልቦ ፡ ብርሃን ፡ ዘእንበለ ፡ ሳብዒት ፡ እደ ፡ ዚአሁ ፡ እም ፡ ፲ወ፬እደ ፡ ብርሃኑ ። |
+| 6 And when she receives one-seventh part of the half of her light, her light amounts to one-seventh part and the half thereof. | ወበዕለተ፡ ይነሥእ፡ ሳብዐየ፡ እደ፡ መንፈቀ፡ ብርሃኑ፡ ይከውን፡ ሰብዐቱ፡ ሰብዐተ፡ እድ፡ አሐቲ፡ ወመንፈቃ። | ወበዕለተ ፡ ይነሥእ ፡ ሳብዓየ ፡ እደ ፡ ወመንፈቀ ፡ ብርሃኑ ፡ ይከውን ፡ ብርሃኑ ፡ ፯ወ፯እደ ፡ አሐቲ ፡ ወመንፈቃ ፡ |
+| 7 And she sets with the sun, and when the sun rises the moon rises with him and receives the half of one part of light, and in that night in the beginning of her morning in the commencement of the lunar day the moon sets with the sun, and is invisible that night with the fourteen parts and the half of one of them. | የዐርብ፡ ምስለ፡ ፀሓይ፡ ወሶበ፡ ይሠርቅ፡ ፀሓይ፡ ይሠርቅ፡ ወርኅ፡ ምስሌሁ፡ ወይነሥእ፡ መንፈቀ፡ እደ፡ ብርሃን፡ ወበይእቲ፡ ሌሊት፡ በርእሰ፡ ጽባሐ፡ ዚኣሁ፡ በቅድመ፡ ዕለቱ፡ ለወርኅ፡ የዐርብ፡ ወርኅ፡ ምስለ፡ ፀሓይ፡ ወይጸልም፡ በይእቲ፡ ሌሊት፡ ሰብዐቱ፡ ወስድስቱ፡ እድ፡ ወንፍቃ። | የዐርብ ፡ ምስለ ፡ ጸሐይ ። ወሶበ ፡ ይሠርቅ ፡ ጸሐይ ፡ ይሠርቅ ፡ ወርኅ ፡ ምስሌሁ ፡ ወይነሥእ ፡ መንፈቀ ፡ እደ ፡ ብርሃን ፡ ወበይእቲ ፡ ሌሊት ፡ በርእሰ ፡ ጽባሐ ፡ ዚአሁ ፡ በቅድመ ፡ ዕለቱ ፡ ለወርኅ ፡ የዐርብ ፡ ወርኅ ፡ ምስለ ፡ ጸሐይ ፡ ወይጸልም ፡ በይእቲ ፡ ሌሊት ፡ ፯ወ፯እደ ፡ ወንፍቃ ። |
+| 8 And she rises on that day with exactly a seventh part, and comes forth and recedes from the rising of the sun, and in her remaining days she becomes bright in the (remaining) thirteen parts. | ወይሠርቅ፡ በይእቲ፡ ዕለት፡ ሳብዐየ፡ እደ፡ ጥንቁቀ፡ ወይወፅእ፡ ወይጸንን፡ እምሥራቀ፡ ፀሓይ፡ ወያበርህ፡ በተረፈ፡ ዕለቱ፡ ሰብዐተ፡ ወሰብዐተ፡ እደ። | ወይሠርቅ ፡ በይእቲ ፡ ዕለት ፡ ሳብዓየ ፡ እደ ፡ ጥንቁቀ ፡ ወይወጽእ ፡ ወይጸንን ፡ እምሥራቀ ፡ ጸሐይ ፡ ወያበርህ ፡ በተረፈ ፡ ዕለቱ ፡ ፯ወ፯እደ ። |
+

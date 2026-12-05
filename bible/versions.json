@@ -366,7 +366,7 @@
       "title": "1 Enoch — R. H. Charles (1912; SPCK 1917)",
       "license": "Public domain",
       "labels": [
-        "en-charles"
+        "Charles"
       ],
       "source": "github",
       "group": "noncanonical"
@@ -379,7 +379,7 @@
       "title": "2 Enoch — Morfill & Charles, The Book of the Secrets of Enoch (1896)",
       "license": "Public domain",
       "labels": [
-        "en-morfill"
+        "Morfill"
       ],
       "source": "github",
       "group": "noncanonical"
@@ -387,12 +387,12 @@
     {
       "id": "gez-eotc",
       "short": "Ge'ez (EOTC)",
-      "kind": "original",
+      "kind": "translation",
       "language": "gez",
       "title": "1 Enoch — Ge'ez, Ethiopian Orthodox printed Bible (Beta maṣāḥǝft)",
       "license": "CC BY-SA 4.0 (digital edition)",
       "labels": [
-        "gez-eotc"
+        "Ge'ez (EOTC)"
       ],
       "source": "github",
       "group": "noncanonical"
@@ -400,12 +400,12 @@
     {
       "id": "gez-dillmann",
       "short": "Ge'ez (Dillmann)",
-      "kind": "original",
+      "kind": "translation",
       "language": "gez",
       "title": "1 Enoch — Ge'ez, Dillmann 1851 (Jerabek / HaCohen)",
       "license": "Free to use; may not be sold",
       "labels": [
-        "gez-dillmann"
+        "Ge'ez (Dillmann)"
       ],
       "source": "github",
       "group": "noncanonical"

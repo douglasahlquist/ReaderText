@@ -1,0 +1,32 @@
+# 1 Enoch 99
+
+> Charles: R. H. Charles, The Book of Enoch (1912; SPCK 1917) · Ge'ez (EOTC): Ethiopian Orthodox printed Bible (Beta maṣāḥǝft) · Ge'ez (Dillmann): Dillmann 1851 (Jerabek / HaCohen), verses as in the EOTC
+
+## Verses 1–10
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 1 Woe to you who work godlessness, And glory in lying and extol them: Ye shall perish, and no happy life shall be yours. | አሌ፡ ለክሙ፡ እለ፡ ትገብሩ፡ ርስዕናተ፡ ወነገረ፡ ሐሰት፡ ይሴብሑ፡ ወያከብሩ፡ ተሀጐልክሙ፡ ወአልብክሙ፡ ሕይወት፡ ወሠናይተ። | አሌ ፡ ሎሙ ፡ ለእለ ፡ ይገብሩ ፡ ርስዕናተ ፡ ወለነገረ ፡ ሐሰት ፡ ይሴብሑ ፡ ወያከብሩ ፡ ተሐጐልክሙ ፡ ወአልብክሙ ፡ ሕይወት ፡ ሠናይት ። |
+| 2 Woe to them who pervert the words of uprightness, And transgress the eternal law, And transform themselves into what they were not into sinners: They shall be trodden under foot upon the earth. | አሌ፡ ለክሙ፡ እለ፡ ትዌልጥዎን፡ ለነገራተ፡ ርትዕ፡ ወሥርዐተ፡ እንተ፡ ለዓለም፡ የዐልዉ፡ ወይሬስዩ፡ ርእሶሙ፡ ዘኢኮኑ፡ ኃጥኣነ፡ ዲበ፡ ምድር፡ ሀለዉ፡ ይትከየዱ። | አሌ ፡ ለክሙ ፡ እለ ፡ ትዌልጥዎን ፡ ለነገራተ ፡ ርትዕ ፡ ወሥርዐተ ፡ እንተ ፡ ለዓለም ፡ የዐልዉ ፡ ወይሬስዩ ፡ ርእሶሙ ፡ ዘኢኮኑ ፡ ኃጥኣነ ፡ ዲበ ፡ ምድር ፡ ሀለዉ ፡ ይትከየዱ ። |
+| 3 In those days make ready, ye righteous, to raise your prayers as a memorial, And place them as a testimony before the angels, That they may place the sin of the sinners for a memorial before the Most High. | በእማንቱ፡ መዋዕል፡ ተደለዉ፡ ጻድቃን፡ ከመ፡ ትንሥኡ፡ ጸሎታቲክሙ፡ ለተዝካር፡ ወአንብርዎሙ፡ ሰማዕተ፡ በቅድመ፡ መላእክት፡ ከመ፡ ያነብርዎ፡ ለኀጢአተ፡ ኃጥኣን፡ ቅድመ፡ ልዑል፡ ለተዝካር። | በእማንቱ ፡ መዋዕል ፡ ተደለዉ ፡ ጻድቃን ፡ ከመ ፡ ትንሥኡ ፡ ጸሎታቲክሙ ፡ በተዝካር ፡ ወአንበርክምዎሙ ፡ ሰማዕተ ፡ በቅድመ ፡ መላእክት ፡ ከመ ፡ ያንብርዎ ፡ ለኀጢአተ ፡ ኃጥኣን ፡ በቅድመ ፡ ልዑል ፡ ለተዝካር ። |
+| 4 In those days the nations shall be stirred up, And the families of the nations shall arise on the day of destruction. | ወበእማንቱ፡ መዋዕል፡ ይትሀወኩ፡ አሕዛብ፡ ወይትነሥኡ፡ አዝማደ፡ አሕዛብ፡ በዕለት፡ እንተ፡ ሀጕል። | በእማንቱ ፡ መዋዕል ፡ ይትሀወኩ ፡ አሕዛብ ፡ ወይትነሥኡ ፡ አዝማደ ፡ አሕዛብ ፡ በዕለት ፡ እንተ ፡ ሐጒል ። |
+| 5 And in those days the destitute shall go forth and carry off their children, And they shall abandon them, so that their children shall perish through them: Yea, they shall abandon their children (that are still) sucklings, and not return to them, And shall have no pity on their beloved ones. | ወበእማንቱ፡ መዋዕል፡ እለ፡ ይጼነሱ፡ ይወፅኡ፡ ወይመሥጡ፡ ደቂቆሙ፡ ወይገድፍዎሙ፡ ለደቂቆሙ፡ ወእምኔሆሙ፡ ይድኅፁ፡ ውሉዶሙ፡ ወእንዘ፡ ይጠብዉ፡ ይገድፍዎሙ፡ ወኢይገብኡ፡ ኀቤሆሙ፡ ወኢይምሕርዎሙ፡ ለፍቁራኒሆሙ። | ወበእማንቱ ፡ መዋዕል ፡ እለ ፡ ይጼነሱ ፡ ይወጽኡ ፡ ወይመስጡ ፡ ደቂቆሙ ፡ ወይገድፍዎሙ ፡ ለደቂቆሙ ፡ ወእምኔሆሙ ፡ ይድኅፅ ፡ ውሉዶሙ ፡ ወእንዘ ፡ ይጠብዉ ፡ ይገድፍዎሙ ፡ ወኢይገብኡ ፡ ኀቤሆሙ ፡ ወኢይምሕርዎሙ ፡ ለፍቁራኒሆሙ ። |
+| 6 And again I swear to you, ye sinners, that sin is prepared for a day of unceasing bloodshed. | ወካዕበ፡ አነ፡ እምሕል፡ ለክሙ፡ ለኃጥኣን፡ እስመ፡ ለዕለተ፡ ደም፡ ዘኢየሀድእ፡ ተደለወት፡ ኀጢአት። | ካዕበ ፡ አነ ፡ እምሕል ፡ ለክሙ ፡ ለኃጥኣን ፡ እስመ ፡ ለዕለተ ፡ ደም ፡ ዘኢየኀድዕ ፡ ተደለወት ፡ ኀጢአት ። |
+| 7 And they who worship stones, and grave images of gold and silver and wood and stone and clay, and those who worship impure spirits and demons, and all kinds of idols not according to knowledge, shall get no manner of help from them. | ወይሰግዱ፡ ለእብን፡ ወእለ፡ ይገልፉ፡ ምስለ፡ ዘወርቅ፡ ወዘብሩር፡ ወዘዕፅ፡ ወዘልሕኵት፡ ወእለ፡ ይሰግዱ፡ ለነፍሳት፡ ርኩሳን፡ ወለእኩያን፡ አጋንንት፡ ወለኵሉ፡ ጣዖት፡ ወለምሕራማት፡ ወኵሉ፡ ረድኤት፡ ኢይትረከብ፡ እምኔሆሙ። | ወይሰግዱ ፡ ለእብን ፡ ወእለ ፡ ይገልፉ ፡ ምስለ ፡ ዘወርቅ ፡ ወዘብሩር ፡ ወዘዕፅ ፡ ወዘልሕኲት ፡ ወእለ ፡ ይሰግዱ ፡ ለነፍሳት ፡ ርኩሳት ፡ ወአጋንንት ፡ ወለኲሉ ፡ ጣዖት ፡ ወበምሕራማት ፡ ወኲሉ ፡ ረድኤት ፡ እይትረከብ ፡ እምኔሆሙ ። |
+| 8 And they shall become godless by reason of the folly of their hearts, And their eyes shall be blinded through the fear of their hearts And through visions in their dreams. | ወይትረስዑ፡ በእንተ፡ እበደ፡ ልቦሙ፡ ወይጼለላ፡ አዕይንቲሆሙ፡ በፍርሀተ፡ ልቦሙ፡ ወበርእየ፡ አሕላሞሙ። | ወይትረስዑ ፡ በእንተ ፡ እበደ ፡ ልቦሙ ፡ ወይጼለላ ፡ አዕይንቲሆሙ ፡ በፍርሀተ ፡ ልቦሙ ፡ ወበርእየ ፡ አሕላሞሙ ። |
+| 9 Through these they shall become godless and fearful; For they shall have wrought all their work in a lie, And shall have worshiped a stone: Therefore in an instant shall they perish. | ቦሙ፡ ይረስዑ፡ ወይፈርሁ፡ እስመ፡ ኵሎ፡ ግብሮሙ፡ በሐሰት፡ ገብሩ፡ ወሰገዱ፡ ለእብን፡ ወይትሀጐሉ፡ በምዕር። | ቦሙ ፡ ይረስዑ ፡ ወይፈርሁ ፡ እስመ ፡ ኲሎ ፡ ግብሮሙ ፡ በሐሰት ፡ ገብሩ ፡ ወሰገዱ ፡ ለእብን ፡ ወይትሐጐሉ ፡ በምዕር ። |
+| 10 But in those days blessed are all they who accept the words of wisdom, and understand them, And observe the paths of the Most High, and walk in the path of His righteousness, And become not godless with the godless; For they shall be saved. | ወበእማንቱ፡ መዋዕል፡ ብፁዓን፡ ኵሎሙ፡ እለ፡ ይትሜጠዉ፡ ነገረ፡ ጥበብ፡ ወየአምርዋ፡ ወይገብርዎን፡ ለፍናዋተ፡ ልዑል፡ ወየሐውሩ፡ በፍኖተ፡ ጽድቅ፡ ወኢይረስዑ፡ ምስለ፡ እለ፡ ይረስዑ፡ እስመ፡ እሙንቱ፡ ይድኅኑ። | ወበእማንቱ ፡ መዋዕል ፡ ብፁዓን ፡ ኲሎሙ ፡ እለ ፡ ይትሜጠዉ ፡ ነገረ ፡ ጥበብ ፡ ወየአምርዎ ፡ ወይገብርዎን ፡ ለፍናዋተ ፡ ልዑል ፡ ወየሐውሩ ፡ በፍኖተ ፡ ጽድቅ ፡ ወኢይረስዑ ፡ ምስለ ፡ እለ ፡ ይረስዑ ፡ እስመ ፡ እሙንቱ ፡ ይድኅኑ ። |
+
+## Verses 11–16
+
+<!-- reader: table=verses -->
+| Charles | Ge'ez (EOTC) | Ge'ez (Dillmann) |
+|---|---|---|
+| 11 Woe to you who spread evil to your neighbours; For you shall be slain in Sheol. | አሌ፡ ለክሙ፡ እለ፡ ትሰፍሕዋ፡ ለእኪት፡ ለቢጽክሙ፡ እስመ፡ በሲኦል፡ ትትቀተሉ። | አሌ ፡ ለክሙ ፡ እለ ፡ ትሰፍኋ ፡ ለእኪት ፡ ለቢጽክሙ ፡ እስመ ፡ በሲኦል ፡ ትትቀተሉ ። |
+| 12 Woe to you who make deceitful and false measures, And (to them) who cause bitterness on the earth; For they shall thereby be utterly consumed. | አሌ፡ ለክሙ፡ እለ፡ ትገብርዎ፡ ለመሠረተ፡ ኀጢአት፡ ወጕሕሉት፡ ወእለ፡ ታመርሩ፡ ዲበ፡ ምድር፡ እስመ፡ ቦቱ፡ ይትዌድኡ። | አሌ ፡ ለክሙ ፡ እለ ፡ ትገብርዋ ፡ ለመሠረተ ፡ ኀጢአት ፡ ወጒሕሉት ፡ ወእለ ፡ ያመርሩ ፡ ዲበ ፡ ምድር ፡ እስመ ፡ ቦቱ ፡ ይትዌድኡ ። |
+| 13 Woe to you who build your houses through the grievous toil of others, And all their building materials are the bricks and stones of sin; I tell you ye shall have no peace. | አሌ፡ ለክሙ፡ እለ፡ ትነድቁ፡ አብያቲክሙ፡ በጻማ፡ ባዕድ፡ ወኵሉ፡ መንድቆሙ፡ ግንፋል፡ ወእብነ፡ ኀጢአት፡ እብለክሙ፡ ከመ፡ አልብክሙ፡ ሰላመ። | አሌ ፡ ለክሙ ፡ እለ ፡ ትነድቁ ፡ አብያቲክሙ ፡ በጻማ ፡ ባዕድ ፡ ወኲሉ ፡ መንድቆሙ ፡ ግንፋል ፡ ወእብነ ፡ ኀጢአት ፡ እብለክሙ ፡ ከመ ፡ አልብክሙ ፡ ሰላም ። |
+| 14 Woe to them who reject the measure and eternal heritage of their fathers And whose souls follow after idols; For they shall have no rest. | አሌ፡ ሎሙ፡ ለእለ፡ ይሜንኑ፡ መስፈርተ፡ ወርስተ፡ አበዊሆሙ፡ እንተ፡ ለዓለም፡ ወያተልዉ፡ ነፍሶሙ፡ ድኅረ፡ ጣዖት፡ እስመ፡ ኢይከውን፡ ሎሙ፡ ዕረፍት። | አሌ ፡ ሎሙ ፡ ለእለ ፡ ይሜንኑ ፡ መሥፈርተ ፡ ወርስተ ፡ አበዊሆሙ ፡ እንተ ፡ ለዓለም ፡ ወያተልዉ ፡ ነፍሶሙ ፡ ድኅረ ፡ ጣዖት ፡ እስመ ፡ እይከውን ፡ ሎሙ ፡ ዕረፍት ። |
+| 15 Woe to them who work unrighteousness and help oppression, And slay their neighbours until the day of the great judgement. | አሌ፡ ለክሙ፡ እለ፡ ትገብርዋ፡ ለዐመፃ፡ ወትረድእዋ፡ ለግፍዕ፡ ወትቀትሉ፡ ቢጸክሙ፡ እስከ፡ ዕለተ፡ ኵነኔ፡ ዐባይ። | አሌ ፡ ሎሙ ፡ ለእለ ፡ ይገብርዋ ፡ ለዐመፃ ፡ ወይረድእዋ ፡ ለግፍዕ ፡ ወይቀትሉ ፡ ቢጾሙ ፡ እስከ ፡ ዕለተ ፡ ኲነኔ ፡ ዐባይ ። |
+| 16 For He shall cast down your glory, And bring affliction on your hearts, And shall arouse His fierce indignation, And destroy you all with the sword; And all the holy and righteous shall remember your sins. | ወያወድቅ፡ ስብሐቲክሙ፡ ወይወዲ፡ እከየ፡ ውስተ፡ ልብክሙ፡ ወያነሥእ፡ መንፈሰ፡ መዓቱ፡ ያህጕልክሙ፡ ለኵልክሙ፡ በሰይፍ፡ ወኵሎሙ፡ ጻድቃን፡ ወቅዱሳን፡ ይዜክሩ፡ ኀጢአተ፡ ዚኣክሙ። | እስመ ፡ ያወድቅ ፡ ስብሐቲክሙ ፡ ወይወዲ ፡ እከየ ፡ ውስተ ፡ ልብክሙ ፡ ወያነሥእ ፡ መንፈሰ ፡ መዐቱ ፡ ከመ ፡ ያሕጒልክሙ ፡ ለኲልክሙ ፡ በሰይፍ ፤ ወኲሎሙ ፡ ጻድቃን ፡ ወቅዱሳን ፡ ይዜከሩ ፡ ኀጢአተ ፡ ዚአክሙ ። |
+
