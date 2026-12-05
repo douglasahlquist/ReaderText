@@ -18,7 +18,9 @@
       "id": "messianic-prophecies",
       "title": "Messianic Prophecies",
       "files": {
-        "en": "bible/studies/en/messianic-prophecies.md"
+        "en": "bible/studies/en/messianic-prophecies.md",
+        "zh": "bible/studies/zh/messianic-prophecies.md",
+        "ko": "bible/studies/ko/messianic-prophecies.md"
       },
       "books": []
     },
