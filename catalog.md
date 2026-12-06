@@ -67,3 +67,7 @@ when the title changes. Under the heading: the section's index file, then one li
 ## enoch · Books of Enoch
 - index: [enoch/README.md](enoch/README.md)
 - 1 Enoch in Charles's English with two Ge'ez texts, and 2 Enoch (Morfill): outside the Bible's canon and kept apart from it.
+
+## manuscripts · Manuscript Witnesses
+- index: [manuscripts/README.md](manuscripts/README.md)
+- The surviving copies behind each verse: New Testament papyri, uncial codices, notable minuscules and the biblical Dead Sea Scrolls, with dates, holders, find-spots, images and source links.
