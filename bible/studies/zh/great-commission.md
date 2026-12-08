@@ -3,7 +3,7 @@
 
 # 大使命研读笔记
 
-*顺服大使命：按圣经检讨我们的失败、宣教运动的历史，以及忠心传福音的总体计划。Douglas Ahlquist，2026年12月。经文引自和合本。*
+*顺服大使命：按圣经检讨我们的失败、回顾宣教运动的历史，并提出忠心传福音的总体计划。Douglas Ahlquist，2026年12月。经文引自和合本。*
 
 ---
 
@@ -13,17 +13,17 @@
 
 > "你们往普天下去，传福音给万民听。"（[可 16:15](../../passages/mark-16.kjv.md#v15)）
 
-本文的论点是：福音派、浸信会、长老会、改革宗、卫理公会、路德会、圣公会、五旬节派以及其他新教教会，往往只顺服了这命令的一部分。这里所说的失败不属于任何单一宗派，而每个传统也都为教会献上了忠心的宣教士。在长老会中，约翰·佩顿（John G. Paton）正是本文所呼吁的坚忍的榜样。他在塔纳岛（Tanna）艰难事奉四年后被迫离开，却没有放弃新赫布里底群岛。他回来了，于1866年定居阿尼瓦岛（Aniwa），并一直留在那里。岛民看见他爱他们，就渐渐信靠了福音，后来全岛都归向了基督；他在1897年出版了阿尼瓦语新约。有时，障碍只是时间，以及留下来的爱。长老会也为教会献上了温德华（Ralph D. Winter），他曾在危地马拉宣教，后来成为呼吁关注未得之民的主要声音；韩国的长老会如今是世界上差派宣教士最多的教会之一。与其他主流宗派一样，美国北长老会后来在宣教中偏离了传讲福音（见第5.5节）。我们：
+本文的论点是：福音派、浸信会、长老会、改革宗、卫理公会、路德会、圣公会、五旬节派以及其他新教教会，常常只顺服了这命令的一部分。这里所说的失败不属于任何单一宗派，而每个传统也都为教会献上了忠心的宣教士。在长老会中，约翰·佩顿（John G. Paton）正是本文所呼吁的坚忍的榜样。他在塔纳岛（Tanna）艰苦事奉四年后被迫离开，却没有放弃新赫布里底群岛（New Hebrides）。他回来了，1866年在阿尼瓦岛（Aniwa）定居，并且留了下来。岛民看见他爱他们，就渐渐信靠了福音，后来全岛都归向了基督；1897年他出版了阿尼瓦语新约。有时，障碍只是时间，以及肯留下来的爱。长老会也为教会献上了温德华（Ralph D. Winter），他曾在危地马拉宣教，后来成为呼吁关注未得之民的主要声音；韩国的长老会如今是世界上差派宣教士最多的教会之一。与其他主流宗派一样，美国北长老会（Presbyterian Church in the U.S.A.）后来在宣教中偏离了传讲福音（见第5.5节）。我们：
 
-1. **出去之前没有祷告。** 我们先计划、先行动，然后才祷告，而祷告本应是首要并持续的工作。
+1. **出去之前没有祷告。** 我们先计划、先行动，然后才祷告，而祷告本应是首要并持续不断的工作。
 2. **传讲的信息不完整。** 我们给人一段简短的推销词，而不是完整地讲明神是谁、人成了什么样子、基督怎样使人与神和好，以及悔改和信心是什么意思。
 3. **只求人决志，不造就门徒。** 我们计算"决志"的人数，却没有给人施洗、教导他们，也没有把他们建立在教会中。
-4. **植堂而不建立彼此督责的结构。** 我们任由初信者孤单，没有建立让信徒彼此看顾的结构。
+4. **植堂而没有彼此督责。** 我们任由初信者孤单无助，没有建立让信徒彼此看顾的结构。
 5. **停留在舒适的地方。** 我们不断把资源投入已经有福音的地方。许多民族一直在等待，有些已经等了将近两千年，仍未听到第一个见证。
 
 ### 经文小注：主要动词是"使……作门徒"
 
-"往普天下去，传福音"出自**[马可福音 16:15](../../passages/mark-16.kjv.md#v15)**。马太福音（[太 28](../../passages/matthew-28.kjv.md)）的说法不同。在[太 28:19-20](../../passages/matthew-28.kjv.md#v19-20) 的希腊文中，唯一的命令语气动词是 *mathēteusate*，即"使……作门徒"。"去"、"施洗"、"教训"都是分词，描述门徒是怎样造就出来的。
+"往普天下去，传福音"出自**[马可福音 16:15](../../passages/mark-16.kjv.md#v15)**。马太福音（[太 28](../../passages/matthew-28.kjv.md)）的说法不同。在[太 28:19-20](../../passages/matthew-28.kjv.md#v19-20) 的希腊原文中，唯一的命令式动词是 *mathēteusate*，即"使……作门徒"。英文钦定本（KJV）把它译作"教导"（teach）。"去"、"施洗"、"教训"都是分词，说明门徒是怎样造就出来的。
 
 这个文法支持上面所说的负担。大使命从来不是一次归信就算完成了。它要求的是**从各民族（*ta ethnē*）中，有受了洗、受了教导、顺服主的门徒聚集成为教会**。跟进和彼此督责是命令本身的一部分，不是可有可无的附加项目。
 
@@ -33,11 +33,11 @@
 
 | 主题 | 关键经文 | 教导 |
 |---|---|---|
-| 神对列国的心意 | [创 12:3](../../passages/genesis-12.wlc.md#v3)；[诗 67](../../passages/psalms-67.chinese-trad.md)；[诗 96:3](../../passages/psalms-96.chinese-trad.md#v3)；[赛 49:6](../../passages/isaiah-49.wlc.md#v6)；[哈 2:14](../../passages/habakkuk-2.wlc.md#v14) | 赐福万族一直是神的计划，不是新约的补充。 |
+| 神对列国的心意 | [创 12:3](../../passages/genesis-12.wlc.md#v3)；[诗 67](../../passages/psalms-67.chinese-trad.md)；[诗 96:3](../../passages/psalms-96.chinese-trad.md#v3)；[赛 49:6](../../passages/isaiah-49.wlc.md#v6)；[哈 2:14](../../passages/habakkuk-2.wlc.md#v14) | 赐福万族一直是神的计划，不是新约后来才加上的。 |
 | 命令背后的权柄 | [太 28:18](../../passages/matthew-28.kjv.md#v18)（"天上地下所有的权柄都赐给我了"） | 我们是奉基督的权柄出去。结果在于祂，不在于我们的技巧。 |
-| 范围 | [徒 1:8](../../passages/acts-1.kjv.md#v8)；[罗 15:20](../../passages/romans-15.kjv.md#v20)；[启 5:9](../../passages/revelation-5.kjv.md#v9)；[7:9](../../passages/revelation-7.kjv.md#v9) | 宣教从本地向外推展到"各族、各方、各民、各国"。保罗特意去"基督的名"未曾"被称过的地方"。 |
+| 范围 | [徒 1:8](../../passages/acts-1.kjv.md#v8)；[罗 15:20](../../passages/romans-15.kjv.md#v20)；[启 5:9](../../passages/revelation-5.kjv.md#v9)；[7:9](../../passages/revelation-7.kjv.md#v9) | 宣教从本地向外，直到"各族、各方、各民、各国"。保罗特意去基督的名"未曾被称"的地方。 |
 | 为何需要传道 | [罗 10:13-15](../../passages/romans-10.kjv.md#v13-15) | "未曾听见他，怎能信他呢？没有传道的，怎能听见呢？" |
-| 祷告在先 | [太 9:38](../../passages/matthew-9.kjv.md#v38)；[徒 4:29-31](../../passages/acts-4.kjv.md#v29-31)；[13:1-3](../../passages/acts-13.kjv.md#v1-3)；[西 4:2-4](../../passages/colossians-4.kjv.md#v2-4)；[弗 6:18-20](../../passages/ephesians-6.kjv.md#v18-20) | 关于庄稼的第一个吩咐是*祈求*庄稼的主打发工人。第一次差派宣教士（安提阿）出自敬拜和禁食。 |
+| 祷告在先 | [太 9:38](../../passages/matthew-9.kjv.md#v38)；[徒 13:1-3](../../passages/acts-13.kjv.md#v1-3)；[西 4:2-4](../../passages/colossians-4.kjv.md#v2-4)；[弗 6:18-20](../../passages/ephesians-6.kjv.md#v18-20) | 关于庄稼的第一个吩咐，是*祈求*庄稼的主打发工人。第一次差派宣教士（安提阿）出自敬拜和禁食。 |
 | 信息 | [林前 15:1-4](../../passages/1-corinthians-15.kjv.md#v1-4)；[林后 5:17-21](../../passages/2-corinthians-5.kjv.md#v17-21)；[罗 1-8](../../passages/romans-1.kjv.md) | 基督为我们的罪死了，而且埋葬了，又复活了。神藉着基督叫我们与祂和好。 |
 | 倍增 | [提后 2:2](../../passages/2-timothy-2.kjv.md#v2)；[多 1:5](../../passages/titus-1.kjv.md#v5) | 忠心的人教导别人，别人再教导别人。在各城设立长老。 |
 | 彼此督责 | [来 3:13](../../passages/hebrews-3.kjv.md#v13)；[10:24-25](../../passages/hebrews-10.kjv.md#v24-25)；[加 6:1-2](../../passages/galatians-6.kjv.md#v1-2)；[太 18:15-20](../../passages/matthew-18.kjv.md#v15-20)；[雅 5:16](../../passages/james-5.kjv.md#v16) | 信徒天天彼此相劝，挽回跌倒的人，彼此认罪。 |
@@ -55,11 +55,11 @@
 ### 3.1 神：祂是谁
 - 万有的创造者和主人（[创 1:1](../../passages/genesis-1.md#v1)；[徒 17:24-28](../../passages/acts-17.kjv.md#v24-28)；[诗 24:1](../../passages/psalms-24.chinese-trad.md#v1)）
 - 圣洁、公义、公正（[赛 6:3](../../passages/isaiah-6.wlc.md#v3)；[哈 1:13](../../passages/habakkuk-1.wlc.md#v13)）
-- 有慈爱、怜悯、忍耐（[出 34:6-7](../../passages/exodus-34.wlc.md#v6-7)；[约一 4:8](../../passages/1-john-4.kjv.md#v8)）
+- 有慈爱、有怜悯、有忍耐（[出 34:6-7](../../passages/exodus-34.wlc.md#v6-7)；[约一 4:8](../../passages/1-john-4.kjv.md#v8)）
 - 审判全地的主（[徒 17:30-31](../../passages/acts-17.kjv.md#v30-31)；[来 9:27](../../passages/hebrews-9.kjv.md#v27)）
 
 ### 3.2 人：我们是什么，做了什么
-- 按神的形像被造，为荣耀神（[创 1:27](../../passages/genesis-1.md#v27)；[赛 43:7](../../passages/isaiah-43.wlc.md#v7)）
+- 按神的形像被造，为要荣耀神（[创 1:27](../../passages/genesis-1.md#v27)；[赛 43:7](../../passages/isaiah-43.wlc.md#v7)）
 - 在亚当里堕落，本性有罪，也自己选择犯罪（[罗 3:10-23](../../passages/romans-3.kjv.md#v10-23)；[5:12](../../passages/romans-5.kjv.md#v12)；[弗 2:1-3](../../passages/ephesians-2.kjv.md#v1-3)）
 - 有罪、与神隔绝，处在神公义的忿怒之下（[约 3:36](../../passages/john-3.chinese-trad.md#v36)；[罗 1:18](../../passages/romans-1.kjv.md#v18)；[西 1:21](../../passages/colossians-1.kjv.md#v21)）
 - 无法自救（[弗 2:8-9](../../passages/ephesians-2.kjv.md#v8-9)；[多 3:5](../../passages/titus-3.kjv.md#v5)）
@@ -72,7 +72,7 @@
 - 祂作主掌权，并要再来审判（[徒 2:36](../../passages/acts-2.kjv.md#v36)；[徒 17:31](../../passages/acts-17.kjv.md#v31)）
 
 ### 3.4 回应：和好及其过程
-- **悔改：** 离开罪和自我作主，转向神（[徒 20:21](../../passages/acts-20.kjv.md#v21)；[路 24:47](../../passages/luke-24.kjv.md#v47)）
+- **悔改：** 离开罪和自我作主，归向神（[徒 20:21](../../passages/acts-20.kjv.md#v21)；[路 24:47](../../passages/luke-24.kjv.md#v47)）
 - **信心：** 单单信靠基督得称为义（[罗 10:9-10](../../passages/romans-10.kjv.md#v9-10)；[加 2:16](../../passages/galatians-2.kjv.md#v16)）
 - **计算代价：** 跟随基督是一生作门徒的生活（[路 14:25-33](../../passages/luke-14.kjv.md#v25-33)）
 - **洗礼和加入教会：** 公开表明与基督和祂的子民联合（[徒 2:38-42](../../passages/acts-2.kjv.md#v38-42)）
@@ -80,13 +80,13 @@
 
 > "所以，我们作基督的使者，就好像神藉我们劝你们一般。我们替基督求你们与神和好。"（[林后 5:20](../../passages/2-corinthians-5.kjv.md#v20)）
 
-**过程**和那一刻同样重要。和好是在信的那一刻领受的，然后在教会中一生成长。若传讲时略过代价、悔改或教会，就会给人虚假的得救确据，许多挂名的基督教就是从这里开始的。
+**过程**和那一刻同样重要。和好是在相信的那一刻领受的，然后在教会中一生成长。若传讲时略过代价、悔改或教会，就会给人虚假的得救确据，许多挂名的基督教就是从这里开始的。
 
 ---
 
 ## 4. 历史上的宣教运动：年表
 
-这份年表追溯福音从亚伯拉罕到今天的扩展。使徒时代以后的个别事件不再附上经文，因为把经文硬套在后来的历史上会牵强附会。**延伸阅读**一栏改为列出维基百科（英文）条目，以及约翰·派博（John Piper）在渴慕神（Desiring God）网站上的传记讲道和文章（其中许多最初在伯利恒牧者大会上讲述，并收录在他的音频系列《世界不配有的人》（*Men of Whom the World Was Not Worthy*）中）。近代部分采用温德华（Ralph Winter）广为人知的新教宣教**三个时代**框架：沿海地区、内陆地区、未得之民。
+这份年表追溯福音从亚伯拉罕到今天的扩展。使徒时代以后的个别事件不再附上经文，因为把经文套在后来的历史上会显得牵强。**延伸阅读**一栏改为列出维基百科（英文）条目，以及约翰·派博（John Piper）在渴慕神（Desiring God）网站上的传记讲道和文章；其中许多最初是在伯利恒牧者大会（Bethlehem Conference for Pastors）上讲的，并收录在他的音频系列《世界不配有的人》（*Men of Whom the World Was Not Worthy*）中。近代部分采用温德华（Ralph Winter）广为采用的新教宣教**三个时代**框架：沿海地区、内陆地区、未得之民。
 
 ### 4.1 教会以前：神宣告祂的心意
 
@@ -94,8 +94,8 @@
 |---|---|---|
 | 约主前2000年 | 神呼召亚伯拉罕，"地上的万族都要因你得福"。 | [创 12:1-3](../../passages/genesis-12.wlc.md#v1-3)；[加 3:8](../../passages/galatians-3.kjv.md#v8) |
 | 出埃及至王国时期 | 以色列要在列国中作"祭司的国度"。圣殿要称为"万民祷告的殿"。 | [出 19:5-6](../../passages/exodus-19.wlc.md#v5-6)；[王上 8:41-43](../../passages/1-kings-8.wlc.md#v41-43)；[赛 56:7](../../passages/isaiah-56.wlc.md#v7) |
-| 主前8世纪 | 约拿不情愿地被差往尼尼微。这是旧约中不情愿的宣教士，以及神关怀外邦城市的写照。 | [拿 1:1-3](../../passages/jonah-1.wlc.md#v1-3)；[4:10-11](../../passages/jonah-4.wlc.md#v10-11) |
-| 被掳（主前586年起） | 犹太人的分散把会堂和圣经带到当时已知的世界各地。希腊文旧约《七十士译本》（主前3至2世纪）后来为福音在讲希腊语的人中预备了道路。 | [耶 29:7](../../passages/jeremiah-29.wlc.md#v7)；[徒 15:21](../../passages/acts-15.kjv.md#v21) |
+| 主前8世纪 | 约拿不情愿地被差往尼尼微。这是旧约中不情愿的宣教士，以及神顾惜外邦城市的写照。 | [拿 1:1-3](../../passages/jonah-1.wlc.md#v1-3)；[4:10-11](../../passages/jonah-4.wlc.md#v10-11) |
+| 被掳（主前586年起） | 犹太人分散各地，把会堂和圣经带到当时已知世界的各处。希腊文旧约《七十士译本》（主前3至2世纪）后来为福音在讲希腊语的人中预备了道路。 | [耶 29:7](../../passages/jeremiah-29.wlc.md#v7)；[徒 15:21](../../passages/acts-15.kjv.md#v21) |
 | 众先知 | 他们预见那位仆人要作"外邦人的光"，遍地要充满认识耶和华的知识。 | [赛 49:6](../../passages/isaiah-49.wlc.md#v6)；[哈 2:14](../../passages/habakkuk-2.wlc.md#v14)；[玛 1:11](../../passages/malachi-1.wlc.md#v11) |
 
 ### 4.2 使徒时代（主后30-100年）
@@ -103,7 +103,7 @@
 | 年代 | 运动／事件 | 经文 |
 |---|---|---|
 | 主后30年 | 大使命与升天 | [太 28:18-20](../../passages/matthew-28.kjv.md#v18-20)；[可 16:15](../../passages/mark-16.kjv.md#v15)；[路 24:46-49](../../passages/luke-24.kjv.md#v46-49)；[徒 1:8](../../passages/acts-1.kjv.md#v8) |
-| 主后30年 | 五旬节：各人"听见门徒用我们生来的乡谈说话"，犹太人和进犹太教的人来自约十五个地区 | [徒 2:5-11](../../passages/acts-2.kjv.md#v5-11), [41](../../passages/acts-2.kjv.md#v41) |
+| 主后30年 | 五旬节：各人"听见他们用我们生来的乡谈说话"，犹太人和进犹太教的人来自约十五个地区 | [徒 2:5-11](../../passages/acts-2.kjv.md#v5-11), [41](../../passages/acts-2.kjv.md#v41) |
 | 约33-35年 | 逼迫使信徒分散，他们"往各处去传道"。撒玛利亚人和埃提阿伯的太监得着福音。 | [徒 8:1-8](../../passages/acts-8.kjv.md#v1-8), [26-39](../../passages/acts-8.kjv.md#v26-39) |
 | 约40年 | 哥尼流：向外邦人开了门 | [徒 10:34-35](../../passages/acts-10.kjv.md#v34-35), [44-48](../../passages/acts-10.kjv.md#v44-48)；[11:18](../../passages/acts-11.kjv.md#v18) |
 | 约45-57年 | 安提阿这个多民族的教会祷告、禁食，差派保罗和巴拿巴。随后有三次宣教旅程，建立教会、设立长老。 | [徒 11:19-26](../../passages/acts-11.kjv.md#v19-26)；[13:1-3](../../passages/acts-13.kjv.md#v1-3)；[14:21-23](../../passages/acts-14.kjv.md#v21-23) |
@@ -114,7 +114,7 @@
 
 | 年代 | 运动／事件 | 延伸阅读 |
 |---|---|---|
-| 100-313年 | 尽管受逼迫，福音藉着普通信徒、家庭和殉道在罗马帝国各地增长。特土良（Tertullian）的话："殉道者的血是教会的种子。" | [维基百科: Persecution of Christians in the Roman Empire](https://en.wikipedia.org/wiki/Persecution_of_Christians_in_the_Roman_Empire)；[维基百科: Tertullian](https://en.wikipedia.org/wiki/Tertullian) |
+| 100-313年 | 尽管受逼迫，福音藉着普通信徒、家庭和殉道在罗马帝国各地增长。特土良（Tertullian）的话："殉道者的血是种子。" | [维基百科: Persecution of Christians in the Roman Empire](https://en.wikipedia.org/wiki/Persecution_of_Christians_in_the_Roman_Empire)；[维基百科: Tertullian](https://en.wikipedia.org/wiki/Tertullian) |
 | 约301年 | 亚美尼亚成为第一个正式接受基督教的王国。 | [维基百科: Armenian Apostolic Church](https://en.wikipedia.org/wiki/Armenian_Apostolic_Church) |
 | 约330年代 | 弗鲁门提乌斯（Frumentius）向阿克苏姆王国（埃塞俄比亚）传福音。 | [维基百科: Frumentius](https://en.wikipedia.org/wiki/Frumentius) |
 | 约340-380年 | 乌斐拉（Ulfilas）向哥特人传福音，并把圣经译成哥特文，为此创制了一套字母。 | [维基百科: Ulfilas](https://en.wikipedia.org/wiki/Ulfilas) |
@@ -124,61 +124,61 @@
 
 | 年代 | 运动／事件 | 延伸阅读 |
 |---|---|---|
-| 563年 | 科伦巴（Columba）建立爱奥那修道院，作为向苏格兰和英格兰北部传福音的基地。 | [维基百科: Columba](https://en.wikipedia.org/wiki/Columba)；[维基百科: Iona Abbey](https://en.wikipedia.org/wiki/Iona_Abbey) |
+| 563年 | 科伦巴（Columba）建立爱奥那（Iona）修道院，作为向苏格兰和英格兰北部传福音的基地。 | [维基百科: Columba](https://en.wikipedia.org/wiki/Columba)；[维基百科: Iona Abbey](https://en.wikipedia.org/wiki/Iona_Abbey) |
 | 597年 | 坎特伯雷的奥古斯丁（Augustine of Canterbury）被差往盎格鲁-撒克逊人。 | [维基百科: Augustine of Canterbury](https://en.wikipedia.org/wiki/Augustine_of_Canterbury) |
-| 635年 | 阿罗本（Alopen）与东方教会（景教）抵达唐朝长安朝廷。 | [维基百科: Alopen](https://en.wikipedia.org/wiki/Alopen)；[维基百科: Xi'an Stele](https://en.wikipedia.org/wiki/Xi%27an_Stele) |
+| 635年 | 阿罗本（Alopen）与东方教会（景教）抵达唐朝长安的朝廷。 | [维基百科: Alopen](https://en.wikipedia.org/wiki/Alopen)；[维基百科: Xi'an Stele](https://en.wikipedia.org/wiki/Xi%27an_Stele) |
 | 8世纪 | 卜尼法斯（Boniface）在德意志传道，754年在弗里西亚殉道。 | [维基百科: Saint Boniface](https://en.wikipedia.org/wiki/Saint_Boniface) |
-| 860年代 | 西里尔和美多迪乌斯（Cyril and Methodius）向斯拉夫人传福音，创制斯拉夫字母，翻译礼仪和圣经。 | [维基百科: Saints Cyril and Methodius](https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius) |
+| 860年代 | 西里尔和美多迪乌斯（Cyril and Methodius）向斯拉夫人传福音，创制斯拉夫字母，并翻译礼仪和圣经。 | [维基百科: Saints Cyril and Methodius](https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius) |
 | 988年 | 基辅罗斯受洗 | [维基百科: Christianization of Kievan Rus'](https://en.wikipedia.org/wiki/Christianization_of_Kievan_Rus%27) |
-| 1095-1291年 | **十字军东征。** 奉基督之名的"圣战"成为穆斯林民族长久的绊脚石。 | [维基百科: Crusades](https://en.wikipedia.org/wiki/Crusades) |
+| 1095-1291年 | **十字军东征。** 奉基督之名的"圣战"成了穆斯林民族长久的绊脚石。 | [维基百科: Crusades](https://en.wikipedia.org/wiki/Crusades) |
 | 约1290年代-1315年 | 雷蒙·鲁尔（Ramon Llull）呼吁学习阿拉伯语，与穆斯林讲理，而不是与他们争战。孟高维诺（John of Montecorvino）抵达北京（约1294年）。 | [维基百科: Ramon Llull](https://en.wikipedia.org/wiki/Ramon_Llull)；[维基百科: John of Montecorvino](https://en.wikipedia.org/wiki/John_of_Montecorvino) |
 
 ### 4.5 从宗教改革到大觉醒（1500-1792年）
 
 | 年代 | 运动／事件 | 延伸阅读 |
 |---|---|---|
-| 16世纪 | **罗马天主教的宣教**随西班牙和葡萄牙帝国推进，包括沙勿略（1540年代在印度和日本）和利玛窦（1580年代至1610年在中国）。在美洲，征服与施洗常常混在一起。拉斯·卡萨斯（Bartolomé de las Casas）抗议对原住民的虐待。 | [维基百科: Francis Xavier](https://en.wikipedia.org/wiki/Francis_Xavier)；[维基百科: Matteo Ricci](https://en.wikipedia.org/wiki/Matteo_Ricci)；[维基百科: Bartolomé de las Casas](https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas) |
-| 1517-1700年 | **新教宣教的空白期。** 福音被恢复，但几乎没有跨文化差派（见5.2）。 | [维基百科: Christian mission](https://en.wikipedia.org/wiki/Christian_mission)；[维基百科: Timeline of Christian missions](https://en.wikipedia.org/wiki/Timeline_of_Christian_missions) |
-| 1663年 | 约翰·艾略特（John Eliot）出版马萨诸塞语圣经，这是在美洲印刷的第一本圣经。 | [维基百科: John Eliot](https://en.wikipedia.org/wiki/John_Eliot_%28missionary%29)；[Desiring God（渴慕神）: Other Sheep I Have (Piper on Eliot and Brainerd)](https://www.desiringgod.org/messages/other-sheep-i-have-the-power-of-gods-grace-among-native-americans-then-and-now) |
-| 1706年 | 丹麦-哈勒差会的齐根巴格（Ziegenbalg）和普吕肖（Plütschau）抵达印度特兰奎巴。他们是最早到印度的新教宣教士之一，把新约译成泰米尔语。 | [维基百科: Bartholomäus Ziegenbalg](https://en.wikipedia.org/wiki/Bartholom%C3%A4us_Ziegenbalg)；[维基百科: Tranquebar Mission](https://en.wikipedia.org/wiki/Tranquebar_Mission) |
-| 1727 / 1732年 | 赫仁护特的摩拉维亚弟兄会开始昼夜祷告。1732年差派宣教士到圣托马斯岛（见5.3）。 | [维基百科: Moravian Church](https://en.wikipedia.org/wiki/Moravian_Church)；[维基百科: Nicolaus Zinzendorf](https://en.wikipedia.org/wiki/Nicolaus_Zinzendorf) |
-| 1740年代 | 大卫·布雷纳德（David Brainerd）在特拉华印第安人中事奉。他的日记由约拿单·爱德华兹（Jonathan Edwards）出版，激励了一代又一代的宣教士。 | [维基百科: David Brainerd](https://en.wikipedia.org/wiki/David_Brainerd)；[Desiring God（渴慕神）: Oh, That I May Never Loiter on My Heavenly Journey (Piper, 1990)](https://www.desiringgod.org/messages/oh-that-i-may-never-loiter-on-my-heavenly-journey)；[Desiring God（渴慕神）: His Suffering Sparked a Movement](https://www.desiringgod.org/articles/his-suffering-sparked-a-movement) |
+| 16世纪 | **罗马天主教的宣教**随着西班牙和葡萄牙帝国推进，包括沙勿略（Francis Xavier，1540年代在印度和日本）和利玛窦（Matteo Ricci，1580年代至1610年在中国）。在美洲，征服与施洗常常混在一起。拉斯·卡萨斯（Bartolomé de las Casas）抗议对原住民的虐待。 | [维基百科: Francis Xavier](https://en.wikipedia.org/wiki/Francis_Xavier)；[维基百科: Matteo Ricci](https://en.wikipedia.org/wiki/Matteo_Ricci)；[维基百科: Bartolomé de las Casas](https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas) |
+| 1517-1700年 | **新教宣教的空白期。** 福音被恢复了，但几乎没有跨文化的差派（见5.2）。 | [维基百科: Christian mission](https://en.wikipedia.org/wiki/Christian_mission)；[维基百科: Timeline of Christian missions](https://en.wikipedia.org/wiki/Timeline_of_Christian_missions) |
+| 1663年 | 约翰·艾略特（John Eliot）出版马萨诸塞语圣经，这是在美洲印刷的第一本圣经。 | [维基百科: John Eliot](https://en.wikipedia.org/wiki/John_Eliot_%28missionary%29)；[渴慕神 Desiring God: Other Sheep I Have（派博论艾略特与布雷纳德）](https://www.desiringgod.org/messages/other-sheep-i-have-the-power-of-gods-grace-among-native-americans-then-and-now) |
+| 1706年 | 丹麦-哈勒差会的齐根巴格（Ziegenbalg）和普吕肖（Plütschau）抵达印度特兰奎巴（Tranquebar）。他们是最早到印度的新教宣教士之一，并把新约译成泰米尔语。 | [维基百科: Bartholomäus Ziegenbalg](https://en.wikipedia.org/wiki/Bartholom%C3%A4us_Ziegenbalg)；[维基百科: Tranquebar Mission](https://en.wikipedia.org/wiki/Tranquebar_Mission) |
+| 1727 / 1732年 | 摩拉维亚弟兄会在赫仁护特（Herrnhut）开始昼夜祷告。1732年差派宣教士到圣托马斯岛（见5.3）。 | [维基百科: Moravian Church](https://en.wikipedia.org/wiki/Moravian_Church)；[维基百科: Nicolaus Zinzendorf](https://en.wikipedia.org/wiki/Nicolaus_Zinzendorf) |
+| 1740年代 | 大卫·布雷纳德（David Brainerd）在特拉华印第安人中事奉。他的日记由约拿单·爱德华兹（Jonathan Edwards）出版，激励了一代又一代的宣教士。 | [维基百科: David Brainerd](https://en.wikipedia.org/wiki/David_Brainerd)；[渴慕神 Desiring God: Oh, That I May Never Loiter on My Heavenly Journey（派博，1990）](https://www.desiringgod.org/messages/oh-that-i-may-never-loiter-on-my-heavenly-journey)；[渴慕神 Desiring God: His Suffering Sparked a Movement](https://www.desiringgod.org/articles/his-suffering-sparked-a-movement) |
 
 ### 4.6 第一时代：沿海地区（1792-1910年）
 
 | 年代 | 运动／事件 | 延伸阅读 |
 |---|---|---|
-| 1792-93年 | 威廉·克理（William Carey）：发表《探讨》，成立浸信会差会，抵达印度。他的口号，最早记载的形式是："期待大事；尝试大事。"（"Expect great things; attempt great things."）常被引用为"向神期待大事；为神尝试大事。" | [维基百科: William Carey](https://en.wikipedia.org/wiki/William_Carey_%28missionary%29)；[Desiring God（渴慕神）: Expect Great Things, Attempt Great Things](https://www.desiringgod.org/articles/expect-great-things-attempt-great-things)；[维基百科: Andrew Fuller](https://en.wikipedia.org/wiki/Andrew_Fuller)；[Desiring God（渴慕神）: He Stayed at Home to Save the World (Andrew Fuller)](https://www.desiringgod.org/articles/he-stayed-at-home-to-save-the-world) |
-| 1795-1799年 | 伦敦会和英国行教会（CMS）成立。 | [维基百科: London Missionary Society](https://en.wikipedia.org/wiki/London_Missionary_Society)；[维基百科: Church Mission Society](https://en.wikipedia.org/wiki/Church_Mission_Society) |
-| 1806-1810年 | 威廉斯学院的**干草堆祷告会**促成了美部会（ABCFM）的成立，这是美国第一个海外宣教机构。 | [维基百科: Haystack Prayer Meeting](https://en.wikipedia.org/wiki/Haystack_Prayer_Meeting)；[维基百科: American Board of Commissioners for Foreign Missions](https://en.wikipedia.org/wiki/American_Board_of_Commissioners_for_Foreign_Missions) |
-| 1807年 | 马礼逊（Robert Morrison），第一位来华的新教宣教士，把圣经译成中文。 | [维基百科: Robert Morrison](https://en.wikipedia.org/wiki/Robert_Morrison_%28missionary%29) |
-| 1813年 | 耶德逊夫妇（Adoniram and Ann Judson）在缅甸 | [维基百科: Adoniram Judson](https://en.wikipedia.org/wiki/Adoniram_Judson)；[Desiring God（渴慕神）: How Few There Are Who Die So Hard! (Piper, 2003)](https://www.desiringgod.org/messages/how-few-there-are-who-die-so-hard)；[Desiring God（渴慕神）: Adoniram Judson (free ebook)](https://www.desiringgod.org/books/adoniram-judson) |
-| 1840-1870年代 | 利文斯通（David Livingstone）在非洲。到西非的宣教士大量死亡，以致那里被称为"白人的坟墓"，许多人把行李装在棺材里出发。 | [维基百科: David Livingstone](https://en.wikipedia.org/wiki/David_Livingstone) |
-| 1858 | 约翰·佩顿（John G. Paton）前往新赫布里底群岛（今瓦努阿图）。最早到那里的宣教士约翰·威廉斯（John Williams）和詹姆斯·哈里斯（James Harris）于1839年登岸几分钟后就被杀害。佩顿在塔纳岛事奉四年后被迫离开，后来又回来，于1866年定居阿尼瓦岛，全岛后来都归信了基督；他在1897年出版了阿尼瓦语新约。派博（John Piper）在2000年关于佩顿的传记讲道中指出，从基督到这些岛屿迎来第一位宣教士，中间隔了十八个世纪。 | [维基百科: John G. Paton](https://en.wikipedia.org/wiki/John_Gibson_Paton)；[Desiring God（渴慕神）: You Will Be Eaten by Cannibals! (Piper, 2000)](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton)；[Desiring God（渴慕神）: Immortal Till His Work Was Done](https://www.desiringgod.org/articles/immortal-till-his-work-was-done) |
+| 1792-93年 | 威廉·克理（William Carey）：发表《探讨》（*An Enquiry*），成立浸信会差会，抵达印度。他的口号最早记载的形式是："期待大事；尝试大事。"（"Expect great things; attempt great things."）常被引用为"向神期待大事；为神尝试大事。" | [维基百科: William Carey](https://en.wikipedia.org/wiki/William_Carey_%28missionary%29)；[渴慕神 Desiring God: Expect Great Things, Attempt Great Things](https://www.desiringgod.org/articles/expect-great-things-attempt-great-things)；[维基百科: Andrew Fuller](https://en.wikipedia.org/wiki/Andrew_Fuller)；[渴慕神 Desiring God: He Stayed at Home to Save the World（富勒 Andrew Fuller）](https://www.desiringgod.org/articles/he-stayed-at-home-to-save-the-world) |
+| 1795-1799年 | 伦敦会（London Missionary Society）和英国行教会（Church Missionary Society）成立。 | [维基百科: London Missionary Society](https://en.wikipedia.org/wiki/London_Missionary_Society)；[维基百科: Church Mission Society](https://en.wikipedia.org/wiki/Church_Mission_Society) |
+| 1806-1810年 | 威廉斯学院的**干草堆祷告会**（Haystack Prayer Meeting）促成了美部会（ABCFM）的成立，这是美国第一个海外宣教机构。 | [维基百科: Haystack Prayer Meeting](https://en.wikipedia.org/wiki/Haystack_Prayer_Meeting)；[维基百科: American Board of Commissioners for Foreign Missions](https://en.wikipedia.org/wiki/American_Board_of_Commissioners_for_Foreign_Missions) |
+| 1807年 | 马礼逊（Robert Morrison）是第一位来华的新教宣教士，他把圣经译成了中文。 | [维基百科: Robert Morrison](https://en.wikipedia.org/wiki/Robert_Morrison_%28missionary%29) |
+| 1813年 | 耶德逊夫妇（Adoniram and Ann Judson）在缅甸 | [维基百科: Adoniram Judson](https://en.wikipedia.org/wiki/Adoniram_Judson)；[渴慕神 Desiring God: How Few There Are Who Die So Hard!（派博，2003）](https://www.desiringgod.org/messages/how-few-there-are-who-die-so-hard)；[渴慕神 Desiring God: Adoniram Judson（免费电子书）](https://www.desiringgod.org/books/adoniram-judson) |
+| 1840-1870年代 | 利文斯通（David Livingstone）在非洲。到西非的宣教士大批死亡，以致那里被称为"白人的坟墓"，许多人出发时把行李装在棺材里。 | [维基百科: David Livingstone](https://en.wikipedia.org/wiki/David_Livingstone) |
+| 1858年 | 约翰·佩顿（John G. Paton）前往新赫布里底群岛（今瓦努阿图）。最早到那里的宣教士约翰·威廉斯（John Williams）和詹姆斯·哈里斯（James Harris）于1839年登岸几分钟后就被杀害。佩顿在塔纳岛事奉四年后被迫离开，后来又回来，1866年在阿尼瓦岛定居，全岛后来都归信了基督；1897年他出版了阿尼瓦语新约。派博在2000年关于佩顿的传记讲道中指出，从基督到这些岛屿迎来第一位宣教士，中间隔了十八个世纪。 | [维基百科: John G. Paton](https://en.wikipedia.org/wiki/John_Gibson_Paton)；[渴慕神 Desiring God: You Will Be Eaten by Cannibals!（派博，2000）](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton)；[渴慕神 Desiring God: Immortal Till His Work Was Done](https://www.desiringgod.org/articles/immortal-till-his-work-was-done) |
 | 19世纪中叶 | 维恩（Henry Venn）和安德森（Rufus Anderson）提出本土教会的"三自"目标。 | [维基百科: Three-self formula](https://en.wikipedia.org/wiki/Three-self_formula)；[维基百科: Church Mission Society](https://en.wikipedia.org/wiki/Church_Mission_Society) |
 
 ### 4.7 第二时代：内陆地区（1865-1980年）
 
 | 年代 | 运动／事件 | 延伸阅读 |
 |---|---|---|
-| 1865年 | 戴德生（Hudson Taylor）创立中华内地会。 | [维基百科: Hudson Taylor](https://en.wikipedia.org/wiki/Hudson_Taylor)；[Desiring God（渴慕神）: The Ministry of Hudson Taylor as Life in Christ (Piper, 2014)](https://www.desiringgod.org/messages/the-ministry-of-hudson-taylor-as-life-in-christ)；[Desiring God（渴慕神）: Joy in Christ Kept Him in China](https://www.desiringgod.org/articles/joy-in-christ-kept-him-in-china) |
-| 1885年 | "剑桥七杰"，一批杰出的大学生，随内地会前往中国。 | [维基百科: Cambridge Seven](https://en.wikipedia.org/wiki/Cambridge_Seven) |
-| 1886年 | 学生志愿海外宣教运动："在这一代把福音传遍世界" | [维基百科: Student Volunteer Movement](https://en.wikipedia.org/wiki/Student_Volunteer_Movement) |
-| 1890年代 | 信心差会深入非洲内陆，包括苏丹内地会（SIM，1893年）和非洲内地会（AIM，1895年）。 | [维基百科: Africa Inland Mission](https://en.wikipedia.org/wiki/Africa_Inland_Mission) |
+| 1865年 | 戴德生（Hudson Taylor）创立中华内地会（China Inland Mission）。 | [维基百科: Hudson Taylor](https://en.wikipedia.org/wiki/Hudson_Taylor)；[渴慕神 Desiring God: The Ministry of Hudson Taylor as Life in Christ（派博，2014）](https://www.desiringgod.org/messages/the-ministry-of-hudson-taylor-as-life-in-christ)；[渴慕神 Desiring God: Joy in Christ Kept Him in China](https://www.desiringgod.org/articles/joy-in-christ-kept-him-in-china) |
+| 1885年 | "剑桥七杰"（The Cambridge Seven），一批杰出的大学生，随内地会前往中国。 | [维基百科: Cambridge Seven](https://en.wikipedia.org/wiki/Cambridge_Seven) |
+| 1886年 | 学生志愿海外宣教运动（Student Volunteer Movement）："在这一代把福音传遍世界" | [维基百科: Student Volunteer Movement](https://en.wikipedia.org/wiki/Student_Volunteer_Movement) |
+| 1890年代 | 信心差会深入非洲内陆，包括苏丹内地会（SIM，1893年）和非洲内地会（Africa Inland Mission，1895年）。 | [维基百科: Africa Inland Mission](https://en.wikipedia.org/wiki/Africa_Inland_Mission) |
 | 1910年 | 爱丁堡世界宣教大会 | [维基百科: 1910 World Missionary Conference](https://en.wikipedia.org/wiki/1910_World_Missionary_Conference) |
-| 1949-51年 | 宣教士被逐出中国。中国教会在逼迫中存活并大大增长。 | [维基百科: Christianity in China](https://en.wikipedia.org/wiki/Christianity_in_China)；[维基百科: Back to Jerusalem movement](https://en.wikipedia.org/wiki/Back_to_Jerusalem_movement) |
-| 1956年 | 吉姆·艾略特（Jim Elliot）和四位同工在厄瓜多尔被杀。他们的家人后来把福音传给瓦奥拉尼人，包括杀害他们的人。 | [维基百科: Operation Auca](https://en.wikipedia.org/wiki/Operation_Auca)；[维基百科: Jim Elliot](https://en.wikipedia.org/wiki/Jim_Elliot) |
-| 1950-60年代 | 新的工具和动员者：宣教航空团契（MAF）、基督教广播（HCJB、远东广播）、世界福音动员会（OM，1957年）和青年使命团（YWAM，1960年）。 | [维基百科: Mission Aviation Fellowship](https://en.wikipedia.org/wiki/Mission_Aviation_Fellowship)；[维基百科: HCJB](https://en.wikipedia.org/wiki/HCJB)；[维基百科: Operation Mobilisation](https://en.wikipedia.org/wiki/Operation_Mobilisation)；[维基百科: Youth With A Mission](https://en.wikipedia.org/wiki/Youth_With_A_Mission) |
+| 1949-51年 | 宣教士被逐出中国。中国教会在逼迫中存活下来，并且大大增长。 | [维基百科: Christianity in China](https://en.wikipedia.org/wiki/Christianity_in_China)；[维基百科: Back to Jerusalem movement](https://en.wikipedia.org/wiki/Back_to_Jerusalem_movement) |
+| 1956年 | 吉姆·艾略特（Jim Elliot）和四位同工在厄瓜多尔被杀。他们的家人后来把福音传给了瓦奥拉尼人（Waorani），包括杀害他们的那些人。 | [维基百科: Operation Auca](https://en.wikipedia.org/wiki/Operation_Auca)；[维基百科: Jim Elliot](https://en.wikipedia.org/wiki/Jim_Elliot) |
+| 1950-60年代 | 新的工具和动员者：宣教航空团契（MAF）、基督教广播（HCJB、远东广播 FEBC）、世界福音动员会（Operation Mobilisation，1957年）和青年使命团（YWAM，1960年）。 | [维基百科: Mission Aviation Fellowship](https://en.wikipedia.org/wiki/Mission_Aviation_Fellowship)；[维基百科: HCJB](https://en.wikipedia.org/wiki/HCJB)；[维基百科: Operation Mobilisation](https://en.wikipedia.org/wiki/Operation_Mobilisation)；[维基百科: Youth With A Mission](https://en.wikipedia.org/wiki/Youth_With_A_Mission) |
 
 ### 4.8 第三时代：未得之民（1934年至今）
 
 | 年代 | 运动／事件 | 延伸阅读 |
 |---|---|---|
-| 1934-42年 | 汤逊（Cameron Townsend）创立威克理夫圣经翻译会／暑期语言学院（SIL），着眼于每一种语言。 | [维基百科: Wycliffe Bible Translators](https://en.wikipedia.org/wiki/Wycliffe_Bible_Translators)；[维基百科: Christian mission](https://en.wikipedia.org/wiki/Christian_mission) |
-| 1955年 | 马盖文（Donald McGavran）的《神的桥梁》指出，民族是藉着家庭和群体的关系网络归信的。 | [维基百科: Donald McGavran](https://en.wikipedia.org/wiki/Donald_McGavran) |
+| 1934-42年 | 汤逊（Cameron Townsend）创立威克理夫圣经翻译会（Wycliffe Bible Translators）／暑期语言学院（SIL），着眼于每一种语言。 | [维基百科: Wycliffe Bible Translators](https://en.wikipedia.org/wiki/Wycliffe_Bible_Translators)；[维基百科: Christian mission](https://en.wikipedia.org/wiki/Christian_mission) |
+| 1955年 | 马盖文（Donald McGavran）的《神的桥梁》（*The Bridges of God*）指出，民族是藉着家庭和群体的关系网络归信的。 | [维基百科: Donald McGavran](https://en.wikipedia.org/wiki/Donald_McGavran) |
 | 1974年 | **洛桑大会。** 温德华（Ralph Winter）的演讲把焦点从国家转向"隐藏的"（未得的）民族。 | [维基百科: Lausanne Movement](https://en.wikipedia.org/wiki/Lausanne_Committee_for_World_Evangelization)；[维基百科: Ralph D. Winter](https://en.wikipedia.org/wiki/Ralph_D._Winter) |
-| 1976年 | 温德华（Ralph Winter）创立美国世界宣教中心，随后有"宇宙之光"（*Perspectives*）课程。 | [维基百科: U.S. Center for World Mission](https://en.wikipedia.org/wiki/U.S._Center_for_World_Mission)；[维基百科: Ralph D. Winter](https://en.wikipedia.org/wiki/Ralph_D._Winter) |
-| 1989-2000年 | 公元2000年运动。约书亚计划于1995年开始。 | [维基百科: Joshua Project](https://en.wikipedia.org/wiki/Joshua_Project)；[joshuaproject.net](https://joshuaproject.net/) |
+| 1976年 | 温德华创立美国世界宣教中心（U.S. Center for World Mission），随后有"宇宙之光"（*Perspectives*）课程。 | [维基百科: U.S. Center for World Mission](https://en.wikipedia.org/wiki/U.S._Center_for_World_Mission)；[维基百科: Ralph D. Winter](https://en.wikipedia.org/wiki/Ralph_D._Winter) |
+| 1989-2000年 | 公元2000年运动（AD2000 and Beyond）。约书亚计划（Joshua Project）于1995年开始。 | [维基百科: Joshua Project](https://en.wikipedia.org/wiki/Joshua_Project)；[joshuaproject.net](https://joshuaproject.net/) |
 | 1990年代至今 | 植堂运动与门徒倍增运动 | [维基百科: Christian mission](https://en.wikipedia.org/wiki/Christian_mission)；[维基百科: Three-self formula](https://en.wikipedia.org/wiki/Three-self_formula) |
 | 2000年代至今 | **多数世界的差派**：来自韩国、巴西、尼日利亚、印度和中国（"传福音回耶路撒冷"）。现在世界上大多数基督徒住在南方世界。 | [维基百科: Back to Jerusalem movement](https://en.wikipedia.org/wiki/Back_to_Jerusalem_movement) |
 | 2010、2024年 | 第三届洛桑大会（开普敦）和第四届洛桑大会（首尔-仁川） | [维基百科: Lausanne Movement](https://en.wikipedia.org/wiki/Lausanne_Committee_for_World_Evangelization) |
@@ -186,13 +186,13 @@
 
 ### 4.9 各时代的共同模式
 
-1. **祷告先于差派。** 例子有安提阿、赫仁护特、干草堆祷告会和联合祷告运动（[徒 13:1-3](../../passages/acts-13.kjv.md#v1-3)；[太 9:38](../../passages/matthew-9.kjv.md#v38)）。
-2. **心中语言的圣经能存留。** 乌斐拉（Ulfilas）、西里尔和美多迪乌斯（Cyril and Methodius）、齐根巴格（Ziegenbalg）、克理（Carey）、马礼逊（Robert Morrison）、耶德逊（Judson）和威克理夫都说明了这一点（[徒 2:8](../../passages/acts-2.kjv.md#v8)；[罗 10:17](../../passages/romans-10.kjv.md#v17)）。在圣经没有被翻译的地方，例如东方教会在中国，教会就衰微了。
-3. **受苦是途径，不只是代价。** 卜尼法斯（Boniface）、西非的宣教士、耶德逊（Judson）夫妇和艾略特一家都说明了这一点（[约 12:24](../../passages/john-12.chinese-trad.md#v24)；[西 1:24](../../passages/colossians-1.kjv.md#v24)；[提后 2:10](../../passages/2-timothy-2.kjv.md#v10)）。
+1. **祷告先于差派。** 例如安提阿、赫仁护特、干草堆祷告会和联合祷告运动（Concert of Prayer）（[徒 13:1-3](../../passages/acts-13.kjv.md#v1-3)；[太 9:38](../../passages/matthew-9.kjv.md#v38)）。
+2. **心中语言的圣经能存留。** 乌斐拉、西里尔和美多迪乌斯、齐根巴格、克理（Carey）、马礼逊、耶德逊（Judson）和威克理夫都说明了这一点（[徒 2:8](../../passages/acts-2.kjv.md#v8)；[罗 10:17](../../passages/romans-10.kjv.md#v17)）。在圣经没有被翻译的地方，例如东方教会在中国，教会就衰微了。
+3. **受苦是途径，不只是代价。** 卜尼法斯、西非的宣教士、耶德逊夫妇和艾略特一家都说明了这一点（[约 12:24](../../passages/john-12.chinese-trad.md#v24)；[西 1:24](../../passages/colossians-1.kjv.md#v24)；[提后 2:10](../../passages/2-timothy-2.kjv.md#v10)）。
 4. **逼迫使种子散开。** 比较[徒 8:4](../../passages/acts-8.kjv.md#v4) 和1950年以后中国教会的增长。
 5. **福音与权力混杂会损害见证。** 十字军、西班牙的征服、殖民主义和寄宿学校都显明了这一点（[约 18:36](../../passages/john-18.chinese-trad.md#v36)；[林后 4:5](../../passages/2-corinthians-4.kjv.md#v5)）。
 6. **由本地领袖带领的运动才能持久。** 比较[徒 14:23](../../passages/acts-14.kjv.md#v23) 和[多 1:5](../../passages/titus-1.kjv.md#v5) 与三自教会、克伦族、韩国和中国。
-7. **每个时代都是由少数拒绝接受当时借口的人开启的。** 克理（Carey）回应了极端加尔文主义，戴德生（Hudson Taylor）回应了"只到沿海"的观念，汤逊（Cameron Townsend）和温德华（Ralph Winter）回应了"每个国家都已经有教会"的观念（[赛 6:8](../../passages/isaiah-6.wlc.md#v8)；[罗 15:20](../../passages/romans-15.kjv.md#v20)）。
+7. **每个时代都是由少数拒绝接受当时借口的人开启的。** 克理回应了极端加尔文主义，戴德生回应了"只到沿海"的想法，汤逊和温德华回应了"每个国家都已经有教会"的想法（[赛 6:8](../../passages/isaiah-6.wlc.md#v8)；[罗 15:20](../../passages/romans-15.kjv.md#v20)）。
 
 ---
 
@@ -204,19 +204,19 @@
 
 | 运动 | 成果 | 失败与教训 |
 |---|---|---|
-| **使徒时代的教会**（主后30-300年） | 藉着普通信徒、家庭和逼迫遍传罗马帝国（[徒 8:4](../../passages/acts-8.kjv.md#v4)）。 | 常态是一个造就门徒、会众自己倍增的教会，而不是由专职人员做工。*经文：[徒 8:4](../../passages/acts-8.kjv.md#v4)；[11:19-21](../../passages/acts-11.kjv.md#v19-21)；[帖前 1:8](../../passages/1-thessalonians-1.kjv.md#v8)。* |
+| **使徒时代的教会**（主后30-300年） | 藉着普通信徒、家庭和逼迫传遍罗马帝国（[徒 8:4](../../passages/acts-8.kjv.md#v4)）。 | 常态是一个造就门徒、会众自己倍增的教会，而不是由专职人员做工。*经文：[徒 8:4](../../passages/acts-8.kjv.md#v4)；[11:19-21](../../passages/acts-11.kjv.md#v19-21)；[帖前 1:8](../../passages/1-thessalonians-1.kjv.md#v8)。* |
 | **东方教会**（"景教"） | 传到波斯、印度、中亚，并**在635年到达中国**（大秦景教流行中国碑，781年）。 | 在中国基本消失了。它依赖精英和朝廷的青睐，在当地语言和文化中扎根很浅，培养的本地领袖太少。**教训：没有本土教会和心中语言的圣经，宣教就无法持久。** *经文：[徒 2:8](../../passages/acts-2.kjv.md#v8)；[林前 14:9](../../passages/1-corinthians-14.kjv.md#v9)；[诗 146:3](../../passages/psalms-146.chinese-trad.md#v3)；[多 1:5](../../passages/titus-1.kjv.md#v5)。* |
-| **凯尔特和修道院宣教**（帕特里克（Saint Patrick）、科伦巴（Columba）、卜尼法斯（Boniface）） | 藉着祷告和学习的群体，向爱尔兰、苏格兰和北欧大部分地区传福音。 | 整个部落集体受洗，有时产生的只是挂名的基督教。**教训：民族性的运动之后需要深入的教导。** *经文：[太 13:20-21](../../passages/matthew-13.kjv.md#v20-21)；[徒 2:42](../../passages/acts-2.kjv.md#v42)；[西 1:28](../../passages/colossians-1.kjv.md#v28)。* |
+| **凯尔特和修道院宣教**（帕特里克、科伦巴、卜尼法斯） | 藉着祷告和学习的群体，向爱尔兰、苏格兰和北欧大部分地区传福音。 | 整个部落集体受洗，有时产生的只是挂名的基督教。**教训：民族性的归信运动之后需要深入的教导。** *经文：[太 13:20-21](../../passages/matthew-13.kjv.md#v20-21)；[徒 2:42](../../passages/acts-2.kjv.md#v42)；[西 1:28](../../passages/colossians-1.kjv.md#v28)。* |
 
 ### 5.2 宗教改革与宣教的空白
 
-改革家恢复了福音：因信称义、圣经的权威、信徒皆祭司。然而大约**两个世纪**之久，新教教会相对很少开展跨文化宣教。原因包括：在宗教战争中求存、早期缺乏新教的海上帝国，以及某些圈子相信大使命已由使徒完成。也有例外，例如日内瓦支持的巴西宣教尝试（1557年）和约翰·艾略特（John Eliot）在阿尔冈昆人中的工作。
+改教家恢复了福音：因信称义、圣经的权威、信徒皆祭司。然而大约**两个世纪**之久，新教教会相对很少开展跨文化宣教。原因包括：在宗教战争中求存、早期缺少新教的海上帝国，以及某些圈子相信大使命已由使徒完成。也有例外，例如日内瓦支持的巴西宣教尝试（1557年）和约翰·艾略特在阿尔冈昆人中的工作。
 
-**教训：** 纯正的教义不会自动产生宣教的顺服。正统信仰必须刻意付诸行动。*经文：[雅 1:22](../../passages/james-1.kjv.md#v22)；[罗 10:14-15](../../passages/romans-10.kjv.md#v14-15)。基督应许"常与你们同在，直到世界的末了"（[太 28:20](../../passages/matthew-28.kjv.md#v20)），表明大使命是赐给每个时代的教会，而不只是赐给使徒。*
+**教训：** 纯正的教义不会自动带来宣教的顺服。正统信仰必须刻意付诸行动。*经文：[雅 1:22](../../passages/james-1.kjv.md#v22)；[罗 10:14-15](../../passages/romans-10.kjv.md#v14-15)。基督应许"常与你们同在，直到世界的末了"（[太 28:20](../../passages/matthew-28.kjv.md#v20)），表明大使命是赐给每个时代的教会，而不只是赐给使徒。*
 
 ### 5.3 摩拉维亚弟兄会（1727年起）
 
-- 在亲岑多夫（Zinzendorf）伯爵带领下，赫仁护特**于1727年开始昼夜不停的祷告守望，据说持续了约一个世纪。**
+- 在亲岑多夫伯爵（Count Zinzendorf）带领下，赫仁护特**于1727年开始昼夜不停的祷告守望，据说持续了约一个世纪。**
 - 从这个祷告的群体中，第一批摩拉维亚宣教士于**1732年**去到圣托马斯岛的奴隶中间。后来他们又去了格陵兰、苏里南、南非和美洲原住民部族。
 - 他们差派的宣教士占会众的比例非常高，靠手艺自养，并影响了约翰·卫斯理（John Wesley）。
 
@@ -226,47 +226,47 @@
 
 | 要素 | 成果 | 失败与教训 |
 |---|---|---|
-| **爱德华兹（Edwards）和怀特菲尔德（Whitefield）**（第一次大觉醒） | 大西洋两岸的大复兴，讲道深刻论及神的圣洁和人的罪。 | 据说怀特菲尔德曾说，卫斯理（Wesley）的归信者被保守了下来，而他自己的许多归信者就像"一根沙绳"。**教训：没有组织化的跟进，传道的果子会流失。** *经文：[徒 14:21-23](../../passages/acts-14.kjv.md#v21-23)；[15:36](../../passages/acts-15.kjv.md#v36)；[西 1:28-29](../../passages/colossians-1.kjv.md#v28-29)。* |
-| **卫斯理（Wesley）的循道会班会** | 约12人的小组，每周与一位带领者聚会，彼此深入询问灵魂的光景。循道会迅速增长并且持久。 | 这是新教中**彼此督责**的最佳榜样。后来循道会失去了班会，也就失去了许多活力。*经文：[来 3:13](../../passages/hebrews-3.kjv.md#v13)；[10:24-25](../../passages/hebrews-10.kjv.md#v24-25)；[雅 5:16](../../passages/james-5.kjv.md#v16)；[加 6:1-2](../../passages/galatians-6.kjv.md#v1-2)。* |
-| **芬尼（Charles Finney）与第二次大觉醒**（1820-30年代） | 大量的人作出回应。随后兴起废奴、禁酒等改革运动。 | 芬尼的"新方法"，例如"焦虑席"，以及复兴就是正确使用正确方法的观点，把焦点转向**技巧和决志**。许多历史学家把现代的"决志主义"追溯到这里，芬尼本人后来也为归信者的退后感到痛心。**教训：方法能引发并非重生的回应。** 新生是圣灵的工作，我们的方法不可试图制造它。*经文：[约 1:12-13](../../passages/john-1.md#v12-13)；[3:8](../../passages/john-3.chinese-trad.md#v8)；[林前 2:4-5](../../passages/1-corinthians-2.kjv.md#v4-5)；[林后 4:2](../../passages/2-corinthians-4.kjv.md#v2)；[太 7:21-23](../../passages/matthew-7.kjv.md#v21-23)。* |
+| **爱德华兹（Edwards）和怀特菲尔德（Whitefield）**（第一次大觉醒） | 大西洋两岸的大复兴，讲道深刻论及神的圣洁和人的罪。 | 据说怀特菲尔德曾说，卫斯理的归信者被保守了下来，而他自己的许多归信者却像"一根沙绳"。**教训：没有组织化的跟进，传道的果子会流失。** *经文：[徒 14:21-23](../../passages/acts-14.kjv.md#v21-23)；[15:36](../../passages/acts-15.kjv.md#v36)；[西 1:28-29](../../passages/colossians-1.kjv.md#v28-29)。* |
+| **卫斯理（Wesley）的循道会班会** | 约12人的小组，每周与一位带领者聚会，深入询问每个人灵魂的光景。循道会迅速增长，并且持久。 | 这是新教中**彼此督责**最好的榜样。后来循道会失去了班会，也就失去了许多活力。*经文：[来 3:13](../../passages/hebrews-3.kjv.md#v13)；[10:24-25](../../passages/hebrews-10.kjv.md#v24-25)；[雅 5:16](../../passages/james-5.kjv.md#v16)；[加 6:1-2](../../passages/galatians-6.kjv.md#v1-2)。* |
+| **芬尼（Charles Finney）与第二次大觉醒**（1820-30年代） | 大量的人作出回应。随后兴起了废奴、禁酒等改革运动。 | 芬尼的"新方法"，例如"焦虑席"，以及"复兴就是正确使用正确方法"的观点，把焦点转向了**技巧和决志**。许多历史学家把现代的"决志主义"追溯到这里，芬尼本人后来也为归信者的退后感到痛心。**教训：方法能引发并非重生的回应。** 新生是圣灵的工作，我们的方法不可试图制造它。*经文：[约 1:12-13](../../passages/john-1.md#v12-13)；[3:8](../../passages/john-3.chinese-trad.md#v8)；[林前 2:4-5](../../passages/1-corinthians-2.kjv.md#v4-5)；[林后 4:2](../../passages/2-corinthians-4.kjv.md#v2)；[太 7:21-23](../../passages/matthew-7.kjv.md#v21-23)。* |
 
 ### 5.5 近代宣教运动（1792-1910年）
 
-- **威廉·克理（William Carey）**（1761-1834）于**1792年**发表《探讨基督徒使用方法使异教徒归信的责任》，协助成立浸信会差会，1793年前往印度。据说当时一些浸信会领袖以极端加尔文主义的理由劝阻他。他的团队把圣经译成多种印度语言，他被称为"近代宣教之父"。
-  - **教训：** 一位特选浸信会（Particular Baptist）的加尔文主义者，推翻了"神的主权使'方法'成为不必要"这个借口。*经文：[罗 10:14-15](../../passages/romans-10.kjv.md#v14-15)；[徒 18:9-10](../../passages/acts-18.kjv.md#v9-10)；[提后 2:10](../../passages/2-timothy-2.kjv.md#v10)；[赛 54:2-3](../../passages/isaiah-54.wlc.md#v2-3)，这是克理（Carey）那篇著名讲道的经文。*
-- **耶德逊（Judson）夫妇**于1813年前往缅甸。他们的工作，包括缅文圣经，带来了庞大而持久的教会，尤其在克伦族中。耶德逊等了大约六年才有第一位缅甸归信者，并且坐过监。*经文：[林后 4:8-12](../../passages/2-corinthians-4.kjv.md#v8-12)；[加 6:9](../../passages/galatians-6.kjv.md#v9)。*
-- **戴德生（Hudson Taylor）**于**1865年**创立中华内地会。他深入内地，而不是留在沿海，穿中国服装，并招募平信徒和单身女性。
+- **威廉·克理（William Carey）**（1761-1834）于**1792年**发表《探讨基督徒使用方法使异教徒归信的责任》（*An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens*），协助成立浸信会差会，1793年前往印度。据说当时一些浸信会领袖以极端加尔文主义的理由劝阻他。他的团队把圣经译成多种印度语言，他被称为"近代宣教之父"。
+  - **教训：** 一位特选浸信会（Particular Baptist）的加尔文主义者，推翻了"神的主权使'方法'成为不必要"这个借口。*经文：[罗 10:14-15](../../passages/romans-10.kjv.md#v14-15)；[徒 18:9-10](../../passages/acts-18.kjv.md#v9-10)；[提后 2:10](../../passages/2-timothy-2.kjv.md#v10)；[赛 54:2-3](../../passages/isaiah-54.wlc.md#v2-3)，这是克理那篇著名讲道的经文。*
+- **耶德逊夫妇（Adoniram and Ann Judson）**于1813年前往缅甸。他们的工作，包括缅文圣经，带来了庞大而持久的教会，尤其在克伦族（Karen）中。耶德逊等了大约六年才有第一位缅甸归信者，并且坐过监。*经文：[林后 4:8-12](../../passages/2-corinthians-4.kjv.md#v8-12)；[加 6:9](../../passages/galatians-6.kjv.md#v9)。*
+- **戴德生（Hudson Taylor）**于**1865年**创立中华内地会。他深入内地，而不是留在沿海；他穿中国服装，并招募平信徒和单身女性。
   - **教训：** 去没有人去过的地方，除去那些并非福音本身所带来的文化障碍。*经文：[罗 15:20](../../passages/romans-15.kjv.md#v20)；[林前 9:19-23](../../passages/1-corinthians-9.kjv.md#v19-23)；[加 5:11](../../passages/galatians-5.kjv.md#v11)。*
-- **维恩和安德森**提出**"三自"目标**：自治、自养、自传的教会。*经文：[徒 14:23](../../passages/acts-14.kjv.md#v23)；[20:32](../../passages/acts-20.kjv.md#v32)；[多 1:5](../../passages/titus-1.kjv.md#v5)。*
+- **维恩（Henry Venn）和安德森（Rufus Anderson）**提出**"三自"目标**：自治、自养、自传的教会。*经文：[徒 14:23](../../passages/acts-14.kjv.md#v23)；[20:32](../../passages/acts-20.kjv.md#v32)；[多 1:5](../../passages/titus-1.kjv.md#v5)。*
 - **学生志愿海外宣教运动**（1886年）的口号是"在这一代把福音传遍世界"。它差派了成千上万的学生出国。*经文：[太 24:14](../../passages/matthew-24.kjv.md#v14)；[赛 6:8](../../passages/isaiah-6.wlc.md#v8)。*
 - **爱丁堡世界宣教大会**（1910年）是乐观情绪的高峰。
 
 **这个时代的失败：**
-- **与殖民主义纠缠。** 福音常常与西方文化和政治权力一同被传讲，以致在许多地方基督教被看作"洋教"或"白人的宗教"。*经文：[约 18:36](../../passages/john-18.chinese-trad.md#v36)；[林前 2:1-5](../../passages/1-corinthians-2.kjv.md#v1-5)；[林后 4:5](../../passages/2-corinthians-4.kjv.md#v5)；[徒 15:19](../../passages/acts-15.kjv.md#v19)。*
-- **家长式作风。** 在许多禾场，"三自"原则在理论上被采纳，在实践中却被拖延了几十年。本地领袖被当作宣教士手下的"助手"，阻碍了本土教会的增长。1949-51年宣教士被逐出中国时，许多观察者预料教会会消亡。结果在中国领袖带领下，教会大大增长。**这是对长期不肯交出控制权的审判。** *经文：[林前 3:6-7](../../passages/1-corinthians-3.kjv.md#v6-7)；[徒 20:32](../../passages/acts-20.kjv.md#v32)；[腓 1:6](../../passages/philippians-1.kjv.md#v6)。*
-- **自由神学的偏离。** 1910年以后，许多主流宗派的宣教从传讲福音转向单单从事社会事业。在美国北长老会（Presbyterian Church in the U.S.A.），1932年的平信徒海外宣教调查（出版为《重新思考宣教》，*Re-Thinking Missions*）质疑宣教士是否还应当寻求使人归信。梅钦（J. Gresham Machen）于1933年成立长老会海外宣教独立差会（Independent Board for Presbyterian Foreign Missions）作为回应，并因此被停止牧职。学生志愿运动本身也衰落了。*经文：[加 1:6-9](../../passages/galatians-1.kjv.md#v6-9)；[罗 1:16](../../passages/romans-1.kjv.md#v16)；[林前 15:1-4](../../passages/1-corinthians-15.kjv.md#v1-4)。行善帮助穷人是神的命令（[加 6:10](../../passages/galatians-6.kjv.md#v10)），但不能取代和好的道（[林后 5:19-20](../../passages/2-corinthians-5.kjv.md#v19-20)）。*
+- **与殖民主义纠缠。** 福音常常与西方文化和政治权力一同被传讲，以致在许多地方基督教被看作"洋教"，即"白人的宗教"。*经文：[约 18:36](../../passages/john-18.chinese-trad.md#v36)；[林前 2:1-5](../../passages/1-corinthians-2.kjv.md#v1-5)；[林后 4:5](../../passages/2-corinthians-4.kjv.md#v5)；[徒 15:19](../../passages/acts-15.kjv.md#v19)。*
+- **家长式作风。** 在许多禾场，"三自"原则在理论上被接受，在实践中却拖延了几十年。本地领袖被当作宣教士手下的"助手"，阻碍了本土教会的增长。1949-51年宣教士被逐出中国时，许多观察者预料教会会消亡，结果教会在中国领袖带领下大大增长。**这是对长期不肯交出控制权的审判。** *经文：[林前 3:6-7](../../passages/1-corinthians-3.kjv.md#v6-7)；[徒 20:32](../../passages/acts-20.kjv.md#v32)；[腓 1:6](../../passages/philippians-1.kjv.md#v6)。*
+- **自由神学的偏离。** 1910年以后，许多主流宗派的宣教从传讲福音转向单单从事社会事业。在美国北长老会（Presbyterian Church in the U.S.A.），1932年的平信徒海外宣教调查（Laymen's Foreign Missions Inquiry，出版为《重新思考宣教》，*Re-Thinking Missions*）质疑宣教士是否还应当寻求使人归信。梅钦（J. Gresham Machen）于1933年成立长老会海外宣教独立差会（Independent Board for Presbyterian Foreign Missions）作为回应，并因此被停止牧职。学生志愿运动本身也衰落了。*经文：[加 1:6-9](../../passages/galatians-1.kjv.md#v6-9)；[罗 1:16](../../passages/romans-1.kjv.md#v16)；[林前 15:1-4](../../passages/1-corinthians-15.kjv.md#v1-4)。行善帮助穷人是神的命令（[加 6:10](../../passages/galatians-6.kjv.md#v10)），但不能取代那和好的道（[林后 5:19-20](../../passages/2-corinthians-5.kjv.md#v19-20)）。*
 
 ### 5.6 20世纪：科技、布道大会与未得之民
 
 | 运动 | 成果 | 失败与批评 |
 |---|---|---|
-| **威克理夫圣经翻译会／SIL**（汤逊（Cameron Townsend），1930-40年代） | 圣经被译成数千种语言，常常附带识字工作。 | 这工作缓慢而昂贵。许多语言仍没有完整的圣经。**教训：心中语言的圣经是根基，东方教会的失败就是前车之鉴。** *经文：[罗 10:17](../../passages/romans-10.kjv.md#v17)；[诗 119:130](../../passages/psalms-119.chinese-trad.md#v130)；[启 7:9](../../passages/revelation-7.kjv.md#v9)。* |
-| **葛培理（Billy Graham）布道大会**（1947-2005年） | 向庞大的听众传讲，清楚呼召人悔改信主。葛培理与当地教会合作，设立了辅导和跟进的项目。 | 批评者，包括一些布道家本人，指出走到台前的人中只有少数后来在教会中活跃。**薄弱的一环是当地教会的跟进，而不是传道本身。** *经文：[徒 2:41-42](../../passages/acts-2.kjv.md#v41-42)；[帖前 2:7-12](../../passages/1-thessalonians-2.kjv.md#v7-12)。* |
-| **学园传道会、"属灵四律"、《耶稣传》电影、三元福音布道** | 装备了数以百万计的平信徒分享福音。《耶稣传》电影以多种语言触及了巨大的全球观众。 | 简短、公式化的讲法有可能略去圣洁、罪、悔改和作门徒的代价。计算"表示决志"的人数可能夸大表面的成果。*经文：[路 14:28-33](../../passages/luke-14.kjv.md#v28-33)；[徒 20:21](../../passages/acts-20.kjv.md#v21), [27](../../passages/acts-20.kjv.md#v27)。* |
-| **教会增长与慕道友导向运动**（1970-2000年代） | 大型教会、文化上的亲和力，许多人与教会有了接触。 | 柳溪教会自己的《揭示》（*Reveal*）研究（2007年）承认，其项目并不能可靠地造就成熟的门徒。有些做法为了吸引人而淡化罪与悔改。*经文：[林前 1:22-24](../../passages/1-corinthians-1.kjv.md#v22-24)；[提后 4:2-4](../../passages/2-timothy-4.kjv.md#v2-4)；[加 1:10](../../passages/galatians-1.kjv.md#v10)。* |
-| **1974年洛桑大会与温德华（Ralph Winter）的"隐藏民族"** | 把宣教焦点从国家转向**族群**。由此产生了美国世界宣教中心、"宇宙之光"课程、公元2000年运动和约书亚计划。 | 使任务变得可以衡量。批评者指出，族群的视角可能忽略城市、散居和混合的群体，而且"已得"只是一个统计门槛，不是属灵的实况。*经文：[启 5:9](../../passages/revelation-5.kjv.md#v9)；[诗 67:3-4](../../passages/psalms-67.chinese-trad.md#v3-4)；[徒 17:26-27](../../passages/acts-17.kjv.md#v26-27)。* |
-| **植堂运动／门徒倍增运动**（1990年代至今） | 报告显示在一些抗拒福音的民族中出现快速倍增，包括在南亚和非洲。这些做法强调以顺服为本、可复制、由平信徒带领的门徒训练。 | 批评包括：教义浅薄、牧养监督薄弱、数字夸大或无法核实，以及受过训练的长老和纯正教导的位置太少。明智的实践者兼顾速度与深度。*经文：[徒 19:10](../../passages/acts-19.kjv.md#v10)（速度）；[提前 3:6](../../passages/1-timothy-3.kjv.md#v6)；[多 1:9](../../passages/titus-1.kjv.md#v9)（深度）。* |
+| **威克理夫圣经翻译会／SIL**（汤逊 Cameron Townsend，1930-40年代） | 圣经被译成数千种语言，常常附带识字工作。 | 这工作缓慢而昂贵，许多语言仍没有完整的圣经。**教训：心中语言的圣经是根基，东方教会的失败就是前车之鉴。** *经文：[罗 10:17](../../passages/romans-10.kjv.md#v17)；[诗 119:130](../../passages/psalms-119.chinese-trad.md#v130)；[启 7:9](../../passages/revelation-7.kjv.md#v9)。* |
+| **葛培理（Billy Graham）布道大会**（1947-2005年） | 向极多的听众传讲，清楚呼召人悔改信主。葛培理与当地教会合作，设立了辅导和跟进的项目。 | 批评者，包括一些布道家本人，指出走到台前的人中只有少数后来在教会中活跃。**薄弱的一环是当地教会的跟进，而不是传道本身。** *经文：[徒 2:41-42](../../passages/acts-2.kjv.md#v41-42)；[帖前 2:7-12](../../passages/1-thessalonians-2.kjv.md#v7-12)。* |
+| **学园传道会（Cru）、"属灵四律"、《耶稣传》电影、三元福音布道（Evangelism Explosion）** | 装备了数以百万计的平信徒分享福音。《耶稣传》电影以多种语言触及了巨大的全球观众。 | 简短、公式化的讲法有可能略去圣洁、罪、悔改和作门徒的代价。计算"表示决志"的人数可能夸大表面的成果。*经文：[路 14:28-33](../../passages/luke-14.kjv.md#v28-33)；[徒 20:21](../../passages/acts-20.kjv.md#v21), [27](../../passages/acts-20.kjv.md#v27)。* |
+| **教会增长与慕道友导向运动**（1970-2000年代） | 大型教会、文化上的亲和力，许多人与教会有了接触。 | 柳溪教会（Willow Creek）自己的《揭示》（*Reveal*）研究（2007年）承认，其项目并不能可靠地造就成熟的门徒。有些做法为了吸引人而淡化了罪与悔改。*经文：[林前 1:22-24](../../passages/1-corinthians-1.kjv.md#v22-24)；[提后 4:2-4](../../passages/2-timothy-4.kjv.md#v2-4)；[加 1:10](../../passages/galatians-1.kjv.md#v10)。* |
+| **1974年洛桑大会与温德华的"隐藏民族"** | 把宣教焦点从国家转向**族群**。由此产生了美国世界宣教中心、"宇宙之光"课程、公元2000年运动和约书亚计划。 | 它使任务变得可以衡量。批评者指出，族群的视角可能忽略城市、散居和混合的群体，而且"已得"只是一个统计门槛，不是属灵的实况。*经文：[启 5:9](../../passages/revelation-5.kjv.md#v9)；[诗 67:3-4](../../passages/psalms-67.chinese-trad.md#v3-4)；[徒 17:26-27](../../passages/acts-17.kjv.md#v26-27)。* |
+| **植堂运动／门徒倍增运动**（1990年代至今） | 报告显示在一些抗拒福音的民族中出现快速倍增，包括南亚和非洲。这些做法强调以顺服为本、可复制、由平信徒带领的门徒训练。 | 批评包括：教义浅薄、牧养监督薄弱、数字夸大或无法核实，以及受过训练的长老和纯正教导的位置太少。明智的实践者兼顾速度与深度。*经文：[徒 19:10](../../passages/acts-19.kjv.md#v10)（速度）；[提前 3:6](../../passages/1-timothy-3.kjv.md#v6)；[多 1:9](../../passages/titus-1.kjv.md#v9)（深度）。* |
 | **多数世界的差派**（韩国、巴西、尼日利亚、印度、中国的"传福音回耶路撒冷"异象等） | 基督教和宣教差派的重心都已移向南方和东方。 | 这纠正了只以西方为中心的思维，也挑战西方教会作同工，不要袖手旁观，好像这任务现在属于别人。*经文：[徒 13:1](../../passages/acts-13.kjv.md#v1)（安提阿多民族的领袖）；[腓 1:5](../../passages/philippians-1.kjv.md#v5)；[林前 12:21](../../passages/1-corinthians-12.kjv.md#v21)。* |
 
 ### 5.7 本地的失败：向本国各族群传福音
 
 同样的模式也出现在本地。
 
-- **美洲原住民宣教。** 约翰·艾略特（John Eliot）把圣经译成马萨诸塞语（1663年），大卫·布雷纳德（David Brainerd）在特拉华人中的事奉大有能力。然而随着时间推移，许多"宣教"工作与政府的同化政策融为一体。**19世纪末和20世纪的印第安寄宿学校**，其中许多由教会开办，试图从儿童身上除去他们的语言和文化。那里的许多虐待现已有据可查。直到今天，福音派基督教在许多部族中仍缺乏本土领袖。
+- **美洲原住民宣教。** 约翰·艾略特把圣经译成马萨诸塞语（1663年），大卫·布雷纳德在特拉华人中的事奉大有能力。然而随着时间推移，许多"宣教"工作与政府的同化政策融为一体。**19世纪末和20世纪的印第安寄宿学校**，其中许多由教会开办，试图从儿童身上除去他们的语言和文化。那里的许多虐待现已有据可查。直到今天，福音派基督教在许多部族中仍缺乏本土领袖。
   - **教训：福音与文化征服一同被传讲，福音的名声因此受损。** *经文：[罗 2:24](../../passages/romans-2.kjv.md#v24)；[林前 9:22](../../passages/1-corinthians-9.kjv.md#v22)；[徒 17:26](../../passages/acts-17.kjv.md#v26)；[太 18:6](../../passages/matthew-18.kjv.md#v6)。*
-- **种族与美国教会。** 美南浸信会于**1845年**成立，部分原因是是否差派蓄奴的宣教士这一问题。**1995年**，美南浸信会正式为其历史上的种族主义悔改。种族隔离的教会使旁观的邻舍很难相信福音所说的在一个身体里和好的信息（[弗 2:14-16](../../passages/ephesians-2.kjv.md#v14-16)）。
-  - **教训：教会自身的不合与和好的信息相矛盾。** *经文：[加 2:11-14](../../passages/galatians-2.kjv.md#v11-14)（保罗当面抵挡彼得的种族隔离）；[加 3:28](../../passages/galatians-3.kjv.md#v28)；[弗 2:14-16](../../passages/ephesians-2.kjv.md#v14-16)；[雅 2:1-9](../../passages/james-2.kjv.md#v1-9)；[约 13:35](../../passages/john-13.chinese-trad.md#v35)。*
-- **我们城市中的未得之民。** 移民把许多未得之民的成员带到了美国城市，包括索马里人、库尔德人、普什图人、旁遮普人、许多印度教和穆斯林群体，以及国际学生。许多地方教会对他们没有刻意的事工。约翰·派博（John Piper）曾指出，许多未得之民"已经来到我们中间"，所以"本地"与"禾场"之间的旧区分不再那么分明。*经文：[徒 2:5-11](../../passages/acts-2.kjv.md#v5-11)（聚集在耶路撒冷的列国）；[徒 17:26-27](../../passages/acts-17.kjv.md#v26-27)；[利 19:34](../../passages/leviticus-19.wlc.md#v34)；[太 25:35](../../passages/matthew-25.kjv.md#v35)。*
+- **种族与美国教会。** 美南浸信会（Southern Baptist Convention）于**1845年**成立，部分原因在于是否差派蓄奴的宣教士这一问题。**1995年**，美南浸信会正式为其历史上的种族主义悔改。种族隔离的教会使旁观的邻舍很难相信福音所说的在一个身体里和好的信息（[弗 2:14-16](../../passages/ephesians-2.kjv.md#v14-16)）。
+  - **教训：教会自身的不合与和好的信息相矛盾。** *经文：[加 2:11-14](../../passages/galatians-2.kjv.md#v11-14)（保罗当面抵挡彼得因种族而分开）；[加 3:28](../../passages/galatians-3.kjv.md#v28)；[弗 2:14-16](../../passages/ephesians-2.kjv.md#v14-16)；[雅 2:1-9](../../passages/james-2.kjv.md#v1-9)；[约 13:35](../../passages/john-13.chinese-trad.md#v35)。*
+- **我们城市中的未得之民。** 移民把许多未得之民的成员带到了美国城市，包括索马里人、库尔德人、普什图人、旁遮普人、许多印度教和穆斯林群体，以及国际学生。许多地方教会对他们没有刻意的事工。约翰·派博曾指出，许多未得之民"已经来到我们中间"，所以"本地"与"禾场"之间的旧区分不再那么分明。*经文：[徒 2:5-11](../../passages/acts-2.kjv.md#v5-11)（聚集在耶路撒冷的列国）；[徒 17:26-27](../../passages/acts-17.kjv.md#v26-27)；[利 19:34](../../passages/leviticus-19.wlc.md#v34)；[太 25:35](../../passages/matthew-25.kjv.md#v35)。*
 - **文化基督教。** 在美国许多地方，很多人自称基督徒，却对福音所知甚少，也没有教会的督责。这部分是只求决志、不造就门徒的结果。*经文：[太 7:21-23](../../passages/matthew-7.kjv.md#v21-23)；[提后 3:5](../../passages/2-timothy-3.kjv.md#v5)；[林后 13:5](../../passages/2-corinthians-13.kjv.md#v5)；[启 3:1](../../passages/revelation-3.kjv.md#v1)。*
 
 ---
@@ -275,12 +275,12 @@
 
 数字因计算方法而异。根据约书亚计划（2026年12月查阅）：
 
-- **定义：** 一个族群如果福音派基督徒少于2%，**或**各传统的基督教信徒少于5%，就称为"未得之民"。
+- **定义：** 一个族群如果福音派基督徒少于2%，**或**各传统的基督教信徒合计少于5%，就称为"未得之民"。
 - **按国家分别计算每个族群：** 约17,700个族群，其中约**7,600个（约43%）**是未得之民，人口约**35.7亿（约占世界的44%）**。
 - **按跨越国界的族裔计算：** 约10,400个族群，其中约4,500个是未得之民。约**2,500个是"未接触的"**，即没有已知的工人，也没有已知的植堂工作。约书亚计划提醒说，在限制进入的地区可能有未报告的工作。
 - 大多数未得之民住在**10/40之窗**（北非、中东、南亚、中亚和东亚）。这些地区以穆斯林、印度教和佛教为主，许多地方对传统宣教士关闭。
 
-**关于派博（Piper）的引语。** 这句话出自约翰·派博（John Piper）关于约翰·佩顿（John G. Paton）的传记讲道《你会被食人族吃掉！》（"You Will Be Eaten by Cannibals!"），于2000年在明尼苏达州明尼阿波利斯的伯利恒牧者大会（Bethlehem Conference for Pastors）上讲述，属于他的《世界不配有的人》（*Men of Whom the World Was Not Worthy*）系列。他讲到新赫布里底群岛（今瓦努阿图）：第一批宣教士于1839年到达，登岸几分钟后就被杀害。他说："从基督到第一位宣教士，中间隔了十八个世纪。本不应该这样。"（"Eighteen centuries between Christ and the first missionary. It should not have been."）派博在别处也讲过同样的意思，例如他指出，双城地区的教会数目是所有佛教未得之民中宣教士人数的两倍。这个数字是多年前的，但它所描述的失衡依然存在。有些民族从使徒时代就存在，至今仍未领受第一个见证，而大多数宣教工人和金钱仍留在已得的民族中。保罗的志向（[罗 15:20-21](../../passages/romans-15.kjv.md#v20-21)，引用[赛 52:15](../../passages/isaiah-52.wlc.md#v15)）就是纠正之道："未曾闻知他信息的，将要看见。"出处：[You Will Be Eaten by Cannibals! Lessons from the Life of John G. Paton](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton)。
+**关于派博的引语。** 这句话出自约翰·派博关于约翰·佩顿的传记讲道《你会被食人族吃掉！》（"You Will Be Eaten by Cannibals!"），于2000年在明尼苏达州明尼阿波利斯的伯利恒牧者大会上讲述，属于他的《世界不配有的人》系列。他讲到新赫布里底群岛（今瓦努阿图）：第一批宣教士于1839年到达，登岸几分钟后就被杀害。他说："从基督到第一位宣教士，中间隔了十八个世纪。本不应该这样。"（"Eighteen centuries between Christ and the first missionary. It should not have been."）派博在别处也讲过同样的意思，例如他指出，双城地区的教会数目是所有佛教未得之民中宣教士人数的两倍。这个数字是多年前的，但它所描述的失衡依然存在。有些民族从使徒时代就存在，至今仍未领受第一个见证，而大多数宣教工人和金钱仍留在已得的民族中。保罗的志向（[罗 15:20-21](../../passages/romans-15.kjv.md#v20-21)，引用[赛 52:15](../../passages/isaiah-52.wlc.md#v15)）就是纠正之道："未曾闻知他信息的，将要看见。"出处：[You Will Be Eaten by Cannibals! Lessons from the Life of John G. Paton](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton)。
 
 ---
 
@@ -288,16 +288,16 @@
 
 | # | 失败 | 圣经的纠正 | 历史的证据 |
 |---|---|---|---|
-| 1 | **不祷告。** 把传福音当作项目，而不是属灵争战。 | [太 9:38](../../passages/matthew-9.kjv.md#v38)；[徒 4:29-31](../../passages/acts-4.kjv.md#v29-31)；[13:1-3](../../passages/acts-13.kjv.md#v1-3)；[弗 6:18-20](../../passages/ephesians-6.kjv.md#v18-20) | 摩拉维亚的祷告守望带来了差派。复兴之前都有同心的祷告，例如爱德华兹（Edwards）所推动的联合祷告运动，以及1857-58年的富尔顿街祷告会。 |
-| 2 | **残缺的福音。** 略去神的圣洁、人的罪、悔改和代价。 | [徒 20:20-27](../../passages/acts-20.kjv.md#v20-27)（"神全备的旨意"）；[路 14:25-33](../../passages/luke-14.kjv.md#v25-33) | 芬尼（Charles Finney）以来的决志主义。《揭示》研究。挂名的基督教。 |
-| 3 | **只有归信者，没有门徒。** 计算了决志，却失去了那个人。 | [太 28:19-20](../../passages/matthew-28.kjv.md#v19-20)；[徒 2:41-47](../../passages/acts-2.kjv.md#v41-47)；[14:21-23](../../passages/acts-14.kjv.md#v21-23) | 怀特菲尔德（Whitefield）的"沙绳"。布道大会的留存问题。 |
+| 1 | **不祷告。** 把传福音当作一个项目，而不是属灵争战。 | [太 9:38](../../passages/matthew-9.kjv.md#v38)；[徒 4:29-31](../../passages/acts-4.kjv.md#v29-31)；[13:1-3](../../passages/acts-13.kjv.md#v1-3)；[弗 6:18-20](../../passages/ephesians-6.kjv.md#v18-20) | 摩拉维亚的祷告守望带来了差派。复兴之前都有同心的祷告，例如爱德华兹推动的联合祷告运动，以及1857-58年的富尔顿街（Fulton Street）祷告会。 |
+| 2 | **残缺的福音。** 略去神的圣洁、人的罪、悔改和代价。 | [徒 20:20-27](../../passages/acts-20.kjv.md#v20-27)（"神的旨意……全备地传给你们"）；[路 14:25-33](../../passages/luke-14.kjv.md#v25-33) | 芬尼以来的决志主义。《揭示》研究。挂名的基督教。 |
+| 3 | **只有归信者，没有门徒。** 计算了决志，却失去了那个人。 | [太 28:19-20](../../passages/matthew-28.kjv.md#v19-20)；[徒 2:41-47](../../passages/acts-2.kjv.md#v41-47)；[14:21-23](../../passages/acts-14.kjv.md#v21-23) | 怀特菲尔德的"沙绳"。布道大会的留存问题。 |
 | 4 | **没有督责。** 没有彼此看顾、认罪和挽回的结构。 | [来 3:13](../../passages/hebrews-3.kjv.md#v13)；[10:24-25](../../passages/hebrews-10.kjv.md#v24-25)；[加 6:1-2](../../passages/galatians-6.kjv.md#v1-2)；[雅 5:16](../../passages/james-5.kjv.md#v16)；[太 18](../../passages/matthew-18.kjv.md) | 循道会班会兴盛，放弃后便衰落。 |
-| 5 | **家长式作风。** 迟迟不交出本土领导权和心中语言的教会。 | [徒 14:23](../../passages/acts-14.kjv.md#v23)；[多 1:5](../../passages/titus-1.kjv.md#v5)；[提后 2:2](../../passages/2-timothy-2.kjv.md#v2) | 东方教会在中国。许多禾场延迟的"三自"。宣教士离开后中国教会的增长。 |
+| 5 | **家长式作风。** 迟迟不交出本土领导权和心中语言的教会。 | [徒 14:23](../../passages/acts-14.kjv.md#v23)；[多 1:5](../../passages/titus-1.kjv.md#v5)；[提后 2:2](../../passages/2-timothy-2.kjv.md#v2) | 东方教会在中国。许多禾场延迟实行"三自"。宣教士离开后中国教会的增长。 |
 | 6 | **福音与文化和权力混杂。** | [林前 9:19-23](../../passages/1-corinthians-9.kjv.md#v19-23)；[徒 15](../../passages/acts-15.kjv.md)（不将额外的文化重担加给外邦人） | 殖民主义。美洲原住民寄宿学校。 |
 | 7 | **资源分配不当。** 工人和金钱流向已有福音的地方。 | [罗 15:20-21](../../passages/romans-15.kjv.md#v20-21) | 大多数宣教士在已得之民中服事。数千个族群仍未被接触。 |
 | 8 | **外包给专职人员。** 把"宣教"看作别人的工作。 | [徒 8:4](../../passages/acts-8.kjv.md#v4)；[彼前 2:9](../../passages/1-peter-2.kjv.md#v9)；[约三 5-8](../../passages/3-john-1.kjv.md#v5-8) | 早期教会藉着普通信徒增长。多数世界的运动常由平信徒带领。 |
 | 9 | **不合与假冒为善。** 教会自身的生活与和好的信息相矛盾。 | [约 13:35](../../passages/john-13.chinese-trad.md#v35)；[17:21](../../passages/john-17.chinese-trad.md#v21)；[弗 2:14-16](../../passages/ephesians-2.kjv.md#v14-16) | 种族隔离的教会。宗派内斗。公开的道德丑闻。 |
-| 10 | **神学上的推托。** 用神的主权为消极辩护。 | [罗 10:14-15](../../passages/romans-10.kjv.md#v14-15)；[徒 18:9-10](../../passages/acts-18.kjv.md#v9-10)；[提后 2:10](../../passages/2-timothy-2.kjv.md#v10) | 对克理（Carey）的反对，克理以《探讨》回应。 |
+| 10 | **神学上的推托。** 用神的主权为消极辩护。 | [罗 10:14-15](../../passages/romans-10.kjv.md#v14-15)；[徒 18:9-10](../../passages/acts-18.kjv.md#v9-10)；[提后 2:10](../../passages/2-timothy-2.kjv.md#v10) | 有人反对克理，克理以《探讨》回应。 |
 
 ---
 
@@ -309,27 +309,27 @@
 
 > "所以，你们当求庄稼的主打发工人出去收他的庄稼。"（[太 9:38](../../passages/matthew-9.kjv.md#v38)）
 
-- **个人：** 每位信徒每天为以下几方面祷告：(a) 自己认识的3至5位未信者，(b) 一个未得之民族群，(c) 胆量和清晰（[弗 6:19](../../passages/ephesians-6.kjv.md#v19)）。
+- **个人：** 每位信徒每天为以下几方面祷告：(a) 自己认识的3至5位未信者，按名祷告；(b) 一个未得之民族群；(c) 胆量和清晰（[弗 6:19](../../passages/ephesians-6.kjv.md#v19)）。
 - **集体：** 定期举行以传福音和宣教为重点的教会祷告会，不只为病人代祷。可以考虑每月一次半夜祷告，或仿照摩拉维亚模式的24小时祷告守望。
-- **认领一个族群：** 从约书亚计划或类似来源选择一个未得之民，最好是未接触的族群。了解他们，按名为他们祷告，并作长期委身。
+- **认领一个族群：** 从约书亚计划或类似来源选择一个未得之民，最好是未接触的族群。了解他们，按名为他们祷告，并长期委身。
 - **禁食：** 在重要的差派或外展决定之前，安排禁食的时期（[徒 13:2-3](../../passages/acts-13.kjv.md#v2-3)）。
 - **衡量：** 教会为未信者和列国祷告的名单，是否和为病人祷告的名单一样长？
 
 ### 第二阶段：预备（装备圣徒，弗 4:11-12）
 
 - **福音的清晰：** 每位会友都能用3分钟和30分钟，配合经文讲解神、人、基督和回应（第3节）。
-- **要理教导：** 教导一份纯正的要理问答或信条，使信徒知道自己所信的。例如威斯敏斯德小要理问答、浸信会要理问答或1689年浸信会信条。
+- **要理教导：** 教导一份纯正的要理问答或信条，使信徒知道自己所信的。例如威斯敏斯德小要理问答（Westminster Shorter Catechism）、浸信会要理问答（Baptist Catechism）或1689年浸信会信条（1689 Confession）。
 - **个人见证：** 训练会友简短地、以基督为中心地讲述神怎样拯救了他们。
-- **护教与回答：** 为常见的反对意见作准备（[彼前 3:15](../../passages/1-peter-3.kjv.md#v15)），在相关的地方包括来自伊斯兰教、印度教和世俗主义的反对。
+- **护教与回答：** 为常见的反对意见作准备（[彼前 3:15](../../passages/1-peter-3.kjv.md#v15)），在相关之处包括来自伊斯兰教、印度教和世俗主义的反对。
 - **品格：** 敬虔和正直先于技巧（[提前 4:16](../../passages/1-timothy-4.kjv.md#v16)）。
-- **跨文化预备：** 为出去的人提供语言学习、文化研究、"宇宙之光"之类的课程，以及受苦的神学。
+- **跨文化预备：** 为出去的人提供语言学习、文化研究、"宇宙之光"（*Perspectives on the World Christian Movement*）之类的课程，以及受苦的神学。
 
 ### 第三阶段：传讲（出去）
 
 - **本地（"耶路撒冷"）：** 每位会友在自己的圈子里刻意作见证：家人、邻舍、同事和同学。教会定期外展：在合适的地方露天传道、家庭查经、接待客人，并在传道的同时帮助有需要的人。
-- **地区（"犹太和撒玛利亚"）：** 接触附近但文化上有距离的群体。包括移民和难民群体、国际学生、原住民部族、监狱，以及没有教会的社区。
+- **地区（"犹太全地和撒玛利亚"）：** 接触附近但文化上有距离的群体，包括移民和难民群体、国际学生、原住民部族、监狱，以及没有教会的社区。
 - **全球（"直到地极"）：** 差派并支持工人到未得之民中，优先考虑未接触的族群（[罗 15:20](../../passages/romans-15.kjv.md#v20)）。
-- **方法：** 传讲完整的福音，按着圣经讲论（[徒 17:2-3](../../passages/acts-17.kjv.md#v2-3)），呼召人悔改信主，绝不施压或操纵（[林后 4:2](../../passages/2-corinthians-4.kjv.md#v2)）。把重生交给圣灵（[约 3:8](../../passages/john-3.chinese-trad.md#v8)）。
+- **方法：** 传讲完整的福音，按着圣经与人辩论（[徒 17:2-3](../../passages/acts-17.kjv.md#v2-3)），呼召人悔改信主，绝不施压或操纵（[林后 4:2](../../passages/2-corinthians-4.kjv.md#v2)）。把重生交给圣灵（[约 3:8](../../passages/john-3.chinese-trad.md#v8)）。
 
 ### 第四阶段：跟进（最初的90天）
 
@@ -337,11 +337,11 @@
 
 | 时间 | 行动 |
 |---|---|
-| **48小时内** | 由传福音给他的人或指定的成熟信徒亲自联系。送他一本心中语言的圣经。 |
+| **48小时内** | 由传福音给他的人，或指定的成熟信徒，亲自联系他。送他一本心中语言的圣经。 |
 | **第1-2周** | 开始简短的一对一或小组基础查经：得救的确据、神的话、祷告、教会、洗礼，以及日常生活中的悔改。 |
 | **第2-6周** | 让他融入主日崇拜和一个小组。介绍他认识几位会友，而不只是一位。 |
 | **第6-12周** | 受洗（[徒 2:41](../../passages/acts-2.kjv.md#v41)）并加入教会。给他第一个事奉的岗位。开始向自己的家人和朋友讲述见证（[可 5:19](../../passages/mark-5.kjv.md#v19)）。 |
-| **第90天回顾** | 长老或带领者检查进展。如果这人已经飘离，要用爱心去寻找他（[路 15:4](../../passages/luke-15.kjv.md#v4)）。 |
+| **第90天回顾** | 长老或带领者查看进展。如果这人已经飘离，要用爱心去寻找他（[路 15:4](../../passages/luke-15.kjv.md#v4)）。 |
 
 **衡量标准：** 追踪**受洗并在12个月后仍然活跃**的人数，而不是"决志"的人数。
 
@@ -350,8 +350,8 @@
 - **模式：** 保罗 → 提摩太 → 忠心的人 → 别人。这是四代。
 - **内容：** "凡我所吩咐你们的，都教训他们遵守。"逐一学习基督的命令、信仰的核心教义、属灵操练、家庭生活、工作、受苦和传福音。
 - **可复制：** 每位门徒都应当能把自己所领受的传下去。使用简单、以圣经为中心、初信者也能重复的方法。
-- **多 2：** 年长的男人造就年轻的男人，年长的女人造就年轻的女人。
-- **深度与速度并重：** 避免西方专业化的迟缓，也避免某些快速运动方法的浅薄。保持以圣经为中心，持守教义标准，并在每个教会设立合格的长老。
+- **[多 2](../../passages/titus-2.kjv.md)**： 年长的男人造就年轻的男人，年长的女人造就年轻的女人。
+- **深度与速度并重：** 避免西方专业化的迟缓，也避免某些快速运动方法的浅薄。持守以圣经为中心，坚守教义标准，并在每个教会设立合格的长老。
 
 ### 第六阶段：彼此督责（建立在结构中）
 
@@ -369,7 +369,7 @@
 ### 第七阶段：植堂并交托（本土教会）
 
 - 目标是在每个民族中建立**自治、自养、自传、自理（神学）**的教会。最后一项指的是能忠实地把圣经应用于本身文化的教会。
-- **心中语言的圣经**是根基。支持圣经翻译、在不识字民族中讲述口传圣经故事，以及识字工作。
+- **心中语言的圣经**是根基。支持圣经翻译、在不识字的民族中讲述口传圣经故事，以及识字工作。
 - **及早培养本地领袖**（[徒 14:23](../../passages/acts-14.kjv.md#v23)：保罗在回访时、几个月之内就设立了长老）。在当地处境中训练他们。宣教士要以交托为目标，像脚手架一样，房子立稳后就拆除。
 - **避免依赖：** 谨慎使用外来资金，以免使本地教会依赖外国的金钱和控制。
 - **区分福音与文化：** 只要求圣经所要求的（[徒 15:19](../../passages/acts-15.kjv.md#v19), [28](../../passages/acts-15.kjv.md#v28)）。
@@ -379,7 +379,7 @@
 
 ## 9. 差派与奉献：每个人都有角色
 
-派博（Piper）把选择总结为：作**出去的人**、作**差派的人**，或者**不顺服**。对基督徒来说，漠视这件事不是一个选项。
+派博把选择总结为：作**出去的人**、作**差派的人**，或者**不顺服**。对基督徒来说，漠视这件事不是一个选项。
 
 - **出去的人：** 跨文化宣教士、植堂者和带职事奉者（在限制进入的国家工作的专业人士）。
 - **差派的人：** 祷告、奉献、关怀宣教士，并"配得过神"地支持他们的人（[约三 5-8](../../passages/3-john-1.kjv.md#v5-8)；[腓 4:14-18](../../passages/philippians-4.kjv.md#v14-18)）。
@@ -403,7 +403,7 @@
 | 3 | **福音的清晰** | 教导第3节（神、人、基督、回应）。每位会友写下并练习自己的见证。 |
 | 4 | **督责小组** | 按照第六阶段的问题成立3至5人的小组。 |
 | 5 | **本地外展** | 社区事工、接待客人和家庭查经。成立48小时跟进小组。 |
-| 6 | **检讨** | 长老检讨：有多少次福音对话？谁正在被跟进？什么做法有效？ |
+| 6 | **检讨** | 长老检讨：有多少次福音对话？谁正在被跟进？哪些做法有效？ |
 | 7 | **跨文化** | 在附近的移民、难民或国际学生群体中开始事工。 |
 | 8 | **装备** | 为可能出去和差派的人开设"宇宙之光"或类似课程。 |
 | 9 | **造就门徒** | 每位信主超过两年的会友都至少在造就一个人。 |
@@ -437,7 +437,7 @@
 
 ## 12. 结语
 
-新教宣教的历史并不只有失败。克理（Carey）、耶德逊（Judson）夫妇、摩拉维亚弟兄会、戴德生（Hudson Taylor）、圣经翻译者，以及成千上万忠心无名的仆人舍弃了自己的性命，使世界上许多地方如今能够接触到福音。然而失败也是真实的。我们常常停止祷告，删减信息，撇下初信者，不肯把控制权交给本地教会，把福音与自己的文化捆绑在一起，并且停留在基督的名已经被称过的地方。
+新教宣教的历史并不只有失败。克理、耶德逊夫妇、摩拉维亚弟兄会、戴德生、圣经翻译者，以及成千上万忠心无名的仆人舍弃了自己的性命，使世界上许多地方如今能够听到福音。然而失败也是真实的。我们常常停止祷告，删减信息，撇下初信者，不肯把控制权交给本地教会，把福音与自己的文化捆绑在一起，并且停留在基督的名已经被称过的地方。
 
 补救之道不是一种新技巧，而是在祷告中**顺服全部的命令**：出去，传讲完整的福音，施洗，教导基督所吩咐的一切，把信徒聚集在彼此督责的教会中，兴起本地领袖，并且持续不断，直到每个民族都听见。
 
@@ -450,7 +450,7 @@
 ## 13. 反思与讨论问题
 
 1. 我上一次按名为一个具体的未得之民族群祷告是什么时候？为一位具体的未信邻舍呢？
-2. 我能否在五分钟内按着圣经清楚讲解神、人、基督和所需的回应？
+2. 我能否在五分钟内按着圣经清楚讲解神、人、基督和所需要的回应？
 3. 过去一年我亲自在造就谁？谁在督责我？
 4. 我们的教会衡量的是决志，还是持守到底并能倍增的门徒？
 5. 离我们教会30英里内住着哪些未得之民？我们在他们中间做了什么？
@@ -466,18 +466,18 @@
 - 约翰·派博与大卫·马蒂斯（John Piper and David Mathis）编，《完成使命》（*Finish the Mission: Bringing the Gospel to the Unreached and Unengaged*，Desiring God，2012）
 - 威廉·克理（William Carey），《探讨》（*An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens*，1792）
 - 巴刻（J. I. Packer），《传福音与神的主权》（*Evangelism and the Sovereignty of God*）
-- 伊恩·默里（Iain Murray），《复兴与复兴主义》（*Revival and Revivalism*，论芬尼（Charles Finney）与决志主义的转向）
+- 伊恩·默里（Iain Murray），《复兴与复兴主义》（*Revival and Revivalism*，论芬尼与决志主义的转向）
 - 罗伯特·高尔曼（Robert Coleman），《布道的大计划》（*The Master Plan of Evangelism*）
 - 狄马可（Mark Dever），《福音与个人布道》（*The Gospel and Personal Evangelism*）
 - 露丝·塔克（Ruth Tucker），*From Jerusalem to Irian Jaya: A Biographical History of Christian Missions*
-- 尼尔（Stephen Neill），*A History of Christian Missions*
+- 斯蒂芬·尼尔（Stephen Neill），*A History of Christian Missions*
 - 温德华与霍桑（Ralph Winter and Steven Hawthorne）编，《宇宙之光》（*Perspectives on the World Christian Movement*）
-- 凯文·德扬与吉尔伯特（Kevin DeYoung and Greg Gilbert），《教会的使命是什么？》（*What Is the Mission of the Church?*）
-- 凯文·沃森（Kevin Watson），*The Class Meeting*（论卫斯理（Wesley）式的督责）
+- 凯文·德扬与格雷格·吉尔伯特（Kevin DeYoung and Greg Gilbert），《教会的使命是什么？》（*What Is the Mission of the Church?*）
+- 凯文·沃森（Kevin Watson），*The Class Meeting*（论卫斯理式的督责）
 
 ## 数据来源
 
 - 约书亚计划全球数据与定义：https://joshuaproject.net/
 - 约书亚计划，未接触的未得之民：https://joshuaproject.net/unengaged
 - 洛桑运动，大使命现况报告：https://lausanne.org/report/unreached-people
-- 渴慕神（约翰·派博（John Piper）的讲道与著作）：https://www.desiringgod.org/
+- 渴慕神（约翰·派博的讲道与著作）：https://www.desiringgod.org/
