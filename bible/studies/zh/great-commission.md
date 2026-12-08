@@ -13,7 +13,7 @@
 
 > "你们往普天下去，传福音给万民听。"（[可 16:15](../../passages/mark-16.kjv.md#v15)）
 
-本文的论点是：福音派、浸信会、改革宗以及更广泛的新教教会，往往只顺服了这命令的一部分。我们：
+本文的论点是：福音派、浸信会、长老会、改革宗、卫理公会、路德会、圣公会、五旬节派以及其他新教教会，往往只顺服了这命令的一部分。这里所说的失败不属于任何单一宗派，而每个传统也都为教会献上了忠心的宣教士。在长老会中，约翰·佩顿（John G. Paton）正是本文所呼吁的坚忍的榜样。他在塔纳岛（Tanna）艰难事奉四年后被迫离开，却没有放弃新赫布里底群岛。他回来了，于1866年定居阿尼瓦岛（Aniwa），并一直留在那里。岛民看见他爱他们，就渐渐信靠了福音，后来全岛都归向了基督；他在1897年出版了阿尼瓦语新约。有时，障碍只是时间，以及留下来的爱。长老会也为教会献上了温德华（Ralph D. Winter），他曾在危地马拉宣教，后来成为呼吁关注未得之民的主要声音；韩国的长老会如今是世界上差派宣教士最多的教会之一。与其他主流宗派一样，美国北长老会后来在宣教中偏离了传讲福音（见第5.5节）。我们：
 
 1. **出去之前没有祷告。** 我们先计划、先行动，然后才祷告，而祷告本应是首要并持续的工作。
 2. **传讲的信息不完整。** 我们给人一段简短的推销词，而不是完整地讲明神是谁、人成了什么样子、基督怎样使人与神和好，以及悔改和信心是什么意思。
@@ -154,7 +154,7 @@
 | 1807年 | 马礼逊（Robert Morrison），第一位来华的新教宣教士，把圣经译成中文。 | [维基百科: Robert Morrison](https://en.wikipedia.org/wiki/Robert_Morrison_%28missionary%29) |
 | 1813年 | 耶德逊夫妇（Adoniram and Ann Judson）在缅甸 | [维基百科: Adoniram Judson](https://en.wikipedia.org/wiki/Adoniram_Judson)；[Desiring God（渴慕神）: How Few There Are Who Die So Hard! (Piper, 2003)](https://www.desiringgod.org/messages/how-few-there-are-who-die-so-hard)；[Desiring God（渴慕神）: Adoniram Judson (free ebook)](https://www.desiringgod.org/books/adoniram-judson) |
 | 1840-1870年代 | 利文斯通（David Livingstone）在非洲。到西非的宣教士大量死亡，以致那里被称为"白人的坟墓"，许多人把行李装在棺材里出发。 | [维基百科: David Livingstone](https://en.wikipedia.org/wiki/David_Livingstone) |
-| 1858 | 约翰·佩顿（John G. Paton）前往新赫布里底群岛（今瓦努阿图）。最早到那里的宣教士约翰·威廉斯（John Williams）和詹姆斯·哈里斯（James Harris）于1839年登岸几分钟后就被杀害。派博（John Piper）在2000年关于佩顿的传记讲道中指出，从基督到这些岛屿迎来第一位宣教士，中间隔了十八个世纪。 | [维基百科: John G. Paton](https://en.wikipedia.org/wiki/John_Gibson_Paton)；[Desiring God（渴慕神）: You Will Be Eaten by Cannibals! (Piper, 2000)](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton)；[Desiring God（渴慕神）: Immortal Till His Work Was Done](https://www.desiringgod.org/articles/immortal-till-his-work-was-done) |
+| 1858 | 约翰·佩顿（John G. Paton）前往新赫布里底群岛（今瓦努阿图）。最早到那里的宣教士约翰·威廉斯（John Williams）和詹姆斯·哈里斯（James Harris）于1839年登岸几分钟后就被杀害。佩顿在塔纳岛事奉四年后被迫离开，后来又回来，于1866年定居阿尼瓦岛，全岛后来都归信了基督；他在1897年出版了阿尼瓦语新约。派博（John Piper）在2000年关于佩顿的传记讲道中指出，从基督到这些岛屿迎来第一位宣教士，中间隔了十八个世纪。 | [维基百科: John G. Paton](https://en.wikipedia.org/wiki/John_Gibson_Paton)；[Desiring God（渴慕神）: You Will Be Eaten by Cannibals! (Piper, 2000)](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton)；[Desiring God（渴慕神）: Immortal Till His Work Was Done](https://www.desiringgod.org/articles/immortal-till-his-work-was-done) |
 | 19世纪中叶 | 维恩（Henry Venn）和安德森（Rufus Anderson）提出本土教会的"三自"目标。 | [维基百科: Three-self formula](https://en.wikipedia.org/wiki/Three-self_formula)；[维基百科: Church Mission Society](https://en.wikipedia.org/wiki/Church_Mission_Society) |
 
 ### 4.7 第二时代：内陆地区（1865-1980年）
@@ -244,7 +244,7 @@
 **这个时代的失败：**
 - **与殖民主义纠缠。** 福音常常与西方文化和政治权力一同被传讲，以致在许多地方基督教被看作"洋教"或"白人的宗教"。*经文：[约 18:36](../../passages/john-18.chinese-trad.md#v36)；[林前 2:1-5](../../passages/1-corinthians-2.kjv.md#v1-5)；[林后 4:5](../../passages/2-corinthians-4.kjv.md#v5)；[徒 15:19](../../passages/acts-15.kjv.md#v19)。*
 - **家长式作风。** 在许多禾场，"三自"原则在理论上被采纳，在实践中却被拖延了几十年。本地领袖被当作宣教士手下的"助手"，阻碍了本土教会的增长。1949-51年宣教士被逐出中国时，许多观察者预料教会会消亡。结果在中国领袖带领下，教会大大增长。**这是对长期不肯交出控制权的审判。** *经文：[林前 3:6-7](../../passages/1-corinthians-3.kjv.md#v6-7)；[徒 20:32](../../passages/acts-20.kjv.md#v32)；[腓 1:6](../../passages/philippians-1.kjv.md#v6)。*
-- **自由神学的偏离。** 1910年以后，许多主流宗派的宣教从传讲福音转向单单从事社会事业。学生志愿运动本身也衰落了。*经文：[加 1:6-9](../../passages/galatians-1.kjv.md#v6-9)；[罗 1:16](../../passages/romans-1.kjv.md#v16)；[林前 15:1-4](../../passages/1-corinthians-15.kjv.md#v1-4)。行善帮助穷人是神的命令（[加 6:10](../../passages/galatians-6.kjv.md#v10)），但不能取代和好的道（[林后 5:19-20](../../passages/2-corinthians-5.kjv.md#v19-20)）。*
+- **自由神学的偏离。** 1910年以后，许多主流宗派的宣教从传讲福音转向单单从事社会事业。在美国北长老会（Presbyterian Church in the U.S.A.），1932年的平信徒海外宣教调查（出版为《重新思考宣教》，*Re-Thinking Missions*）质疑宣教士是否还应当寻求使人归信。梅钦（J. Gresham Machen）于1933年成立长老会海外宣教独立差会（Independent Board for Presbyterian Foreign Missions）作为回应，并因此被停止牧职。学生志愿运动本身也衰落了。*经文：[加 1:6-9](../../passages/galatians-1.kjv.md#v6-9)；[罗 1:16](../../passages/romans-1.kjv.md#v16)；[林前 15:1-4](../../passages/1-corinthians-15.kjv.md#v1-4)。行善帮助穷人是神的命令（[加 6:10](../../passages/galatians-6.kjv.md#v10)），但不能取代和好的道（[林后 5:19-20](../../passages/2-corinthians-5.kjv.md#v19-20)）。*
 
 ### 5.6 20世纪：科技、布道大会与未得之民
 
