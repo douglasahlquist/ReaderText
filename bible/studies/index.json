@@ -1,6 +1,6 @@
 {
   "_about": "Written by ReaderStudies/scripts/build_studies.py. documents: the Study Notes, in order, with each language's file (paths from the library's root). books: the document and anchor that give each book's overview. A reader app shows its own language's file, else the defaultLanguage one.",
-  "built": "2026-12-05",
+  "built": "2026-12-08",
   "defaultLanguage": "en",
   "languages": {
     "en": "English",
@@ -170,6 +170,15 @@
       "books": [
         "REV"
       ]
+    },
+    {
+      "id": "great-commission",
+      "title": "The Great Commission: Obedience and Missions",
+      "files": {
+        "en": "bible/studies/en/great-commission.md",
+        "zh": "bible/studies/zh/great-commission.md"
+      },
+      "books": []
     },
     {
       "id": "early-church-heresies",
