@@ -86,7 +86,7 @@ The **process** matters as much as the moment. Reconciliation is received in an 
 
 ## 4. Missionary Movements in History: A Timeline
 
-This timeline follows the expansion of the gospel from Abraham to the present. The **Scripture** column shows the biblical principle each era either obeyed or neglected. The modern period uses Ralph Winter's widely used framework of **three eras** of Protestant mission: the coastlands, the inland regions, and the unreached peoples.
+This timeline follows the expansion of the gospel from Abraham to the present. Scripture is not cited for individual events after the apostolic era, since linking verses to later history would stretch the texts. Instead the **Further reading** column points to Wikipedia articles and to John Piper's biographical messages and articles at Desiring God (many first given at the Bethlehem Conference for Pastors and collected in his audio series *Men of Whom the World Was Not Worthy*). The modern period uses Ralph Winter's widely used framework of **three eras** of Protestant mission: the coastlands, the inland regions, and the unreached peoples.
 
 ### 4.1 Before the Church: God's purpose announced
 
@@ -112,76 +112,77 @@ This timeline follows the expansion of the gospel from Abraham to the present. T
 
 ### 4.3 The Early Church (100–500)
 
-| Date | Movement / Event | Scripture |
+| Date | Movement / Event | Further reading |
 |---|---|---|
-| 100–313 | Growth through ordinary believers, households and martyrdom across the Roman Empire, despite persecution. Tertullian's saying: "the blood of the martyrs is the seed." | [John 12:24](../../passages/john-12.chinese-trad.md#v24); [Rev 12:11](../../passages/revelation-12.kjv.md#v11) |
-| c. 301 | Armenia becomes the first kingdom to adopt Christianity officially. | [Ps 22:27–28](../../passages/psalms-22.chinese-trad.md#v27-28) |
-| c. 330s | Frumentius evangelizes the Aksumite kingdom (Ethiopia). | [Ps 68:31](../../passages/psalms-68.chinese-trad.md#v31); [Acts 8:27](../../passages/acts-8.kjv.md#v27) |
-| c. 340–380 | Ulfilas evangelizes the Goths and translates the Bible into Gothic, creating an alphabet to do it. | [Acts 2:8](../../passages/acts-2.kjv.md#v8) |
-| 5th c. | Patrick, a former slave, returns to evangelize Ireland. | [Gen 50:20](../../passages/genesis-50.wlc.md#v20); [Matt 5:44](../../passages/matthew-5.kjv.md#v44) |
+| 100–313 | Growth through ordinary believers, households and martyrdom across the Roman Empire, despite persecution. Tertullian's saying: "the blood of the martyrs is the seed." | [Wikipedia: Persecution of Christians in the Roman Empire](https://en.wikipedia.org/wiki/Persecution_of_Christians_in_the_Roman_Empire); [Wikipedia: Tertullian](https://en.wikipedia.org/wiki/Tertullian) |
+| c. 301 | Armenia becomes the first kingdom to adopt Christianity officially. | [Wikipedia: Armenian Apostolic Church](https://en.wikipedia.org/wiki/Armenian_Apostolic_Church) |
+| c. 330s | Frumentius evangelizes the Aksumite kingdom (Ethiopia). | [Wikipedia: Frumentius](https://en.wikipedia.org/wiki/Frumentius) |
+| c. 340–380 | Ulfilas evangelizes the Goths and translates the Bible into Gothic, creating an alphabet to do it. | [Wikipedia: Ulfilas](https://en.wikipedia.org/wiki/Ulfilas) |
+| 5th c. | Patrick, a former slave, returns to evangelize Ireland. | [Wikipedia: Saint Patrick](https://en.wikipedia.org/wiki/Saint_Patrick) |
 
 ### 4.4 The Medieval Church (500–1500)
 
-| Date | Movement / Event | Scripture |
+| Date | Movement / Event | Further reading |
 |---|---|---|
-| 563 | Columba founds Iona, a base for evangelizing Scotland and northern England. | [Acts 19:9–10](../../passages/acts-19.kjv.md#v9-10) |
-| 597 | Augustine of Canterbury is sent to the Anglo-Saxons. | [Rom 10:15](../../passages/romans-10.kjv.md#v15) |
-| 635 | Alopen and the Church of the East reach the Tang court in China. | [Isa 49:12](../../passages/isaiah-49.wlc.md#v12) |
-| 8th c. | Boniface in Germany. He is martyred in Frisia in 754. | [Acts 20:24](../../passages/acts-20.kjv.md#v24) |
-| 860s | Cyril and Methodius evangelize the Slavs, create a Slavonic alphabet, and translate the liturgy and Scriptures. | [Rev 7:9](../../passages/revelation-7.kjv.md#v9) |
-| 988 | The baptism of Kievan Rus' | [Ps 86:9](../../passages/psalms-86.chinese-trad.md#v9) |
-| 1095–1291 | **The Crusades.** Holy war in Christ's name became a lasting stumbling block for Muslim peoples. | [Matt 26:52](../../passages/matthew-26.kjv.md#v52); [John 18:36](../../passages/john-18.chinese-trad.md#v36); [2 Cor 10:3–4](../../passages/2-corinthians-10.kjv.md#v3-4) |
-| c. 1290s–1315 | Ramon Llull calls for learning Arabic and reasoning with Muslims rather than fighting them. John of Montecorvino reaches Beijing (c. 1294). | [1 Pet 3:15](../../passages/1-peter-3.kjv.md#v15); [2 Tim 2:24–25](../../passages/2-timothy-2.kjv.md#v24-25) |
+| 563 | Columba founds Iona, a base for evangelizing Scotland and northern England. | [Wikipedia: Columba](https://en.wikipedia.org/wiki/Columba); [Wikipedia: Iona Abbey](https://en.wikipedia.org/wiki/Iona_Abbey) |
+| 597 | Augustine of Canterbury is sent to the Anglo-Saxons. | [Wikipedia: Augustine of Canterbury](https://en.wikipedia.org/wiki/Augustine_of_Canterbury) |
+| 635 | Alopen and the Church of the East reach the Tang court in China. | [Wikipedia: Alopen](https://en.wikipedia.org/wiki/Alopen); [Wikipedia: Xi'an Stele](https://en.wikipedia.org/wiki/Xi%27an_Stele) |
+| 8th c. | Boniface in Germany. He is martyred in Frisia in 754. | [Wikipedia: Saint Boniface](https://en.wikipedia.org/wiki/Saint_Boniface) |
+| 860s | Cyril and Methodius evangelize the Slavs, create a Slavonic alphabet, and translate the liturgy and Scriptures. | [Wikipedia: Saints Cyril and Methodius](https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius) |
+| 988 | The baptism of Kievan Rus' | [Wikipedia: Christianization of Kievan Rus'](https://en.wikipedia.org/wiki/Christianization_of_Kievan_Rus%27) |
+| 1095–1291 | **The Crusades.** Holy war in Christ's name became a lasting stumbling block for Muslim peoples. | [Wikipedia: Crusades](https://en.wikipedia.org/wiki/Crusades) |
+| c. 1290s–1315 | Ramon Llull calls for learning Arabic and reasoning with Muslims rather than fighting them. John of Montecorvino reaches Beijing (c. 1294). | [Wikipedia: Ramon Llull](https://en.wikipedia.org/wiki/Ramon_Llull); [Wikipedia: John of Montecorvino](https://en.wikipedia.org/wiki/John_of_Montecorvino) |
 
 ### 4.5 Reformation to Awakening (1500–1792)
 
-| Date | Movement / Event | Scripture |
+| Date | Movement / Event | Further reading |
 |---|---|---|
-| 1500s | **Roman Catholic missions** advance with Spanish and Portuguese empires. These include Francis Xavier (India and Japan, 1540s) and Matteo Ricci (China, 1580s–1610). In the Americas conquest and baptism were often combined. Bartolomé de las Casas protests the abuse of native peoples. | [Mic 6:8](../../passages/micah-6.wlc.md#v8); [Acts 17:26](../../passages/acts-17.kjv.md#v26) |
-| 1517–1700 | **The Protestant missionary gap.** The gospel is recovered, but there is little cross-cultural sending (see 5.2). | [Jas 1:22](../../passages/james-1.kjv.md#v22); [Rom 10:14](../../passages/romans-10.kjv.md#v14) |
-| 1663 | John Eliot publishes the Massachusett-language Bible, the first Bible printed in the Americas. | [Rev 5:9](../../passages/revelation-5.kjv.md#v9) |
-| 1706 | Ziegenbalg and Plütschau of the Danish-Halle mission arrive at Tranquebar, India. They are among the first Protestant missionaries to India and translate the New Testament into Tamil. | [Isa 42:4](../../passages/isaiah-42.wlc.md#v4) |
-| 1727 / 1732 | The Moravian prayer watch begins at Herrnhut. Missionaries go to St. Thomas in 1732 (see 5.3). | [Acts 13:1–3](../../passages/acts-13.kjv.md#v1-3); [Matt 9:38](../../passages/matthew-9.kjv.md#v38) |
-| 1740s | David Brainerd among the Delaware. His diary, published by Jonathan Edwards, inspires generations of missionaries. | [2 Cor 12:9–10](../../passages/2-corinthians-12.kjv.md#v9-10) |
+| 1500s | **Roman Catholic missions** advance with Spanish and Portuguese empires. These include Francis Xavier (India and Japan, 1540s) and Matteo Ricci (China, 1580s–1610). In the Americas conquest and baptism were often combined. Bartolomé de las Casas protests the abuse of native peoples. | [Wikipedia: Francis Xavier](https://en.wikipedia.org/wiki/Francis_Xavier); [Wikipedia: Matteo Ricci](https://en.wikipedia.org/wiki/Matteo_Ricci); [Wikipedia: Bartolomé de las Casas](https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas) |
+| 1517–1700 | **The Protestant missionary gap.** The gospel is recovered, but there is little cross-cultural sending (see 5.2). | [Wikipedia: Christian mission](https://en.wikipedia.org/wiki/Christian_mission); [Wikipedia: Timeline of Christian missions](https://en.wikipedia.org/wiki/Timeline_of_Christian_missions) |
+| 1663 | John Eliot publishes the Massachusett-language Bible, the first Bible printed in the Americas. | [Wikipedia: John Eliot](https://en.wikipedia.org/wiki/John_Eliot_%28missionary%29); [Desiring God: Other Sheep I Have (Piper on Eliot and Brainerd)](https://www.desiringgod.org/messages/other-sheep-i-have-the-power-of-gods-grace-among-native-americans-then-and-now) |
+| 1706 | Ziegenbalg and Plütschau of the Danish-Halle mission arrive at Tranquebar, India. They are among the first Protestant missionaries to India and translate the New Testament into Tamil. | [Wikipedia: Bartholomäus Ziegenbalg](https://en.wikipedia.org/wiki/Bartholom%C3%A4us_Ziegenbalg); [Wikipedia: Tranquebar Mission](https://en.wikipedia.org/wiki/Tranquebar_Mission) |
+| 1727 / 1732 | The Moravian prayer watch begins at Herrnhut. Missionaries go to St. Thomas in 1732 (see 5.3). | [Wikipedia: Moravian Church](https://en.wikipedia.org/wiki/Moravian_Church); [Wikipedia: Nicolaus Zinzendorf](https://en.wikipedia.org/wiki/Nicolaus_Zinzendorf) |
+| 1740s | David Brainerd among the Delaware. His diary, published by Jonathan Edwards, inspires generations of missionaries. | [Wikipedia: David Brainerd](https://en.wikipedia.org/wiki/David_Brainerd); [Desiring God: Oh, That I May Never Loiter on My Heavenly Journey (Piper, 1990)](https://www.desiringgod.org/messages/oh-that-i-may-never-loiter-on-my-heavenly-journey); [Desiring God: His Suffering Sparked a Movement](https://www.desiringgod.org/articles/his-suffering-sparked-a-movement) |
 
 ### 4.6 Era One: The Coastlands (1792–1910)
 
-| Date | Movement / Event | Scripture |
+| Date | Movement / Event | Further reading |
 |---|---|---|
-| 1792–93 | William Carey: *An Enquiry*, the Baptist Missionary Society, and arrival in India. His watchword: "Expect great things from God; attempt great things for God." | [Isa 54:2–3](../../passages/isaiah-54.wlc.md#v2-3) |
-| 1795–1799 | London Missionary Society and Church Missionary Society are founded. | [Ps 96:3](../../passages/psalms-96.chinese-trad.md#v3) |
-| 1806–1810 | The **Haystack Prayer Meeting** at Williams College leads to the American Board (ABCFM), the first American foreign mission agency. | [Matt 9:38](../../passages/matthew-9.kjv.md#v38) |
-| 1807 | Robert Morrison, the first Protestant missionary to China, translates the Bible into Chinese. | [Isa 49:12](../../passages/isaiah-49.wlc.md#v12) |
-| 1813 | Adoniram and Ann Judson in Burma | [2 Cor 11:23–28](../../passages/2-corinthians-11.kjv.md#v23-28) |
-| 1840s–1870s | David Livingstone in Africa. Missionaries to West Africa die in such numbers that it is called "the white man's grave," and many sailed with their belongings packed in coffins. | [Phil 1:21](../../passages/philippians-1.kjv.md#v21); [Rev 12:11](../../passages/revelation-12.kjv.md#v11) |
-| Mid-1800s | Henry Venn and Rufus Anderson set the "three-self" goal for indigenous churches. | [Acts 14:23](../../passages/acts-14.kjv.md#v23); [Titus 1:5](../../passages/titus-1.kjv.md#v5) |
+| 1792–93 | William Carey: *An Enquiry*, the Baptist Missionary Society, and arrival in India. His watchword, in its earliest recorded form: "Expect great things; attempt great things." It is often quoted as "Expect great things from God; attempt great things for God." | [Wikipedia: William Carey](https://en.wikipedia.org/wiki/William_Carey_%28missionary%29); [Desiring God: Expect Great Things, Attempt Great Things](https://www.desiringgod.org/articles/expect-great-things-attempt-great-things); [Wikipedia: Andrew Fuller](https://en.wikipedia.org/wiki/Andrew_Fuller); [Desiring God: He Stayed at Home to Save the World (Andrew Fuller)](https://www.desiringgod.org/articles/he-stayed-at-home-to-save-the-world) |
+| 1795–1799 | London Missionary Society and Church Missionary Society are founded. | [Wikipedia: London Missionary Society](https://en.wikipedia.org/wiki/London_Missionary_Society); [Wikipedia: Church Mission Society](https://en.wikipedia.org/wiki/Church_Mission_Society) |
+| 1806–1810 | The **Haystack Prayer Meeting** at Williams College leads to the American Board (ABCFM), the first American foreign mission agency. | [Wikipedia: Haystack Prayer Meeting](https://en.wikipedia.org/wiki/Haystack_Prayer_Meeting); [Wikipedia: American Board of Commissioners for Foreign Missions](https://en.wikipedia.org/wiki/American_Board_of_Commissioners_for_Foreign_Missions) |
+| 1807 | Robert Morrison, the first Protestant missionary to China, translates the Bible into Chinese. | [Wikipedia: Robert Morrison](https://en.wikipedia.org/wiki/Robert_Morrison_%28missionary%29) |
+| 1813 | Adoniram and Ann Judson in Burma | [Wikipedia: Adoniram Judson](https://en.wikipedia.org/wiki/Adoniram_Judson); [Desiring God: How Few There Are Who Die So Hard! (Piper, 2003)](https://www.desiringgod.org/messages/how-few-there-are-who-die-so-hard); [Desiring God: Adoniram Judson (free ebook)](https://www.desiringgod.org/books/adoniram-judson) |
+| 1840s–1870s | David Livingstone in Africa. Missionaries to West Africa die in such numbers that it is called "the white man's grave," and many sailed with their belongings packed in coffins. | [Wikipedia: David Livingstone](https://en.wikipedia.org/wiki/David_Livingstone) |
+| 1858 | John G. Paton goes to the New Hebrides (Vanuatu). The first missionaries there, John Williams and James Harris, had been killed in 1839, minutes after landing. In his 2000 biography of Paton, Piper notes that eighteen centuries passed between Christ and the islands' first missionary. | [Wikipedia: John G. Paton](https://en.wikipedia.org/wiki/John_Gibson_Paton); [Desiring God: You Will Be Eaten by Cannibals! (Piper, 2000)](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton); [Desiring God: Immortal Till His Work Was Done](https://www.desiringgod.org/articles/immortal-till-his-work-was-done) |
+| Mid-1800s | Henry Venn and Rufus Anderson set the "three-self" goal for indigenous churches. | [Wikipedia: Three-self formula](https://en.wikipedia.org/wiki/Three-self_formula); [Wikipedia: Church Mission Society](https://en.wikipedia.org/wiki/Church_Mission_Society) |
 
 ### 4.7 Era Two: The Inland Regions (1865–1980)
 
-| Date | Movement / Event | Scripture |
+| Date | Movement / Event | Further reading |
 |---|---|---|
-| 1865 | Hudson Taylor founds the China Inland Mission. | [Rom 15:20](../../passages/romans-15.kjv.md#v20) |
-| 1885 | "The Cambridge Seven," leading university men, go to China with the CIM. | [Phil 3:7–8](../../passages/philippians-3.kjv.md#v7-8) |
-| 1886 | The Student Volunteer Movement: "the evangelization of the world in this generation" | [Matt 24:14](../../passages/matthew-24.kjv.md#v14) |
-| 1890s | Faith missions to Africa's interior, including SIM (1893) and Africa Inland Mission (1895). | [Isa 60:3](../../passages/isaiah-60.wlc.md#v3) |
-| 1910 | Edinburgh World Missionary Conference | [John 17:21](../../passages/john-17.chinese-trad.md#v21) |
-| 1949–51 | Missionaries are expelled from China. The Chinese church survives and grows dramatically under persecution. | [Matt 16:18](../../passages/matthew-16.kjv.md#v18); [Acts 8:4](../../passages/acts-8.kjv.md#v4) |
-| 1956 | Jim Elliot and four colleagues are killed in Ecuador. Members of their families later reach the Waorani, including the men who killed them. | [John 12:24](../../passages/john-12.chinese-trad.md#v24); [Rom 12:20–21](../../passages/romans-12.md#v20-21) |
-| 1950s–60s | New tools and mobilizers: mission aviation (MAF), Christian radio (HCJB, FEBC), Operation Mobilisation (1957), and YWAM (1960). | [1 Cor 9:22](../../passages/1-corinthians-9.kjv.md#v22) |
+| 1865 | Hudson Taylor founds the China Inland Mission. | [Wikipedia: Hudson Taylor](https://en.wikipedia.org/wiki/Hudson_Taylor); [Desiring God: The Ministry of Hudson Taylor as Life in Christ (Piper, 2014)](https://www.desiringgod.org/messages/the-ministry-of-hudson-taylor-as-life-in-christ); [Desiring God: Joy in Christ Kept Him in China](https://www.desiringgod.org/articles/joy-in-christ-kept-him-in-china) |
+| 1885 | "The Cambridge Seven," leading university men, go to China with the CIM. | [Wikipedia: Cambridge Seven](https://en.wikipedia.org/wiki/Cambridge_Seven) |
+| 1886 | The Student Volunteer Movement: "the evangelization of the world in this generation" | [Wikipedia: Student Volunteer Movement](https://en.wikipedia.org/wiki/Student_Volunteer_Movement) |
+| 1890s | Faith missions to Africa's interior, including SIM (1893) and Africa Inland Mission (1895). | [Wikipedia: Africa Inland Mission](https://en.wikipedia.org/wiki/Africa_Inland_Mission) |
+| 1910 | Edinburgh World Missionary Conference | [Wikipedia: 1910 World Missionary Conference](https://en.wikipedia.org/wiki/1910_World_Missionary_Conference) |
+| 1949–51 | Missionaries are expelled from China. The Chinese church survives and grows dramatically under persecution. | [Wikipedia: Christianity in China](https://en.wikipedia.org/wiki/Christianity_in_China); [Wikipedia: Back to Jerusalem movement](https://en.wikipedia.org/wiki/Back_to_Jerusalem_movement) |
+| 1956 | Jim Elliot and four colleagues are killed in Ecuador. Members of their families later reach the Waorani, including the men who killed them. | [Wikipedia: Operation Auca](https://en.wikipedia.org/wiki/Operation_Auca); [Wikipedia: Jim Elliot](https://en.wikipedia.org/wiki/Jim_Elliot) |
+| 1950s–60s | New tools and mobilizers: mission aviation (MAF), Christian radio (HCJB, FEBC), Operation Mobilisation (1957), and YWAM (1960). | [Wikipedia: Mission Aviation Fellowship](https://en.wikipedia.org/wiki/Mission_Aviation_Fellowship); [Wikipedia: HCJB](https://en.wikipedia.org/wiki/HCJB); [Wikipedia: Operation Mobilisation](https://en.wikipedia.org/wiki/Operation_Mobilisation); [Wikipedia: Youth With A Mission](https://en.wikipedia.org/wiki/Youth_With_A_Mission) |
 
 ### 4.8 Era Three: The Unreached Peoples (1934–present)
 
-| Date | Movement / Event | Scripture |
+| Date | Movement / Event | Further reading |
 |---|---|---|
-| 1934–42 | Cameron Townsend founds Wycliffe Bible Translators / SIL, focused on every language. | [Rev 7:9](../../passages/revelation-7.kjv.md#v9) |
-| 1955 | Donald McGavran's *The Bridges of God* argues that peoples come to faith through networks of family and community. | [Acts 16:31–34](../../passages/acts-16.kjv.md#v31-34) |
-| 1974 | **Lausanne Congress.** Ralph Winter's address shifts the focus from countries to "hidden" (unreached) peoples. | [Matt 28:19](../../passages/matthew-28.kjv.md#v19) (*panta ta ethnē*); [Ps 67:3](../../passages/psalms-67.chinese-trad.md#v3) |
-| 1976 | Winter founds the U.S. Center for World Mission. The *Perspectives* course follows. | [Rom 10:14–15](../../passages/romans-10.kjv.md#v14-15) |
-| 1989–2000 | AD2000 and Beyond Movement. Joshua Project begins in 1995. | [Hab 2:14](../../passages/habakkuk-2.wlc.md#v14) |
-| 1990s–present | Church Planting Movements and Disciple Making Movements | [2 Tim 2:2](../../passages/2-timothy-2.kjv.md#v2); [Acts 19:10](../../passages/acts-19.kjv.md#v10) |
-| 2000s–present | **Majority-world sending** from Korea, Brazil, Nigeria, India and China ("Back to Jerusalem"). Most of the world's Christians now live in the global South. | [Acts 13:1](../../passages/acts-13.kjv.md#v1); [Isa 60:9](../../passages/isaiah-60.wlc.md#v9) |
-| 2010, 2024 | Lausanne III (Cape Town) and the Fourth Lausanne Congress (Seoul-Incheon) | [John 17:21](../../passages/john-17.chinese-trad.md#v21) |
-| Today | Diaspora missions, digital and oral Scripture, and Bible translation reach far more languages than ever. Roughly 3.5 billion people still live in unreached people groups (see section 6). | [Matt 24:14](../../passages/matthew-24.kjv.md#v14); [Rev 5:9](../../passages/revelation-5.kjv.md#v9) |
+| 1934–42 | Cameron Townsend founds Wycliffe Bible Translators / SIL, focused on every language. | [Wikipedia: Wycliffe Bible Translators](https://en.wikipedia.org/wiki/Wycliffe_Bible_Translators); [Wikipedia: Christian mission](https://en.wikipedia.org/wiki/Christian_mission) |
+| 1955 | Donald McGavran's *The Bridges of God* argues that peoples come to faith through networks of family and community. | [Wikipedia: Donald McGavran](https://en.wikipedia.org/wiki/Donald_McGavran) |
+| 1974 | **Lausanne Congress.** Ralph Winter's address shifts the focus from countries to "hidden" (unreached) peoples. | [Wikipedia: Lausanne Movement](https://en.wikipedia.org/wiki/Lausanne_Committee_for_World_Evangelization); [Wikipedia: Ralph D. Winter](https://en.wikipedia.org/wiki/Ralph_D._Winter) |
+| 1976 | Winter founds the U.S. Center for World Mission. The *Perspectives* course follows. | [Wikipedia: U.S. Center for World Mission](https://en.wikipedia.org/wiki/U.S._Center_for_World_Mission); [Wikipedia: Ralph D. Winter](https://en.wikipedia.org/wiki/Ralph_D._Winter) |
+| 1989–2000 | AD2000 and Beyond Movement. Joshua Project begins in 1995. | [Wikipedia: Joshua Project](https://en.wikipedia.org/wiki/Joshua_Project); [joshuaproject.net](https://joshuaproject.net/) |
+| 1990s–present | Church Planting Movements and Disciple Making Movements | [Wikipedia: Christian mission](https://en.wikipedia.org/wiki/Christian_mission); [Wikipedia: Three-self formula](https://en.wikipedia.org/wiki/Three-self_formula) |
+| 2000s–present | **Majority-world sending** from Korea, Brazil, Nigeria, India and China ("Back to Jerusalem"). Most of the world's Christians now live in the global South. | [Wikipedia: Back to Jerusalem movement](https://en.wikipedia.org/wiki/Back_to_Jerusalem_movement) |
+| 2010, 2024 | Lausanne III (Cape Town) and the Fourth Lausanne Congress (Seoul-Incheon) | [Wikipedia: Lausanne Movement](https://en.wikipedia.org/wiki/Lausanne_Committee_for_World_Evangelization) |
+| Today | Diaspora missions, digital and oral Scripture, and Bible translation reach far more languages than ever. Roughly 3.5 billion people still live in unreached people groups (see section 6). | [Joshua Project: Unengaged peoples](https://joshuaproject.net/unengaged); [Wikipedia: Timeline of Christian missions](https://en.wikipedia.org/wiki/Timeline_of_Christian_missions) |
 
 ### 4.9 Patterns Across the Eras
 
@@ -279,7 +280,7 @@ Figures vary with the counting method. Per Joshua Project (accessed December 202
 - **Counting by ethnicity across borders:** about 10,400 groups, of which ~4,500 are unreached. About **2,500 are "unengaged,"** meaning no known workers and no known active church-planting effort. Joshua Project cautions that unreported work may exist in restricted-access areas.
 - Most unreached peoples live in the **10/40 Window** (North Africa, the Middle East, South and Central Asia, East Asia). These regions are predominantly Muslim, Hindu and Buddhist, and many are closed to traditional missionaries.
 
-**On the Piper quotation.** As I remember it, John Piper made this point at the Desiring God Conference for Pastors, held each year at Bethlehem Baptist Church in Minneapolis, Minnesota. His point was that it is to our shame that it has taken Christians more than 1,800 years to reach some people groups. I have not been able to locate a transcript confirming the exact wording. Piper has made the same point many times. In one sermon he calls it "a crying shame" that many who would call themselves Calvinists have no vision for the unreached peoples of the world. In another he says there are twice as many churches in the Twin Cities as there are missionaries to all the unreached Buddhist peoples in the world. That figure is from years ago, but the imbalance it describes remains. The historical point stands. Some peoples have existed since the apostles' time and have still not received a first witness, while most missionary workers and money remain among already-reached peoples. Paul's ambition ([Rom 15:20–21](../../passages/romans-15.kjv.md#v20-21), quoting [Isa 52:15](../../passages/isaiah-52.wlc.md#v15)) is the correction: "To whom he was not spoken of, they shall see."
+**On the Piper quotation.** The remark comes from John Piper's biographical message on John G. Paton, "You Will Be Eaten by Cannibals!", given at the 2000 Bethlehem Conference for Pastors in Minneapolis, Minnesota, and part of his *Men of Whom the World Was Not Worthy* series. Speaking of the New Hebrides (Vanuatu), where the first missionaries arrived in 1839 and were killed within minutes of landing, he said: "Eighteen centuries between Christ and the first missionary. It should not have been." Piper has made the same point elsewhere, for example observing that there were twice as many churches in the Twin Cities as missionaries to all the unreached Buddhist peoples of the world. That figure is from years ago, but the imbalance it describes remains. Some peoples have existed since the apostles' time and have still not received a first witness, while most missionary workers and money remain among already-reached peoples. Paul's ambition ([Rom 15:20-21](../../passages/romans-15.kjv.md#v20-21), quoting [Isa 52:15](../../passages/isaiah-52.wlc.md#v15)) is the correction: "To whom he was not spoken of, they shall see." Source: [You Will Be Eaten by Cannibals! Lessons from the Life of John G. Paton](https://www.desiringgod.org/messages/you-will-be-eaten-by-cannibals-lessons-from-the-life-of-john-g-paton).
 
 ---
 
