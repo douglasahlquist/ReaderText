@@ -13,13 +13,17 @@
 
 > "Go ye into all the world, and preach the gospel to every creature." ([Mark 16:15](../../passages/mark-16.kjv.md#v15))
 
-The thesis of this paper is that Evangelical, Baptist, Presbyterian, Reformed, Methodist, Lutheran, Anglican, Pentecostal and other Protestant churches have often obeyed only part of the command. The failures described here are not any one tradition's, and every tradition has also given the church faithful missionaries. Among Presbyterians, John G. Paton is a model of the perseverance this paper calls for. Driven from Tanna after four hard years, he did not give up on the New Hebrides. He came back, settled on Aniwa in 1866, and stayed. The islanders came to trust the gospel because they saw that he loved them, and in time the whole island turned to Christ; he published the Aniwan New Testament in 1897. Sometimes the obstacle is simply time, and love that stays. Presbyterians also gave the church Ralph D. Winter, missionary to Guatemala and later the leading voice for unreached peoples, and Korea's Presbyterian churches are now among the world's leading senders of missionaries. Like other mainline bodies, the Presbyterian Church in the U.S.A. later drifted from gospel proclamation in its missions (section 5.5). We have:
+The thesis of this paper is that Evangelical, Baptist, Presbyterian, Reformed, Methodist, Lutheran, Anglican, Pentecostal and other Protestant churches have often obeyed only part of the command. The failures described here are not any one tradition's, and every tradition has also given the church faithful missionaries. Among Presbyterians, John G. Paton is a model of the perseverance this paper calls for. Driven from Tanna after four hard years, he did not give up on the New Hebrides. Like the righteous man who "falleth seven times, and riseth up again" ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16)), he came back, settled on Aniwa in 1866, and stayed. The islanders came to trust the gospel because they saw that he loved them, and in time the whole island turned to Christ; he published the Aniwan New Testament in 1897. Sometimes the obstacle is simply time, and love that stays. Presbyterians also gave the church Ralph D. Winter, missionary to Guatemala and later the leading voice for unreached peoples, and Korea's Presbyterian churches are now among the world's leading senders of missionaries. Like other mainline bodies, the Presbyterian Church in the U.S.A. later drifted from gospel proclamation in its missions (section 5.5). We have:
 
 1. **Gone without praying.** We plan and act before we pray, when prayer should be the first and continuing work.
 2. **Preached without the whole message.** We have offered a short sales pitch instead of the full account of who God is, what man has become, how Christ reconciles, and what repentance and faith mean.
 3. **Converted without discipling.** We count "decisions" but do not baptize, teach, and build people into churches.
 4. **Planted without accountability.** We leave new believers alone and set up no structures where believers watch over one another.
 5. **Stayed where it is comfortable.** We keep putting resources into places that already have the gospel. Many peoples have waited, in some cases for close to two thousand years, for a first witness.
+
+These failures are real, but they are not the whole story. The gospel that began with a handful of disciples in Jerusalem is now believed and preached on every continent and in thousands of languages, and the history in this paper is also a record of God's faithfulness through flawed servants. None of us is always completely faithful. Yet "a just man falleth seven times, and riseth up again" ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16)). We name our failures not to despair but to repent and get up again.
+
+We also remember what we are up against. "We wrestle not against flesh and blood" but against the powers of darkness ([Eph 6:12](../../passages/ephesians-6.kjv.md#v12)). "The god of this world hath blinded the minds of them which believe not" ([2 Cor 4:4](../../passages/2-corinthians-4.kjv.md#v4)). And "wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat" ([Matt 7:13](../../passages/matthew-7.kjv.md#v13)). Slow fruit and hard ground are not always signs of our failure. Often they are signs of the battle.
 
 ### A note on the text: the main verb is "make disciples"
 
@@ -193,6 +197,7 @@ This timeline follows the expansion of the gospel from Abraham to the present. S
 5. **Mixing the gospel with power damages the witness.** The Crusades, the Spanish conquest, colonialism and the boarding schools all show it ([John 18:36](../../passages/john-18.chinese-trad.md#v36); [2 Cor 4:5](../../passages/2-corinthians-4.kjv.md#v5)).
 6. **Movements last when local leaders lead.** Compare [Acts 14:23](../../passages/acts-14.kjv.md#v23) and [Titus 1:5](../../passages/titus-1.kjv.md#v5) with three-self churches, the Karen, Korea and China.
 7. **Each era was launched by a few who refused to accept the excuses of their day.** Carey answered hyper-Calvinism, Taylor answered the "coast only" assumption, and Townsend and Winter answered the assumption that "every country has a church" ([Isa 6:8](../../passages/isaiah-6.wlc.md#v8); [Rom 15:20](../../passages/romans-15.kjv.md#v20)).
+8. **The faithful fall and get up again.** Carey waited seven years for his first convert and Judson about six. Paton was driven from Tanna. Judson and Taylor buried wives and children. Each got up again ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16); [Gal 6:9](../../passages/galatians-6.kjv.md#v9)), and the churches of India, Burma, Vanuatu and China today are the fruit of that perseverance.
 
 ---
 
@@ -232,10 +237,10 @@ The Reformers restored the gospel: justification by faith, the authority of Scri
 
 ### 5.5 The modern missions movement (1792–1910)
 
-- **William Carey** (1761–1834) published *An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens* in **1792**, helped found the Baptist Missionary Society, and went to India in 1793. Some Baptist leaders of the day reportedly discouraged him with hyper-Calvinist objections. His team translated Scripture into many Indian languages, and he is called the "father of modern missions."
+- **William Carey** (1761–1834) published *An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens* in **1792**, helped found the Baptist Missionary Society, and went to India in 1793. Some Baptist leaders of the day reportedly discouraged him with hyper-Calvinist objections. He labored seven years before baptizing his first Indian convert, Krishna Pal, in 1800. His team translated Scripture into many Indian languages, and he is called the "father of modern missions."
   - **Lesson:** a Particular Baptist, Calvinist, overturned the excuse that God's sovereignty makes "means" unnecessary. *Scripture: [Rom 10:14–15](../../passages/romans-10.kjv.md#v14-15); [Acts 18:9–10](../../passages/acts-18.kjv.md#v9-10); [2 Tim 2:10](../../passages/2-timothy-2.kjv.md#v10); [Isa 54:2–3](../../passages/isaiah-54.wlc.md#v2-3), the text of Carey's famous sermon.*
-- **Adoniram and Ann Judson** went to Burma (Myanmar) in 1813. Their work, including the Burmese Bible, led to large, lasting churches, especially among the Karen. Judson waited about six years for his first Burmese convert and suffered imprisonment. *Scripture: [2 Cor 4:8–12](../../passages/2-corinthians-4.kjv.md#v8-12); [Gal 6:9](../../passages/galatians-6.kjv.md#v9).*
-- **Hudson Taylor** founded the China Inland Mission in **1865**. He went inland rather than staying on the coast, adopted Chinese dress, and recruited laypeople and single women.
+- **Adoniram and Ann Judson** went to Burma (Myanmar) in 1813. Their work, including the Burmese Bible, led to large, lasting churches, especially among the Karen. Judson waited about six years for his first Burmese convert and suffered imprisonment. He buried Ann and several of their children, sank into deep grief after her death, and rose again to finish the Burmese Bible in 1834. When he died in 1850, thousands of Burmese and Karen believers were following Christ. *Scripture: [2 Cor 4:8–12](../../passages/2-corinthians-4.kjv.md#v8-12); [Gal 6:9](../../passages/galatians-6.kjv.md#v9).*
+- **Hudson Taylor** founded the China Inland Mission in **1865**. He went inland rather than staying on the coast, adopted Chinese dress, and recruited laypeople and single women. He buried his wife Maria and several of their children in China, and still he stayed.
   - **Lesson:** go where no one has gone, and lower the cultural barriers that are not the gospel's own offense. *Scripture: [Rom 15:20](../../passages/romans-15.kjv.md#v20); [1 Cor 9:19–23](../../passages/1-corinthians-9.kjv.md#v19-23); [Gal 5:11](../../passages/galatians-5.kjv.md#v11).*
 - **Henry Venn and Rufus Anderson** set the **"three-self" goal**: churches that are self-governing, self-supporting, and self-propagating. *Scripture: [Acts 14:23](../../passages/acts-14.kjv.md#v23); [20:32](../../passages/acts-20.kjv.md#v32); [Titus 1:5](../../passages/titus-1.kjv.md#v5).*
 - **The Student Volunteer Movement** (1886) had the watchword "the evangelization of the world in this generation." It sent many thousands of students overseas. *Scripture: [Matt 24:14](../../passages/matthew-24.kjv.md#v14); [Isa 6:8](../../passages/isaiah-6.wlc.md#v8).*
@@ -286,6 +291,8 @@ Figures vary with the counting method. Per Joshua Project (accessed December 202
 
 ## 7. Where We Have Failed: Summary Diagnosis
 
+This list is a call to repent and get up again, not a verdict of defeat: "a just man falleth seven times, and riseth up again" ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16)).
+
 | # | Failure | Biblical correction | Historical evidence |
 |---|---|---|---|
 | 1 | **Prayerlessness.** Evangelism is treated as a program, not a spiritual battle. | [Matt 9:38](../../passages/matthew-9.kjv.md#v38); [Acts 4:29–31](../../passages/acts-4.kjv.md#v29-31); [13:1–3](../../passages/acts-13.kjv.md#v1-3); [Eph 6:18–20](../../passages/ephesians-6.kjv.md#v18-20) | The Moravian prayer watch led to sending. Revivals were preceded by concerted prayer, such as the Concert of Prayer Edwards promoted and the Fulton Street prayer meetings of 1857–58. |
@@ -313,6 +320,7 @@ The plan is organized in **seven stages**. They overlap, and prayer runs through
 - **Corporate:** a regular church prayer meeting focused on evangelism and missions, not only on the sick list. Consider a monthly half-night of prayer or a 24-hour prayer watch on the Moravian model.
 - **Adopt a people group:** choose an unreached, ideally unengaged, people from Joshua Project or a similar source. Learn about them, pray for them by name, and commit long-term.
 - **Fast:** include seasons of fasting before major sending or outreach decisions ([Acts 13:2–3](../../passages/acts-13.kjv.md#v2-3)).
+- **Pray as those in a battle:** "we wrestle not against flesh and blood" ([Eph 6:12](../../passages/ephesians-6.kjv.md#v12)). Satan blinds the minds of those who do not believe ([2 Cor 4:4](../../passages/2-corinthians-4.kjv.md#v4)), and only the Lord opens hearts ([Acts 16:14](../../passages/acts-16.kjv.md#v14)). Evangelism without prayer is fighting Satan in our own strength.
 - **Measure it:** is the church's prayer list as long for the lost as for the sick?
 
 ### Stage 2: Prepare (equip the saints, Eph 4:11–12)
@@ -322,6 +330,7 @@ The plan is organized in **seven stages**. They overlap, and prayer runs through
 - **Personal testimony:** train members to tell how God saved them, briefly and with Christ at the center.
 - **Apologetics and answers:** prepare for common objections ([1 Pet 3:15](../../passages/1-peter-3.kjv.md#v15)), including objections from Islam, Hinduism and secularism where relevant.
 - **Character:** godliness and integrity come before technique ([1 Tim 4:16](../../passages/1-timothy-4.kjv.md#v16)).
+- **Prepare the heart:** Jesus warns that many will say "Lord, Lord, have we not prophesied in thy name? … and in thy name done many wonderful works?" and yet were never known by Him ([Matt 7:21-23](../../passages/matthew-7.kjv.md#v21-23)). Preparation begins with our own walk with Christ. We serve because "the love of Christ constraineth us" ([2 Cor 5:14](../../passages/2-corinthians-5.kjv.md#v14)), and the reward we seek is His "Well done, thou good and faithful servant" ([Matt 25:21](../../passages/matthew-25.kjv.md#v21)), not the praise of people ([Gal 1:10](../../passages/galatians-1.kjv.md#v10)).
 - **Cross-cultural preparation:** for goers, provide language learning, cultural study, a course such as *Perspectives on the World Christian Movement*, and a theology of suffering.
 
 ### Stage 3: Proclaim (go)
@@ -431,19 +440,27 @@ Piper summarizes the options as being a **goer**, a **sender**, or **disobedient
 - **Indigenous churches** planted with **local elders**
 - Ministries started among **diaspora and unreached peoples** locally
 
-At the same time, we remember that God gives the growth ([1 Cor 3:6–7](../../passages/1-corinthians-3.kjv.md#v6-7)). We are called to faithfulness, and the fruit belongs to Him.
+At the same time, we remember that God gives the growth ([1 Cor 3:6–7](../../passages/1-corinthians-3.kjv.md#v6-7)). We are called to faithfulness, and the fruit belongs to Him. The measure that finally counts is the Lord's: "Well done, thou good and faithful servant: thou hast been faithful over a few things" ([Matt 25:21](../../passages/matthew-25.kjv.md#v21)).
 
 ---
 
 ## 12. Conclusion
 
-The story of Protestant mission is not only one of failure. Carey, the Judsons, the Moravians, Taylor, the Bible translators, and thousands of faithful nameless servants laid down their lives so that much of the world now has access to the gospel. The failures are real, though. We often stopped praying, shortened the message, abandoned new believers, kept control from national churches, tied the gospel to our own culture, and stayed where Christ was already named.
+We have been honest about our failures. We often stopped praying, shortened the message, abandoned new believers, kept control from national churches, tied the gospel to our own culture, and stayed where Christ was already named. None of us can claim to have been always completely faithful. But the righteous man who "falleth seven times" also "riseth up again" ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16)), and the story of missions is above all a story of God raising up imperfect servants to do His work.
 
-The remedy is not a new technique. It is **obedience to the whole command**, carried out in prayer: go, proclaim the whole gospel, baptize, teach everything Christ commanded, gather believers into accountable churches, raise up local leaders, and keep going until every people has heard.
+That story is one of great success. A message first entrusted to a few Galilean fishermen is now believed on every continent and read in thousands of languages. Churches stand among the Karen of Burma because Judson did not give up. Aniwa turned to Christ because Paton came back. India received the Bible in its own languages through Carey and his colleagues. The church in China, left without foreign missionaries by 1951, has grown beyond anything they imagined. Most of the world's Christians now live in the global South, and many of today's missionaries come from churches that were themselves mission fields a century ago. "This is the LORD's doing; it is marvellous in our eyes" ([Ps 118:23](../../passages/psalms-118.chinese-trad.md#v23)).
+
+We should not be surprised that the work is hard. We are fighting Satan, who blinds the minds of those who do not believe ([2 Cor 4:4](../../passages/2-corinthians-4.kjv.md#v4)), and for many it is far easier to walk the broad road that leads to destruction ([Matt 7:13-14](../../passages/matthew-7.kjv.md#v13-14)). Nor should we measure success the way the world does. Jesus warned that "many will say to me in that day, Lord, Lord, have we not prophesied in thy name? … and in thy name done many wonderful works?" and He will answer, "I never knew you" ([Matt 7:22-23](../../passages/matthew-7.kjv.md#v22-23)). Great works, large crowds and impressive numbers are not the goal.
+
+The goal is to hear our Master say, "Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord" ([Matt 25:21](../../passages/matthew-25.kjv.md#v21)). Carey, Judson, Paton, Taylor and thousands of nameless servants are among those we expect to hear it. That is our desire too, in preaching, in teaching, and in bearing the love of God to those who have not heard it, for "the love of Christ constraineth us" ([2 Cor 5:14](../../passages/2-corinthians-5.kjv.md#v14)).
+
+The way forward is not a new technique. It is **obedience to the whole command**, carried out in prayer: go, proclaim the whole gospel, baptize, teach everything Christ commanded, gather believers into accountable churches, raise up local leaders, and keep going, getting up again whenever we fall, until every people has heard.
 
 > "After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb." ([Revelation 7:9](../../passages/revelation-7.kjv.md#v9))
 
-The outcome is certain. The question for us is whether we will take part in obedience.
+The outcome is certain: the Lamb will have His multitude from every nation. Our part is to be found faithful ([1 Cor 4:2](../../passages/1-corinthians-4.kjv.md#v2)), and to look forward to entering the joy of our Lord.
+
+*Afternote.* Keith Green's song "Make My Life a Prayer to You", written by his wife Melody Green and recorded on his album *No Compromise* (1978), turns this desire into a prayer: a life given wholly to God, with no compromise. [Watch Keith Green sing it live at Estes Park, 1978 (YouTube)](https://www.youtube.com/watch?v=kd-XW91JHak) · [The album recording (YouTube)](https://www.youtube.com/watch?v=MqEDLZ4A8ko) And when we have fallen, worshipping the King in His majesty is a way to stand up again ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16); [Ps 145:5](../../passages/psalms-145.chinese-trad.md#v5)): [Scott Brenner, "Majesty" (YouTube)](https://www.youtube.com/watch?v=ML9XSr0940M)
 
 ---
 
@@ -457,6 +474,7 @@ The outcome is certain. The question for us is whether we will take part in obed
 6. What share of our missions giving reaches peoples with no church at all?
 7. Where has our cultural preference been mistaken for the gospel?
 8. Am I a goer, a sender, a welcomer or a mobilizer, or am I disobedient?
+9. When I have fallen short, have I got up again ([Prov 24:16](../../passages/proverbs-24.wlc.md#v16))? Am I working for the praise of people, or for the Lord's "Well done, good and faithful servant" ([Matt 25:21](../../passages/matthew-25.kjv.md#v21))?
 
 ---
 
