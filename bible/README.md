@@ -13,6 +13,7 @@
 - [General Letters](studies/en/general-letters.md)
 - [Revelation](studies/en/revelation.md)
 - [The Great Commission: Obedience and Missions](studies/en/great-commission.md)
+- [Jonathan Edwards on Heaven](studies/en/jonathan-edwards-heaven.md)
 - [Early Church Heresies](studies/en/early-church-heresies.md)
 - [The Apocrypha and the Canons of Scripture](studies/en/apocrypha-and-canons.md)
 - [Books of Enoch — Versions and Numbering](studies/en/books-of-enoch.md)
