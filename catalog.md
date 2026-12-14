@@ -36,13 +36,9 @@ when the title changes. Under the heading: the section's index file, then one li
 - index: [characters/thai/README.md](characters/thai/README.md)
 - The Thai alphabet: the 44 consonants with their classes, the vowel forms, tone marks and signs, and the digits. Stroke order and word lists to follow.
 
-## greek-characters · Ἑλληνικά Greek Characters
+## greek-characters · Ἑλληνικά Greek
 - index: [characters/greek/README.md](characters/greek/README.md)
-- The Greek alphabet as read in the New Testament: 24 letters, lowercase and capital, with names, sounds, number values, a New Testament word and stroke order. Vocabulary to follow.
-
-## greek-study · Ἑλληνικά Greek Study
-- index: [greek-study/README.md](greek-study/README.md)
-- New Testament Greek lessons for beginners: the alphabet to the genitive absolute (chapters 1–20), with paradigms, vocabulary and exercises, every Greek form spoken on tap. Chapters 21–33, vocabularies, declension tables, an appendix and an index to follow.
+- New Testament Greek: the 24 letters as character cards (names, sounds, number values, stroke order) and lessons from the alphabet to the genitive absolute (chapters 1–20), every Greek form spoken on tap. Chapters 21–33, vocabularies, declension tables, an appendix and an index to follow.
 
 ## hebrew-characters · עברית Hebrew Characters
 - index: [characters/hebrew/README.md](characters/hebrew/README.md)

@@ -6,35 +6,7 @@
 
 > Greek has 24 letters. Learn them in order, because lexicons are arranged by this order.
 
-> Each row: Capital · Small.
-
-<!-- reader: table=glossary -->
-| Word | Transliteration | English |
-|---|---|---|
-| Α · α | A · a | alpha — a — a in father |
-| Β · β | B · b | beta — b — b |
-| Γ · γ | G · g | gamma — g — g in go |
-| Δ · δ | D · d | delta — d — d |
-| Ε · ε | E · e | epsilon — e (short) — e in met |
-| Ζ · ζ | Z · z | zeta — z — dz in adze |
-| Η · η | Ē · ē | eta — ē (long) — e in obey |
-| Θ · θ | Th · th | theta — th — th in thin |
-| Ι · ι | I · i | iota — i — i in machine or pit |
-| Κ · κ | K · k | kappa — k — k |
-| Λ · λ | L · l | lambda — l — l |
-| Μ · μ | M · m | mu — m — m |
-| Ν · ν | N · n | nu — n — n |
-| Ξ · ξ | X · x | xi — x — x in axe |
-| Ο · ο | O · o | omicron — o (short) — o in obey, short |
-| Π · π | P · p | pi — p — p |
-| Ρ · ρ | R · r | rho — r — r |
-| Σ · σ, ς | S · s, s | sigma — s — s in sing |
-| Τ · τ | T · t | tau — t — t |
-| Υ · υ | Y · y | upsilon — u or y — French u, German ü |
-| Φ · φ | Ph · ph | phi — ph — ph in phone |
-| Χ · χ | Ch · ch | chi — ch — ch in German Bach |
-| Ψ · ψ | Ps · ps | psi — ps — ps in lips |
-| Ω · ω | Ō · ō | omega — ō (long) — o in note |
+> The 24 letters, with their names, sounds and stroke order, are on the character cards: **1 · The Alphabet**.
 
 ## Points to remember
 
