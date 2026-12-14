@@ -3,7 +3,7 @@
 
 # The Great Commission Study Notes
 
-*Obeying the Great Commission: a biblical diagnosis of our failures, the history of missionary movements, and a general plan for faithful evangelism. Douglas Ahlquist, December 2026. Scripture quotations are from the King James Version.*
+*Obeying the Great Commission: a biblical diagnosis of our failures, the history of missionary movements, and a general plan for faithful evangelism. Scripture quotations are from the King James Version.*
 
 ---
 
