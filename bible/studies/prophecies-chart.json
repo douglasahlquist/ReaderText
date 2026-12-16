@@ -1,0 +1,1288 @@
+{
+ "_about": "Prophecies Chart (a Study Note): built into ReaderText/bible/studies/prophecies-chart.json by ReaderStudies/scripts/build_studies.py from ReaderStudies/charts/prophecies-chart.json — edit that file. Every shown word is a {language: text} map; a missing language falls back to en. References are passage keys plus verses ('psalms-22:7-8', KJV numbering). Only fulfillments the Gospels and Acts themselves cite or clearly echo are listed. Chinese and Korean need a native speaker's review.",
+ "defaultLanguage": "en",
+ "languages": {
+  "en": "English",
+  "zh": "中文",
+  "ko": "한국어"
+ },
+ "title": {
+  "en": "Prophecies Chart",
+  "zh": "弥赛亚预言图表",
+  "ko": "메시아 예언 도표"
+ },
+ "subtitle": {
+  "en": "Old Testament promises and their fulfillment as the Gospels and Acts record it",
+  "zh": "旧约的应许与福音书和使徒行传所记的应验",
+  "ko": "구약의 약속과 복음서와 사도행전에 기록된 그 성취"
+ },
+ "ui": {
+  "chart": {
+   "en": "Chart",
+   "zh": "图表",
+   "ko": "도표"
+  },
+  "list": {
+   "en": "List",
+   "zh": "列表",
+   "ko": "목록"
+  },
+  "all": {
+   "en": "All",
+   "zh": "全部",
+   "ko": "전체"
+  },
+  "prophecy": {
+   "en": "Prophecy",
+   "zh": "预言",
+   "ko": "예언"
+  },
+  "fulfillment": {
+   "en": "Fulfillment",
+   "zh": "应验",
+   "ko": "성취"
+  },
+  "otColumn": {
+   "en": "Old Testament (prophecy)",
+   "zh": "旧约（预言）",
+   "ko": "구약 (예언)"
+  },
+  "ntColumn": {
+   "en": "New Testament (fulfillment)",
+   "zh": "新约（应验）",
+   "ko": "신약 (성취)"
+  },
+  "oldTestament": {
+   "en": "Old Testament",
+   "zh": "旧约",
+   "ko": "구약"
+  },
+  "newTestament": {
+   "en": "New Testament",
+   "zh": "新约",
+   "ko": "신약"
+  },
+  "sideBySide": {
+   "en": "Read Side by Side",
+   "zh": "并排阅读",
+   "ko": "나란히 읽기"
+  },
+  "openPassage": {
+   "en": "Open the whole chapter",
+   "zh": "打开整章",
+   "ko": "장 전체 열기"
+  },
+  "language": {
+   "en": "Language",
+   "zh": "语言",
+   "ko": "언어"
+  },
+  "downloading": {
+   "en": "Getting the versions…",
+   "zh": "正在下载版本…",
+   "ko": "역본을 내려받는 중…"
+  },
+  "unavailable": {
+   "en": "This version isn't available on this device.",
+   "zh": "此版本在本设备上不可用。",
+   "ko": "이 역본은 이 기기에서 사용할 수 없습니다."
+  },
+  "tapHint": {
+   "en": "Tap a line or a reference to see the prophecy.",
+   "zh": "点按连线或经文，查看该预言。",
+   "ko": "선이나 성경 구절을 누르면 예언을 볼 수 있습니다."
+  },
+  "footer": {
+   "en": "Fulfillments the Gospels and Acts themselves cite · KJV verse numbering",
+   "zh": "福音书和使徒行传本身所引用的应验 · 采用钦定本节数",
+   "ko": "복음서와 사도행전이 직접 인용한 성취 · 흠정역 절 번호"
+  },
+  "english": {
+   "en": "English",
+   "zh": "英文",
+   "ko": "영어"
+  },
+  "readerVersion": {
+   "en": "This Reader's Bible",
+   "zh": "本应用的圣经",
+   "ko": "이 앱의 성경"
+  },
+  "original": {
+   "en": "Hebrew / Greek",
+   "zh": "希伯来文 / 希腊文",
+   "ko": "히브리어 / 헬라어"
+  }
+ },
+ "split": {
+  "ot": [
+   "en-kjv",
+   "hbo-wlc"
+  ],
+  "nt": [
+   "en-kjv",
+   "grc-sblgnt"
+  ],
+  "originals": {
+   "ot": [
+    "hbo-wlc"
+   ],
+   "nt": [
+    "grc-sblgnt",
+    "grc-tr"
+   ]
+  },
+  "versionNames": {
+   "en-kjv": "KJV",
+   "en-web": "WEB",
+   "en-asv": "ASV",
+   "en-ylt": "YLT",
+   "en-darby": "Darby",
+   "en-bbe": "Basic English",
+   "en-webster": "Webster",
+   "en-akjv": "AKJV",
+   "zh-cuv-s": "和合本 简体",
+   "zh-cuv-t": "和合本 繁體",
+   "ko-krv": "개역한글",
+   "hbo-wlc": "WLC (Hebrew)",
+   "grc-sblgnt": "SBLGNT (Greek)",
+   "grc-tr": "TR (Greek)",
+   "th-kjv": "ThaiKJV",
+   "vi-1934": "Vietnamese (1934)",
+   "fr-martin": "Martin (1744)",
+   "de-luther1912": "Luther (1912)",
+   "nsk-naskapi": "Naskapi"
+  },
+  "english": [
+   "en-kjv",
+   "en-web",
+   "en-asv",
+   "en-ylt",
+   "en-darby",
+   "en-bbe",
+   "en-webster",
+   "en-akjv"
+  ],
+  "readerVersions": {
+   "zh": [
+    "zh-cuv-s",
+    "zh-cuv-t"
+   ],
+   "ko": [
+    "ko-krv"
+   ],
+   "th": [
+    "th-kjv"
+   ],
+   "vi": [
+    "vi-1934"
+   ],
+   "fr": [
+    "fr-martin"
+   ],
+   "de": [
+    "de-luther1912"
+   ],
+   "nsk": [
+    "nsk-naskapi"
+   ]
+  }
+ },
+ "books": {
+  "genesis": {
+   "order": 0,
+   "name": {
+    "en": "Genesis",
+    "zh": "创世记",
+    "ko": "창세기"
+   },
+   "abbr": {
+    "en": "Gen",
+    "zh": "创",
+    "ko": "창"
+   }
+  },
+  "exodus": {
+   "order": 1,
+   "name": {
+    "en": "Exodus",
+    "zh": "出埃及记",
+    "ko": "출애굽기"
+   },
+   "abbr": {
+    "en": "Exod",
+    "zh": "出",
+    "ko": "출"
+   }
+  },
+  "numbers": {
+   "order": 2,
+   "name": {
+    "en": "Numbers",
+    "zh": "民数记",
+    "ko": "민수기"
+   },
+   "abbr": {
+    "en": "Num",
+    "zh": "民",
+    "ko": "민"
+   }
+  },
+  "deuteronomy": {
+   "order": 3,
+   "name": {
+    "en": "Deuteronomy",
+    "zh": "申命记",
+    "ko": "신명기"
+   },
+   "abbr": {
+    "en": "Deut",
+    "zh": "申",
+    "ko": "신"
+   }
+  },
+  "2-samuel": {
+   "order": 4,
+   "name": {
+    "en": "2 Samuel",
+    "zh": "撒母耳记下",
+    "ko": "사무엘하"
+   },
+   "abbr": {
+    "en": "2 Sam",
+    "zh": "撒下",
+    "ko": "삼하"
+   }
+  },
+  "psalms": {
+   "order": 5,
+   "name": {
+    "en": "Psalms",
+    "zh": "诗篇",
+    "ko": "시편"
+   },
+   "abbr": {
+    "en": "Ps",
+    "zh": "诗",
+    "ko": "시"
+   }
+  },
+  "isaiah": {
+   "order": 6,
+   "name": {
+    "en": "Isaiah",
+    "zh": "以赛亚书",
+    "ko": "이사야"
+   },
+   "abbr": {
+    "en": "Isa",
+    "zh": "赛",
+    "ko": "사"
+   }
+  },
+  "jeremiah": {
+   "order": 7,
+   "name": {
+    "en": "Jeremiah",
+    "zh": "耶利米书",
+    "ko": "예레미야"
+   },
+   "abbr": {
+    "en": "Jer",
+    "zh": "耶",
+    "ko": "렘"
+   }
+  },
+  "daniel": {
+   "order": 8,
+   "name": {
+    "en": "Daniel",
+    "zh": "但以理书",
+    "ko": "다니엘"
+   },
+   "abbr": {
+    "en": "Dan",
+    "zh": "但",
+    "ko": "단"
+   }
+  },
+  "hosea": {
+   "order": 9,
+   "name": {
+    "en": "Hosea",
+    "zh": "何西阿书",
+    "ko": "호세아"
+   },
+   "abbr": {
+    "en": "Hos",
+    "zh": "何",
+    "ko": "호"
+   }
+  },
+  "joel": {
+   "order": 10,
+   "name": {
+    "en": "Joel",
+    "zh": "约珥书",
+    "ko": "요엘"
+   },
+   "abbr": {
+    "en": "Joel",
+    "zh": "珥",
+    "ko": "욜"
+   }
+  },
+  "amos": {
+   "order": 11,
+   "name": {
+    "en": "Amos",
+    "zh": "阿摩司书",
+    "ko": "아모스"
+   },
+   "abbr": {
+    "en": "Amos",
+    "zh": "摩",
+    "ko": "암"
+   }
+  },
+  "jonah": {
+   "order": 12,
+   "name": {
+    "en": "Jonah",
+    "zh": "约拿书",
+    "ko": "요나"
+   },
+   "abbr": {
+    "en": "Jonah",
+    "zh": "拿",
+    "ko": "욘"
+   }
+  },
+  "micah": {
+   "order": 13,
+   "name": {
+    "en": "Micah",
+    "zh": "弥迦书",
+    "ko": "미가"
+   },
+   "abbr": {
+    "en": "Mic",
+    "zh": "弥",
+    "ko": "미"
+   }
+  },
+  "zechariah": {
+   "order": 14,
+   "name": {
+    "en": "Zechariah",
+    "zh": "撒迦利亚书",
+    "ko": "스가랴"
+   },
+   "abbr": {
+    "en": "Zech",
+    "zh": "亚",
+    "ko": "슥"
+   }
+  },
+  "malachi": {
+   "order": 15,
+   "name": {
+    "en": "Malachi",
+    "zh": "玛拉基书",
+    "ko": "말라기"
+   },
+   "abbr": {
+    "en": "Mal",
+    "zh": "玛",
+    "ko": "말"
+   }
+  },
+  "matthew": {
+   "order": 16,
+   "name": {
+    "en": "Matthew",
+    "zh": "马太福音",
+    "ko": "마태복음"
+   },
+   "abbr": {
+    "en": "Matt",
+    "zh": "太",
+    "ko": "마"
+   }
+  },
+  "mark": {
+   "order": 17,
+   "name": {
+    "en": "Mark",
+    "zh": "马可福音",
+    "ko": "마가복음"
+   },
+   "abbr": {
+    "en": "Mark",
+    "zh": "可",
+    "ko": "막"
+   }
+  },
+  "luke": {
+   "order": 18,
+   "name": {
+    "en": "Luke",
+    "zh": "路加福音",
+    "ko": "누가복음"
+   },
+   "abbr": {
+    "en": "Luke",
+    "zh": "路",
+    "ko": "눅"
+   }
+  },
+  "john": {
+   "order": 19,
+   "name": {
+    "en": "John",
+    "zh": "约翰福音",
+    "ko": "요한복음"
+   },
+   "abbr": {
+    "en": "John",
+    "zh": "约",
+    "ko": "요"
+   }
+  },
+  "acts": {
+   "order": 20,
+   "name": {
+    "en": "Acts",
+    "zh": "使徒行传",
+    "ko": "사도행전"
+   },
+   "abbr": {
+    "en": "Acts",
+    "zh": "徒",
+    "ko": "행"
+   }
+  }
+ },
+ "stages": [
+  {
+   "id": "lineage",
+   "name": {
+    "en": "Promise and lineage",
+    "zh": "应许与家谱",
+    "ko": "약속과 족보"
+   }
+  },
+  {
+   "id": "birth",
+   "name": {
+    "en": "Birth and forerunner",
+    "zh": "降生与先锋",
+    "ko": "탄생과 선구자"
+   }
+  },
+  {
+   "id": "ministry",
+   "name": {
+    "en": "Ministry",
+    "zh": "传道事工",
+    "ko": "공생애 사역"
+   }
+  },
+  {
+   "id": "passion",
+   "name": {
+    "en": "Betrayal and death",
+    "zh": "被卖与受死",
+    "ko": "배반과 죽음"
+   }
+  },
+  {
+   "id": "exaltation",
+   "name": {
+    "en": "Resurrection and reign",
+    "zh": "复活与掌权",
+    "ko": "부활과 통치"
+   }
+  }
+ ],
+ "prophecies": [
+  {
+   "id": "seed-abraham",
+   "stage": "lineage",
+   "title": {
+    "en": "Abraham's Seed blesses all nations",
+    "zh": "亚伯拉罕的后裔使万国得福",
+    "ko": "아브라함의 씨로 만민이 복을 받음"
+   },
+   "ot": [
+    "genesis-12:3",
+    "genesis-22:18"
+   ],
+   "nt": [
+    "acts-3:25"
+   ]
+  },
+  {
+   "id": "passover-bones",
+   "stage": "passion",
+   "title": {
+    "en": "Not one bone broken",
+    "zh": "骨头一根也不折断",
+    "ko": "뼈가 하나도 꺾이지 않음"
+   },
+   "ot": [
+    "exodus-12:46",
+    "numbers-9:12",
+    "psalms-34:20"
+   ],
+   "nt": [
+    "john-19:36"
+   ]
+  },
+  {
+   "id": "star",
+   "stage": "birth",
+   "title": {
+    "en": "A star out of Jacob",
+    "zh": "有星要出于雅各",
+    "ko": "야곱에게서 나올 별"
+   },
+   "ot": [
+    "numbers-24:17"
+   ],
+   "nt": [
+    "matthew-2:2"
+   ]
+  },
+  {
+   "id": "prophet-moses",
+   "stage": "ministry",
+   "title": {
+    "en": "A prophet like Moses",
+    "zh": "像摩西的先知",
+    "ko": "모세와 같은 선지자"
+   },
+   "ot": [
+    "deuteronomy-18:15-19"
+   ],
+   "nt": [
+    "john-6:14",
+    "acts-3:22-23",
+    "acts-7:37"
+   ]
+  },
+  {
+   "id": "david-throne",
+   "stage": "lineage",
+   "title": {
+    "en": "Son of David on an eternal throne",
+    "zh": "大卫的后裔永坐王位",
+    "ko": "영원한 왕위에 앉을 다윗의 자손"
+   },
+   "ot": [
+    "2-samuel-7:12-16"
+   ],
+   "nt": [
+    "luke-1:32-33",
+    "acts-2:30"
+   ]
+  },
+  {
+   "id": "son-of-god",
+   "stage": "ministry",
+   "title": {
+    "en": "Declared to be God's Son",
+    "zh": "你是我的儿子",
+    "ko": "하나님의 아들로 선포됨"
+   },
+   "ot": [
+    "psalms-2:7"
+   ],
+   "nt": [
+    "matthew-3:17",
+    "acts-13:33"
+   ]
+  },
+  {
+   "id": "rulers-rage",
+   "stage": "passion",
+   "title": {
+    "en": "Rulers gather against the Anointed",
+    "zh": "君王臣宰敌挡受膏者",
+    "ko": "기름 부음 받은 자를 대적하는 군왕들"
+   },
+   "ot": [
+    "psalms-2:1-2"
+   ],
+   "nt": [
+    "acts-4:25-27"
+   ]
+  },
+  {
+   "id": "babes",
+   "stage": "ministry",
+   "title": {
+    "en": "Praise from the mouths of children",
+    "zh": "婴孩口中完全的赞美",
+    "ko": "어린 아이들의 입에서 나온 찬미"
+   },
+   "ot": [
+    "psalms-8:2"
+   ],
+   "nt": [
+    "matthew-21:16"
+   ]
+  },
+  {
+   "id": "resurrection",
+   "stage": "exaltation",
+   "title": {
+    "en": "Not abandoned to the grave",
+    "zh": "不将他撇在阴间",
+    "ko": "음부에 버려두지 않으심"
+   },
+   "ot": [
+    "psalms-16:8-11"
+   ],
+   "nt": [
+    "acts-2:25-31",
+    "acts-13:35"
+   ]
+  },
+  {
+   "id": "forsaken",
+   "stage": "passion",
+   "title": {
+    "en": "“Why have you forsaken me?”",
+    "zh": "你为什么离弃我",
+    "ko": "“어찌하여 나를 버리셨나이까”"
+   },
+   "ot": [
+    "psalms-22:1"
+   ],
+   "nt": [
+    "matthew-27:46",
+    "mark-15:34"
+   ]
+  },
+  {
+   "id": "mocked",
+   "stage": "passion",
+   "title": {
+    "en": "Mocked, with heads shaking",
+    "zh": "摇头嗤笑",
+    "ko": "머리를 흔들며 조롱함"
+   },
+   "ot": [
+    "psalms-22:7-8"
+   ],
+   "nt": [
+    "matthew-27:39-43",
+    "luke-23:35"
+   ]
+  },
+  {
+   "id": "garments",
+   "stage": "passion",
+   "title": {
+    "en": "Lots cast for his clothing",
+    "zh": "为我的衣服拈阄",
+    "ko": "그의 옷을 제비 뽑음"
+   },
+   "ot": [
+    "psalms-22:18"
+   ],
+   "nt": [
+    "matthew-27:35",
+    "mark-15:24",
+    "luke-23:34",
+    "john-19:23-24"
+   ]
+  },
+  {
+   "id": "commit-spirit",
+   "stage": "passion",
+   "title": {
+    "en": "“Into your hands I commit my spirit”",
+    "zh": "我将我的灵魂交在你手里",
+    "ko": "“내 영을 주의 손에 부탁하나이다”"
+   },
+   "ot": [
+    "psalms-31:5"
+   ],
+   "nt": [
+    "luke-23:46"
+   ]
+  },
+  {
+   "id": "betrayed",
+   "stage": "passion",
+   "title": {
+    "en": "Betrayed by a close friend",
+    "zh": "被知己朋友出卖",
+    "ko": "가까운 친구에게 배반당함"
+   },
+   "ot": [
+    "psalms-41:9"
+   ],
+   "nt": [
+    "john-13:18"
+   ]
+  },
+  {
+   "id": "hated",
+   "stage": "ministry",
+   "title": {
+    "en": "Hated without a cause",
+    "zh": "无故恨我",
+    "ko": "까닭 없이 미움을 받음"
+   },
+   "ot": [
+    "psalms-35:19",
+    "psalms-69:4"
+   ],
+   "nt": [
+    "john-15:25"
+   ]
+  },
+  {
+   "id": "zeal",
+   "stage": "ministry",
+   "title": {
+    "en": "Zeal for God's house",
+    "zh": "为你的殿心里焦急",
+    "ko": "주의 집을 위한 열심"
+   },
+   "ot": [
+    "psalms-69:9"
+   ],
+   "nt": [
+    "john-2:17"
+   ]
+  },
+  {
+   "id": "vinegar",
+   "stage": "passion",
+   "title": {
+    "en": "Given vinegar to drink",
+    "zh": "拿醋给我喝",
+    "ko": "신 포도주를 마시게 함"
+   },
+   "ot": [
+    "psalms-69:21"
+   ],
+   "nt": [
+    "matthew-27:34",
+    "matthew-27:48",
+    "john-19:28-30"
+   ]
+  },
+  {
+   "id": "judas-office",
+   "stage": "passion",
+   "title": {
+    "en": "The betrayer's office given to another",
+    "zh": "愿别人得他的职分",
+    "ko": "배반자의 직분을 타인이 취함"
+   },
+   "ot": [
+    "psalms-69:25",
+    "psalms-109:8"
+   ],
+   "nt": [
+    "acts-1:20"
+   ]
+  },
+  {
+   "id": "parables",
+   "stage": "ministry",
+   "title": {
+    "en": "Speaks in parables",
+    "zh": "开口说比喻",
+    "ko": "비유로 말씀하심"
+   },
+   "ot": [
+    "psalms-78:2"
+   ],
+   "nt": [
+    "matthew-13:34-35"
+   ]
+  },
+  {
+   "id": "right-hand",
+   "stage": "exaltation",
+   "title": {
+    "en": "Seated at God's right hand",
+    "zh": "坐在我的右边",
+    "ko": "하나님 우편에 앉으심"
+   },
+   "ot": [
+    "psalms-110:1"
+   ],
+   "nt": [
+    "matthew-22:44",
+    "mark-12:36",
+    "luke-20:42-43",
+    "acts-2:34-35"
+   ]
+  },
+  {
+   "id": "cornerstone",
+   "stage": "passion",
+   "title": {
+    "en": "The rejected stone becomes the cornerstone",
+    "zh": "匠人所弃的石头成了房角的头块石头",
+    "ko": "건축자들이 버린 돌이 머릿돌이 됨"
+   },
+   "ot": [
+    "psalms-118:22-23"
+   ],
+   "nt": [
+    "matthew-21:42",
+    "mark-12:10-11",
+    "luke-20:17",
+    "acts-4:11"
+   ]
+  },
+  {
+   "id": "blessed-comes",
+   "stage": "passion",
+   "title": {
+    "en": "“Blessed is he who comes”",
+    "zh": "奉主名来的是应当称颂的",
+    "ko": "“주의 이름으로 오시는 이여 찬송하리로다”"
+   },
+   "ot": [
+    "psalms-118:26"
+   ],
+   "nt": [
+    "matthew-21:9",
+    "mark-11:9",
+    "john-12:13"
+   ]
+  },
+  {
+   "id": "hardened",
+   "stage": "ministry",
+   "title": {
+    "en": "Seeing but not perceiving",
+    "zh": "看是看见，却不晓得",
+    "ko": "보아도 알지 못함"
+   },
+   "ot": [
+    "isaiah-6:9-10"
+   ],
+   "nt": [
+    "matthew-13:14-15",
+    "mark-4:12",
+    "john-12:40",
+    "acts-28:26-27"
+   ]
+  },
+  {
+   "id": "virgin",
+   "stage": "birth",
+   "title": {
+    "en": "Born of a virgin: Immanuel",
+    "zh": "童女怀孕生子，以马内利",
+    "ko": "처녀가 아들을 낳음, 임마누엘"
+   },
+   "ot": [
+    "isaiah-7:14"
+   ],
+   "nt": [
+    "matthew-1:22-23"
+   ]
+  },
+  {
+   "id": "galilee",
+   "stage": "ministry",
+   "title": {
+    "en": "A great light in Galilee",
+    "zh": "加利利见了大光",
+    "ko": "갈릴리에 비친 큰 빛"
+   },
+   "ot": [
+    "isaiah-9:1-2"
+   ],
+   "nt": [
+    "matthew-4:13-16"
+   ]
+  },
+  {
+   "id": "signs",
+   "stage": "ministry",
+   "title": {
+    "en": "The blind see, the lame walk",
+    "zh": "瞎子看见，瘸子行走",
+    "ko": "소경이 보고 앉은뱅이가 걸음"
+   },
+   "ot": [
+    "isaiah-35:5-6"
+   ],
+   "nt": [
+    "matthew-11:4-5",
+    "luke-7:22"
+   ]
+  },
+  {
+   "id": "voice",
+   "stage": "birth",
+   "title": {
+    "en": "A voice crying in the wilderness",
+    "zh": "旷野有人声喊着",
+    "ko": "광야에서 외치는 자의 소리"
+   },
+   "ot": [
+    "isaiah-40:3"
+   ],
+   "nt": [
+    "matthew-3:3",
+    "mark-1:3",
+    "luke-3:4-6",
+    "john-1:23"
+   ]
+  },
+  {
+   "id": "servant",
+   "stage": "ministry",
+   "title": {
+    "en": "God's chosen Servant, hope of the nations",
+    "zh": "我所拣选的仆人",
+    "ko": "하나님이 택하신 종, 이방의 소망"
+   },
+   "ot": [
+    "isaiah-42:1-4"
+   ],
+   "nt": [
+    "matthew-12:17-21"
+   ]
+  },
+  {
+   "id": "light-nations",
+   "stage": "ministry",
+   "title": {
+    "en": "A light to the Gentiles",
+    "zh": "外邦人的光",
+    "ko": "이방의 빛"
+   },
+   "ot": [
+    "isaiah-49:6"
+   ],
+   "nt": [
+    "luke-2:32",
+    "acts-13:47"
+   ]
+  },
+  {
+   "id": "report",
+   "stage": "ministry",
+   "title": {
+    "en": "Not believed by his own people",
+    "zh": "谁信我们所传的",
+    "ko": "자기 백성에게 믿음을 얻지 못함"
+   },
+   "ot": [
+    "isaiah-53:1"
+   ],
+   "nt": [
+    "john-12:38"
+   ]
+  },
+  {
+   "id": "sickness",
+   "stage": "ministry",
+   "title": {
+    "en": "He bore our sicknesses",
+    "zh": "担当我们的疾病",
+    "ko": "우리의 병을 짊어지심"
+   },
+   "ot": [
+    "isaiah-53:4"
+   ],
+   "nt": [
+    "matthew-8:16-17"
+   ]
+  },
+  {
+   "id": "lamb",
+   "stage": "passion",
+   "title": {
+    "en": "Silent as a lamb led to the slaughter",
+    "zh": "像羊被牵到宰杀之地",
+    "ko": "도수장으로 끌려가는 어린 양처럼 잠잠함"
+   },
+   "ot": [
+    "isaiah-53:7-8"
+   ],
+   "nt": [
+    "acts-8:32-35"
+   ]
+  },
+  {
+   "id": "transgressors",
+   "stage": "passion",
+   "title": {
+    "en": "Numbered with the transgressors",
+    "zh": "被列在罪犯之中",
+    "ko": "범죄자 중 하나로 헤아림을 받음"
+   },
+   "ot": [
+    "isaiah-53:12"
+   ],
+   "nt": [
+    "luke-22:37"
+   ]
+  },
+  {
+   "id": "mercies-david",
+   "stage": "exaltation",
+   "title": {
+    "en": "The sure mercies of David",
+    "zh": "大卫那可靠的恩典",
+    "ko": "다윗의 확실한 은혜"
+   },
+   "ot": [
+    "isaiah-55:3"
+   ],
+   "nt": [
+    "acts-13:34"
+   ]
+  },
+  {
+   "id": "house-prayer",
+   "stage": "passion",
+   "title": {
+    "en": "A house of prayer for all",
+    "zh": "祷告的殿",
+    "ko": "만민이 기도하는 집"
+   },
+   "ot": [
+    "isaiah-56:7",
+    "jeremiah-7:11"
+   ],
+   "nt": [
+    "matthew-21:13",
+    "mark-11:17",
+    "luke-19:46"
+   ]
+  },
+  {
+   "id": "anointed",
+   "stage": "ministry",
+   "title": {
+    "en": "Anointed to preach good news",
+    "zh": "主的灵在我身上",
+    "ko": "복음을 전하도록 기름 부음 받음"
+   },
+   "ot": [
+    "isaiah-61:1-2"
+   ],
+   "nt": [
+    "luke-4:17-21"
+   ]
+  },
+  {
+   "id": "rachel",
+   "stage": "birth",
+   "title": {
+    "en": "Rachel weeping for her children",
+    "zh": "拉结哭她儿女",
+    "ko": "자식 때문에 우는 라헬"
+   },
+   "ot": [
+    "jeremiah-31:15"
+   ],
+   "nt": [
+    "matthew-2:17-18"
+   ]
+  },
+  {
+   "id": "son-of-man",
+   "stage": "exaltation",
+   "title": {
+    "en": "The Son of Man coming on the clouds",
+    "zh": "人子驾着天云而来",
+    "ko": "구름 타고 오시는 인자"
+   },
+   "ot": [
+    "daniel-7:13-14"
+   ],
+   "nt": [
+    "matthew-26:64",
+    "mark-14:62"
+   ]
+  },
+  {
+   "id": "egypt",
+   "stage": "birth",
+   "title": {
+    "en": "Called out of Egypt",
+    "zh": "从埃及召出我的儿子",
+    "ko": "애굽에서 불러냄"
+   },
+   "ot": [
+    "hosea-11:1"
+   ],
+   "nt": [
+    "matthew-2:15"
+   ]
+  },
+  {
+   "id": "spirit",
+   "stage": "exaltation",
+   "title": {
+    "en": "The Spirit poured out",
+    "zh": "浇灌我的灵",
+    "ko": "성령을 부어 주심"
+   },
+   "ot": [
+    "joel-2:28-32"
+   ],
+   "nt": [
+    "acts-2:16-21"
+   ]
+  },
+  {
+   "id": "david-tent",
+   "stage": "exaltation",
+   "title": {
+    "en": "David's fallen tent rebuilt",
+    "zh": "重建大卫倒塌的帐幕",
+    "ko": "무너진 다윗의 장막을 다시 세움"
+   },
+   "ot": [
+    "amos-9:11-12"
+   ],
+   "nt": [
+    "acts-15:16-17"
+   ]
+  },
+  {
+   "id": "jonah",
+   "stage": "exaltation",
+   "title": {
+    "en": "Three days and three nights",
+    "zh": "三日三夜",
+    "ko": "밤낮 사흘"
+   },
+   "ot": [
+    "jonah-1:17"
+   ],
+   "nt": [
+    "matthew-12:40"
+   ]
+  },
+  {
+   "id": "bethlehem",
+   "stage": "birth",
+   "title": {
+    "en": "Born in Bethlehem",
+    "zh": "生在伯利恒",
+    "ko": "베들레헴에서 나심"
+   },
+   "ot": [
+    "micah-5:2"
+   ],
+   "nt": [
+    "matthew-2:5-6",
+    "john-7:42"
+   ]
+  },
+  {
+   "id": "donkey",
+   "stage": "passion",
+   "title": {
+    "en": "The King comes riding a donkey",
+    "zh": "骑着驴驹进城",
+    "ko": "나귀를 타고 오시는 왕"
+   },
+   "ot": [
+    "zechariah-9:9"
+   ],
+   "nt": [
+    "matthew-21:4-5",
+    "john-12:14-15"
+   ]
+  },
+  {
+   "id": "thirty",
+   "stage": "passion",
+   "title": {
+    "en": "Thirty pieces of silver",
+    "zh": "三十块钱",
+    "ko": "은 삼십"
+   },
+   "ot": [
+    "zechariah-11:12-13"
+   ],
+   "nt": [
+    "matthew-27:9-10"
+   ]
+  },
+  {
+   "id": "pierced",
+   "stage": "passion",
+   "title": {
+    "en": "They look on the one they pierced",
+    "zh": "仰望他们所扎的",
+    "ko": "그들이 찌른 자를 바라봄"
+   },
+   "ot": [
+    "zechariah-12:10"
+   ],
+   "nt": [
+    "john-19:37"
+   ]
+  },
+  {
+   "id": "shepherd",
+   "stage": "passion",
+   "title": {
+    "en": "The shepherd struck, the sheep scattered",
+    "zh": "击打牧人，羊就分散",
+    "ko": "목자를 치니 양들이 흩어짐"
+   },
+   "ot": [
+    "zechariah-13:7"
+   ],
+   "nt": [
+    "matthew-26:31",
+    "mark-14:27"
+   ]
+  },
+  {
+   "id": "messenger",
+   "stage": "birth",
+   "title": {
+    "en": "A messenger prepares the way",
+    "zh": "我差遣我的使者",
+    "ko": "길을 예비하는 사자"
+   },
+   "ot": [
+    "malachi-3:1"
+   ],
+   "nt": [
+    "matthew-11:10",
+    "mark-1:2",
+    "luke-7:27"
+   ]
+  },
+  {
+   "id": "elijah",
+   "stage": "birth",
+   "title": {
+    "en": "Elijah comes first",
+    "zh": "以利亚先来",
+    "ko": "엘리야가 먼저 옴"
+   },
+   "ot": [
+    "malachi-4:5-6"
+   ],
+   "nt": [
+    "matthew-11:14",
+    "matthew-17:10-13",
+    "luke-1:17"
+   ]
+  }
+ ]
+}

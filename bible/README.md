@@ -3,6 +3,7 @@
 ### 研读笔记 Study Notes
 
 - [Messianic Prophecies](studies/en/messianic-prophecies.md)
+- [Prophecies Chart](studies/prophecies-chart.json)
 - [Pentateuch (The Law)](studies/en/pentateuch.md)
 - [Historical Books](studies/en/historical-books.md)
 - [Poetry & Wisdom](studies/en/poetry-wisdom.md)
