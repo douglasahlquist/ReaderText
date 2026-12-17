@@ -1,6 +1,6 @@
 {
   "_about": "Written by ReaderStudies/scripts/build_studies.py. documents: the Study Notes, in order, with each language's file (paths from the library's root). books: the document and anchor that give each book's overview. A reader app shows its own language's file, else the defaultLanguage one.",
-  "built": "2026-12-16",
+  "built": "2026-12-17",
   "defaultLanguage": "en",
   "languages": {
     "en": "English",
@@ -21,6 +21,14 @@
         "en": "bible/studies/en/messianic-prophecies.md",
         "zh": "bible/studies/zh/messianic-prophecies.md",
         "ko": "bible/studies/ko/messianic-prophecies.md"
+      },
+      "books": []
+    },
+    {
+      "id": "messiah-in-jewish-sources",
+      "title": "The Messiah in Jewish Sources",
+      "files": {
+        "en": "bible/studies/en/messiah-in-jewish-sources.md"
       },
       "books": []
     },
