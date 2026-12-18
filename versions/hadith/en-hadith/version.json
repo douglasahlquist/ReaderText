@@ -1,0 +1,41 @@
+{
+  "key": "en-hadith",
+  "collection": "hadith",
+  "name": "Hadith in English (the sunnah.com translations, via fawazahmed0/hadith-api)",
+  "short": "English",
+  "language": "en",
+  "script": "Latn",
+  "kind": "translation",
+  "license": "Released by fawazahmed0/hadith-api under The Unlicense; the translators' own rights not verified",
+  "numbering": "sunnah.com",
+  "levels": [
+    "book",
+    "section",
+    "number"
+  ],
+  "columns": [
+    "number",
+    "text"
+  ],
+  "source": "workspace_islam/sources/hadith/raw (eng-<collection>.json)",
+  "legacyID": "hadith-english",
+  "books": {
+    "bukhari": "Sahih al-Bukhari",
+    "muslim": "Sahih Muslim",
+    "abudawud": "Sunan Abu Dawud",
+    "tirmidhi": "Jami' at-Tirmidhi",
+    "nasai": "Sunan an-Nasa'i",
+    "ibnmajah": "Sunan Ibn Majah",
+    "malik": "Muwatta Malik",
+    "nawawi": "Forty Hadith of an-Nawawi",
+    "qudsi": "Forty Hadith Qudsi",
+    "dehlawi": "Forty Hadith of Shah Waliullah Dehlawi"
+  },
+  "verses": 36097,
+  "pack": {
+    "file": "en-hadith.pack",
+    "sha": "fc8a9365cb405afb",
+    "bytes": 4801753,
+    "files": 400
+  }
+}

@@ -1016,7 +1016,68 @@
         "number"
       ],
       "reference": null,
-      "books": []
+      "books": [
+        {
+          "code": "bukhari",
+          "slug": "bukhari",
+          "name": "Sahih al-Bukhari",
+          "ar": "صحيح البخاري"
+        },
+        {
+          "code": "muslim",
+          "slug": "muslim",
+          "name": "Sahih Muslim",
+          "ar": "صحيح مسلم"
+        },
+        {
+          "code": "abudawud",
+          "slug": "abudawud",
+          "name": "Sunan Abu Dawud",
+          "ar": "سنن أبي داود"
+        },
+        {
+          "code": "tirmidhi",
+          "slug": "tirmidhi",
+          "name": "Jami' at-Tirmidhi",
+          "ar": "جامع الترمذي"
+        },
+        {
+          "code": "nasai",
+          "slug": "nasai",
+          "name": "Sunan an-Nasa'i",
+          "ar": "سنن النسائي"
+        },
+        {
+          "code": "ibnmajah",
+          "slug": "ibnmajah",
+          "name": "Sunan Ibn Majah",
+          "ar": "سنن ابن ماجه"
+        },
+        {
+          "code": "malik",
+          "slug": "malik",
+          "name": "Muwatta Malik",
+          "ar": "موطأ مالك"
+        },
+        {
+          "code": "nawawi",
+          "slug": "nawawi",
+          "name": "Forty Hadith of an-Nawawi",
+          "ar": "الأربعون النووية"
+        },
+        {
+          "code": "qudsi",
+          "slug": "qudsi",
+          "name": "Forty Hadith Qudsi",
+          "ar": "الأحاديث القدسية"
+        },
+        {
+          "code": "dehlawi",
+          "slug": "dehlawi",
+          "name": "Forty Hadith of Shah Waliullah Dehlawi",
+          "ar": "أربعون حديثا للدهلوي"
+        }
+      ]
     },
     {
       "id": "enoch",
@@ -1283,6 +1344,27 @@
       "key": "gez-dillmann",
       "legacyIDs": [
         "gez-dillmann"
+      ]
+    },
+    {
+      "collection": "hadith",
+      "key": "ar-hadith",
+      "legacyIDs": [
+        "hadith-arabic"
+      ]
+    },
+    {
+      "collection": "hadith",
+      "key": "ar-hadith-plain",
+      "legacyIDs": [
+        "hadith-arabic-plain"
+      ]
+    },
+    {
+      "collection": "hadith",
+      "key": "en-hadith",
+      "legacyIDs": [
+        "hadith-english"
       ]
     }
   ]

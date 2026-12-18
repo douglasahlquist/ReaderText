@@ -1,0 +1,41 @@
+{
+  "key": "ar-hadith",
+  "collection": "hadith",
+  "name": "Hadith in Arabic, with diacritics (fawazahmed0/hadith-api)",
+  "short": "Arabic",
+  "language": "ar",
+  "script": "Arab",
+  "kind": "original",
+  "license": "Public domain (the text) · data: fawazahmed0/hadith-api, The Unlicense",
+  "numbering": "sunnah.com",
+  "levels": [
+    "book",
+    "section",
+    "number"
+  ],
+  "columns": [
+    "number",
+    "text"
+  ],
+  "source": "workspace_islam/sources/hadith/raw (ara-<collection>.json)",
+  "legacyID": "hadith-arabic",
+  "books": {
+    "bukhari": "Sahih al-Bukhari",
+    "muslim": "Sahih Muslim",
+    "abudawud": "Sunan Abu Dawud",
+    "tirmidhi": "Jami' at-Tirmidhi",
+    "nasai": "Sunan an-Nasa'i",
+    "ibnmajah": "Sunan Ibn Majah",
+    "malik": "Muwatta Malik",
+    "nawawi": "Forty Hadith of an-Nawawi",
+    "qudsi": "Forty Hadith Qudsi",
+    "dehlawi": "Forty Hadith of Shah Waliullah Dehlawi"
+  },
+  "verses": 36104,
+  "pack": {
+    "file": "ar-hadith.pack",
+    "sha": "1e7c419600eb9dbe",
+    "bytes": 6164696,
+    "files": 400
+  }
+}

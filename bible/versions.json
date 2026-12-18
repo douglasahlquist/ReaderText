@@ -409,6 +409,45 @@
       ],
       "source": "github",
       "group": "noncanonical"
+    },
+    {
+      "id": "hadith-arabic",
+      "short": "Arabic",
+      "kind": "original",
+      "language": "ar",
+      "labels": [
+        "Hadith Arabic"
+      ],
+      "title": "Hadith in Arabic, with diacritics (fawazahmed0/hadith-api)",
+      "license": "Public domain (the text) · data: fawazahmed0/hadith-api, The Unlicense",
+      "source": "github",
+      "group": "hadith"
+    },
+    {
+      "id": "hadith-arabic-plain",
+      "short": "Arabic (plain)",
+      "kind": "original",
+      "language": "ar",
+      "labels": [
+        "Hadith Arabic (plain)"
+      ],
+      "title": "Hadith in Arabic, without diacritics (fawazahmed0/hadith-api)",
+      "license": "Public domain (the text) · data: fawazahmed0/hadith-api, The Unlicense",
+      "source": "github",
+      "group": "hadith"
+    },
+    {
+      "id": "hadith-english",
+      "short": "English",
+      "kind": "translation",
+      "language": "en",
+      "labels": [
+        "Hadith English"
+      ],
+      "title": "Hadith in English (the sunnah.com translations, via fawazahmed0/hadith-api)",
+      "license": "Released by fawazahmed0/hadith-api under The Unlicense; the translators' own rights not verified",
+      "source": "github",
+      "group": "hadith"
     }
   ]
 }

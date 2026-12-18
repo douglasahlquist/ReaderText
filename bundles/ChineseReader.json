@@ -32,7 +32,10 @@
     "ar-susi",
     "ar-bazzi",
     "ar-qunbul",
-    "en-pickthall"
+    "en-pickthall",
+    "ar-hadith",
+    "ar-hadith-plain",
+    "en-hadith"
   ],
   "hidden": [
     "en-sahih"
